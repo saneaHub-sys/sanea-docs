@@ -1,10 +1,10 @@
 ---
 id: SANEA-BP
 title: "SANEA business plan"
-version: 2.0.0
+version: 2.0.1
 status: needs-update
 owner: Alaa
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 <img src="../../assets/media/SANEA-BP/media/e7c3f095413dabb6099e7974000185697dfd1621.png" style="width:1.35417in;height:1.33333in" />
@@ -33,7 +33,7 @@ Revised edition for investors
 
 4\. The Maker Journey: Ages 10 to 19 6
 
-5\. The Student Passport and Assessment 8
+5\. The Maker Record and Assessment 8
 
 6\. Product Portfolio and Technology Coverage 9
 
@@ -75,7 +75,7 @@ Young Egyptians now have more access to coding than ever. Since 2025/26, program
 
 ### Our solution
 
-SANEA inverts the usual order. Every program starts with a product to build, and the product decides what the student needs to learn. Students work through short building cycles called **Missions**. Each one follows the same eight steps: **See → Think → Learn → Build → Test → Improve → Reflect → Ship**. Students follow one continuous journey: **SANEA Discover** (ages 10–13, six 3-month levels from Scratch to AI, mobile, web and robotics), then **SANEA Embedded & IoT** (ages 14–19, three 3-month semesters from first robots to connected products). Every step is earned by evidence rather than attendance. That evidence is recorded in the **Student Passport**, a living record of what each student has shown they can do and how independently they did it.
+SANEA inverts the usual order. Every program starts with a product to build, and the product decides what the student needs to learn. Students work through short building cycles called **Missions**. Each one follows the same eight steps: **See → Think → Learn → Build → Test → Improve → Reflect → Ship**. Students follow one continuous journey: **SANEA Discover** (ages 10–13, six 3-month levels from Scratch to AI, mobile, web and robotics), then **SANEA Embedded & IoT** (ages 14–19, three 3-month semesters from first robots to connected products). Every step is earned by evidence rather than attendance. That evidence is recorded in the **Maker Record**, a living record of what each student has shown they can do and how independently they did it.
 
 ### Why we are different
 
@@ -85,7 +85,7 @@ Projects, robotics, AI, portfolios and progress tracking already exist in the Eg
 
 - **B2C:** parents pay per 3-month module (EGP 600–1,300 per month, 12 weekly 2-hour sessions, groups of 10–12) along a nine-module, four-and-a-half-year path. Revenue grows with student progression, not repeated acquisition.
 
-- **B2B:** private and international schools buy the **SANEA School Program**, a complete delivery system with curriculum, projects, Learning Engineers, assessment, Passport and reporting, on annual contracts that start with a controlled pilot.
+- **B2B:** private and international schools buy the **SANEA School Program**, a complete delivery system with curriculum, projects, Learning Engineers, assessment, Maker Record and reporting, on annual contracts that start with a controlled pilot.
 
 - **Later:** once the method is proven and standardized, we can productize it as a platform, curriculum licensing and Learning Engineer certification. We will not build or rely on these until the pilot proves the learning system.
 
@@ -95,7 +95,7 @@ We launch in **Menoufia** with the two entry modules (**Discover Level 1: Scratc
 
 ### What we are asking for
 
-We are seeking pre-seed capital to fund the first 12 months: the Menoufia pilot, the first Learning Engineers, curriculum and Passport v1, and working capital. The exact amount will come from the 12-month operating budget (Section 13), and every tranche is tied to a milestone rather than a calendar date.
+We are seeking pre-seed capital to fund the first 12 months: the Menoufia pilot, the first Learning Engineers, curriculum and Maker Record v1, and working capital. The exact amount will come from the 12-month operating budget (Section 13), and every tranche is tied to a milestone rather than a calendar date.
 
 ### Team
 
@@ -147,7 +147,7 @@ SANEA rests on one idea: **the project pulls the knowledge.** Traditional educat
 |------------------------|--------------------------------------------------------------------------------------------------|
 | Traditional school     | Curriculum → Lesson → Exercise → Exam → Certificate                                              |
 | Typical coding academy | Technology → Course → Exercises → Mini project → Certificate                                     |
-| **SANEA**              | **Real problem → Project → What do we need? → Learn → Build → Test → Improve → Ship → Passport** |
+| **SANEA**              | **Real problem → Project → What do we need? → Learn → Build → Test → Improve → Ship → Maker Record** |
 
 ## 3.1 One idea at three scales
 
@@ -180,7 +180,7 @@ In the programs, the cycle takes a build-first form. In **SANEA Embedded & IoT**
 
 The SANEA product is built in nested layers. Technology sits inside the projects. It is never the product itself.
 
-**Journey → Program → Module → Project → Mission → Learning Cycle → Passport**
+**Journey → Program → Module → Project → Mission → Learning Cycle → Maker Record**
 
 | **Layer**      | **Purpose**                                                                     |
 |----------------|---------------------------------------------------------------------------------|
@@ -190,7 +190,7 @@ The SANEA product is built in nested layers. Technology sits inside the projects
 | Project        | The real product the student builds. The project *is* the learning environment. |
 | Mission        | A short building cycle that adds one feature or one piece of evidence           |
 | Learning Cycle | How each concept is learned inside a Mission (the eight steps)                  |
-| Passport       | Verified evidence of what the student can do                                    |
+| Maker Record       | Verified evidence of what the student can do                                    |
 
 > **Technology is replaceable. The learning system is not.** This lets SANEA add a new technology without rebuilding the company.
 
@@ -233,13 +233,13 @@ Every semester is 12 weekly engineering challenges, so a graduate leaves with 36
 
 - **Grouping by age:** 10–13 and 14–19 are taught separately. A 16-year-old beginner starts in Embedded & IoT Semester 1, never in a class of 10-year-olds.
 
-Students do not move on because they attended sessions. They move on when their Passport evidence shows they can build at the level the next module expects. This also changes the sale. Instead of "Do you want to take another course?", the conversation becomes "This is what your child built, and this is what they will build next." The path is both the educational model and the retention engine.
+Students do not move on because they attended sessions. They move on when their Maker Record evidence shows they can build at the level the next module expects. This also changes the sale. Instead of "Do you want to take another course?", the conversation becomes "This is what your child built, and this is what they will build next." The path is both the educational model and the retention engine.
 
 The instructor's role shifts gradually across the journey: **I do → We do → You do → I coach → You teach**. Advanced Embedded & IoT students can mentor Discover students, which reinforces their own mastery and develops future instructors.
 
-# 5. The Student Passport and Assessment
+# 5. The Maker Record and Assessment
 
-If SANEA sells capability, it must be able to prove capability. The **Student Passport** replaces the completion certificate with a living record of demonstrated ability. It does not say "Ahmed completed C++". It says "Ahmed can break down a problem, build a feature, test and debug it, explain his decisions and ship it, and here is the evidence."
+If SANEA sells capability, it must be able to prove capability. The **Maker Record** replaces the completion certificate with a living record of demonstrated ability. It does not say "Ahmed completed C++". It says "Ahmed can break down a problem, build a feature, test and debug it, explain his decisions and ship it, and here is the evidence."
 
 ## 5.1 Seven capability domains
 
@@ -255,7 +255,7 @@ If SANEA sells capability, it must be able to prove capability. The **Student Pa
 
 ## 5.2 Independence is measured, not assumed
 
-Two students can ship the same working product with very different abilities. One needed step-by-step instructions and the instructor's fixes. The other needed one question and then finished alone. Every Passport entry is therefore tagged with a **guidance level**, from *fully guided* through *prompted* and *coached* to *independent*. Independence is a core outcome, not a side effect.
+Two students can ship the same working product with very different abilities. One needed step-by-step instructions and the instructor's fixes. The other needed one question and then finished alone. Every Maker Record entry is therefore tagged with a **guidance level**, from *fully guided* through *prompted* and *coached* to *independent*. Independence is a core outcome, not a side effect.
 
 ## 5.3 Evidence, collected while building
 
@@ -265,17 +265,17 @@ Assessment happens during building, not in a separate exam. Evidence includes th
 
 - **Students** get a portfolio they can show to competitions, universities and employers.
 
-- **Parents** get the answer to "What can my child do now that they could not do before?" through periodic Passport updates.
+- **Parents** get the answer to "What can my child do now that they could not do before?" through periodic Maker Record updates.
 
 - **Schools** get aggregated capability progression and outcome reports for their owners and parents.
 
-Passport v1 will run on simple tools (structured forms, shared folders, templates). Software will be built only for the parts the pilot shows to be repeatedly painful.
+Maker Record v1 will run on simple tools (structured forms, shared folders, templates). Software will be built only for the parts the pilot shows to be repeatedly painful.
 
 # 6. Product Portfolio and Technology Coverage
 
 ## 6.1 Nine modules, one pedagogy
 
-SANEA covers **software, AI, mobile and web, robotics, embedded systems and IoT** without becoming separate academies. Each technology is a different environment to build in. The learning cycle, the weekly rubric, the Passport and the instructor method stay the same in all of them.
+SANEA covers **software, AI, mobile and web, robotics, embedded systems and IoT** without becoming separate academies. Each technology is a different environment to build in. The learning cycle, the weekly rubric, the Maker Record and the instructor method stay the same in all of them.
 
 | **Program**            | **Module**                         | **Main technology**                             | **Price / month** | **Full module** |
 |------------------------|------------------------------------|-------------------------------------------------|-------------------|-----------------|
@@ -335,7 +335,7 @@ There are two distinct entry customers. For **ages 10–13 (Discover)**, the par
 
 | **Parent type**      | **Main concern**                             | **What convinces them**                                     |
 |----------------------|----------------------------------------------|-------------------------------------------------------------|
-| Outcome-oriented     | "What will my child actually be able to do?" | A working project and Passport evidence (our primary buyer) |
+| Outcome-oriented     | "What will my child actually be able to do?" | A working project and Maker Record evidence (our primary buyer) |
 | Future-oriented      | "I want my child ready for the future."      | Seeing another student build something real                 |
 | Achievement-oriented | Competitions, portfolio, university          | The Competition & Capstone pathway and results              |
 
@@ -349,7 +349,7 @@ There are two distinct entry customers. For **ages 10–13 (Discover)**, the par
 |-----------------------|------------------------------------|----------------------------------------------------|
 | Owner / Board         | Is this commercially worthwhile?   | Differentiation, enrollment and reputation value   |
 | Principal             | Will it work in my school?         | Implementation plan, timetable fit, staffing       |
-| Academic Director     | Is the educational model credible? | Learning cycle, rubrics, Passport, outcome reports |
+| Academic Director     | Is the educational model credible? | Learning cycle, rubrics, Maker Record, outcome reports |
 | STEM / IT Coordinator | Can it be delivered?               | Equipment needs, Learning Engineer model, support  |
 | Finance               | What does it cost and include?     | Clear contract, scope and payment terms            |
 
@@ -378,9 +378,9 @@ Our competitors already offer projects, AI, robotics, competitions, progress tra
 
 2. **One connected journey.** Nine modules from age 10 to 19, where each product builds on the last (one AI model becomes an app, a website and a robot).
 
-3. **One pedagogy across every technology.** Scratch, AI, mobile, web, robotics, embedded and IoT share the same cycle, rubric and Passport.
+3. **One pedagogy across every technology.** Scratch, AI, mobile, web, robotics, embedded and IoT share the same cycle, rubric and Maker Record.
 
-4. **The Student Passport.** Longitudinal, evidence-based proof of capability, including independence.
+4. **The Maker Record.** Longitudinal, evidence-based proof of capability, including independence.
 
 5. **Shipping as the standard.** Every week ends with a working build and a short presentation, and every module ends with a public showcase.
 
@@ -418,7 +418,7 @@ Together with the growing Project Library, these elements reinforce each other. 
 |------------------------|----------------------------------------------------------------------------------------------------|-------------------------------------|
 | B2C programs           | Program and cohort fees along the progression; premium advanced, competition and capstone programs | From launch                         |
 | B2B school contracts   | The SANEA School Program: pilot, then annual contracts, then expansion within each school          | From launch                         |
-| Platform and licensing | Curriculum and Passport platform for schools, Learning Engineer certification, licensed delivery   | Year 3+, only after standardization |
+| Platform and licensing | Curriculum and Maker Record platform for schools, Learning Engineer certification, licensed delivery   | Year 3+, only after standardization |
 
 **B2C is the validation and brand engine. B2B is the scale engine.** Both run from the start so that the pilot can tell us which deserves more investment. The platform layer is a future option, and the plan does not depend on it.
 
@@ -444,7 +444,7 @@ Each module is priced as a unit and paid **monthly** (three payments) or in full
 
 ## 9.4 B2B pricing
 
-Schools buy a delivery system, not seats in a course: curriculum, projects, Learning Engineers, instructor training, assessment, Passport, parent and school reporting, and program management. We will test four contract structures (**per student**, **per cohort**, **annual school contract**, and **hybrid**: a base program fee plus a per-student fee plus optional services). The hybrid is the most likely long-term model because it combines predictable and scalable revenue. Every contract has a **minimum cohort size or contract value**, and payment terms include a deposit or milestone payments to protect cash flow.
+Schools buy a delivery system, not seats in a course: curriculum, projects, Learning Engineers, instructor training, assessment, Maker Record, parent and school reporting, and program management. We will test four contract structures (**per student**, **per cohort**, **annual school contract**, and **hybrid**: a base program fee plus a per-student fee plus optional services). The hybrid is the most likely long-term model because it combines predictable and scalable revenue. Every contract has a **minimum cohort size or contract value**, and payment terms include a deposit or milestone payments to protect cash flow.
 
 ## 9.5 The Founding Cohort
 
@@ -480,7 +480,7 @@ We launch in a single governorate, Menoufia, and expand only after the Year 1 ga
 
 We do not ask schools for an annual commitment up front. We offer a **controlled pilot**: one cohort of 20–30 students (two or three groups of 10–12) for one 3-month module, a baseline assessment, the SANEA program, a final Demo Day and an **outcome report** covering student evidence, program metrics and a management summary. The first schools are not mainly a revenue source. Their job is to prove a **repeatable school implementation model**.
 
-**Sales assets:** school deck, one-pager, tailored pilot proposal, a sample Student Passport and a sample project. A real project persuades more than twenty pages of theory.
+**Sales assets:** school deck, one-pager, tailored pilot proposal, a sample Maker Record and a sample project. A real project persuades more than twenty pages of theory.
 
 ## 10.4 First-year targets (planning targets, not forecasts)
 
@@ -513,7 +513,7 @@ The operating goal is simple to state and hard to achieve: **if SANEA works for 
 
 | **Standardized**                                                                                                                                       | **Flexible**                                                                                                  |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| Learning cycle, project and Mission structure, rubrics, evidence requirements, Passport mapping, Session Framework, Instructor Playbook, quality gates | Instructor personality, examples, questions, coaching style, some activity timing, individual student support |
+| Learning cycle, project and Mission structure, rubrics, evidence requirements, Maker Record mapping, Session Framework, Instructor Playbook, quality gates | Instructor personality, examples, questions, coaching style, some activity timing, individual student support |
 
 ## 11.1 Learning Engineers
 
@@ -561,9 +561,9 @@ SANEA works with minors, publishes student work, and keeps a long-term record of
 
 Our marketing depends on showing student projects, so **public use always requires separate written parental consent** (and the student's own agreement), which can be withdrawn at any time. By default, public content shows the product and the process. Students' full names, schools and faces appear only with explicit consent.
 
-## 12.3 Student data and the Passport
+## 12.3 Student data and the Maker Record
 
-The Passport is a long-term personal record about minors. We will collect only what assessment needs, restrict access by role, let parents see and export their child's record, and set clear retention and deletion rules. All data handling will follow Egypt's Personal Data Protection Law (Law No. 151 of 2020).
+The Maker Record is a long-term personal record about minors. We will collect only what assessment needs, restrict access by role, let parents see and export their child's record, and set clear retention and deletion rules. All data handling will follow Egypt's Personal Data Protection Law (Law No. 151 of 2020).
 
 ## 12.4 Legal and regulatory
 
@@ -645,16 +645,16 @@ The model will contain: assumptions, B2C revenue, B2B revenue, variable costs, f
 
 # 14. How We Measure Success
 
-## 14.1 North Star: Verified Builder Progress
+## 14.1 main measure: Maker Score
 
-Neither the number of students, revenue nor sessions delivered measures SANEA's core value. Our North Star is **Verified Builder Progress**: the number of students who demonstrate a meaningful new capability **independently**, backed by shipped project evidence in the Passport. We do not use completion rate. A student can attend every session and still be unable to build something new when asked.
+Neither the number of students, revenue nor sessions delivered measures SANEA's core value. Our main measure is **Maker Score**: the number of students who demonstrate a meaningful new capability **independently**, backed by shipped project evidence in the Maker Record. We do not use completion rate. A student can attend every session and still be unable to build something new when asked.
 
 ## 14.2 The founder dashboard: ten numbers
 
 | **\#** | **Metric**                                     | **Group**             |
 |--------|------------------------------------------------|-----------------------|
 | 1      | Active students                                | Growth                |
-| 2      | Verified Builder Progress                      | Learning (North Star) |
+| 2      | Maker Score                      | Learning (main measure) |
 | 3      | Ship rate                                      | Learning              |
 | 4      | Independence progression                       | Learning              |
 | 5      | Renewal / progression rate                     | Customer              |
@@ -676,7 +676,7 @@ Every KPI has an owner and is linked to a decision. If ship rate falls, is the p
 | Market        | Menoufia                                                                                                      | 2–3 more Egyptian markets, chosen on demand, school opportunity, instructor supply and CAC    | National scale; Gulf pilot behind its own market-entry gate               |
 | Product       | Entry modules (Discover L1, Embedded S1) and the next modules as cohorts progress; first School Program pilot | All nine modules running; competition teams; challenge library and instructor guides complete | Capstone and competition programs; new tracks; platform capabilities      |
 | People        | Founders, small core team, first Learning Engineers                                                           | Functional leads; Learning Engineer certification                                             | Leadership across Education, Product, Operations, Growth, B2B and Finance |
-| Systems       | Playbook v1, Passport v1, unit-economics baseline                                                             | Passport v2, internal tools for proven pain points                                            | Platform for schools; licensing feasibility test                          |
+| Systems       | Playbook v1, Maker Record v1, unit-economics baseline                                                             | Maker Record v2, internal tools for proven pain points                                            | Platform for schools; licensing feasibility test                          |
 
 ## 15.1 Gates
 
@@ -710,7 +710,7 @@ If any gate is not met, we fix it before we expand. Expansion models are, in ord
 
 - **Ownership and vesting:** Alaa's founding share recognizes the founding work and prior contributions and is not subject to future vesting under the current proposal; Salah's and Aya's shares vest over 12 months. Alaa's prior expenses are recorded separately as capital, reimbursable amounts or otherwise. Investors commonly ask for longer founder vesting, so these terms may be revisited at the first round.
 
-- **IP assignment:** the brand, curriculum, Project Library, Mission framework, assessment framework, Passport, instructor materials and software belong to SANEA. Any pre-existing founder IP is assigned or licensed explicitly.
+- **IP assignment:** the brand, curriculum, Project Library, Mission framework, assessment framework, Maker Record, instructor materials and software belong to SANEA. Any pre-existing founder IP is assigned or licensed explicitly.
 
 - **Roles and decision rights:** functional decisions sit with the function owner; cross-functional decisions are coordinated; strategic decisions (new market, new investor, major borrowing, business-model change) require founder approval.
 
@@ -726,7 +726,7 @@ If any gate is not met, we fix it before we expand. Expansion models are, in ord
 |----------------------------------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | Founder-dependent quality                    | A great founder-led experience that a second instructor cannot reproduce is not a business. | Playbook, Session Framework, co-teaching, QA scoring; the delivery gate before expansion                                          |
 | Instructor supply                            | Capacity is the binding constraint on growth, and no founder teaches by default.            | Recruit engineering students and graduates; instructor guides for every session; certification path; advanced students as mentors |
-| Parents judge on price                       | Pushes SANEA back into course comparison.                                                   | Sell outcomes with evidence; Build Experience; Demo Days; Passport                                                                |
+| Parents judge on price                       | Pushes SANEA back into course comparison.                                                   | Sell outcomes with evidence; Build Experience; Demo Days; Maker Record                                                                |
 | Free school programming subject              | Some parents may feel the school already covers it.                                         | Position SANEA as going from coding to building and shipping                                                                      |
 | Long B2B sales cycle and late payment        | Slow revenue, cash strain.                                                                  | Pilot-first offer; deposits and milestone payments; minimum contract size                                                         |
 | School customization creep                   | Turns SANEA into a custom agency.                                                           | Standard / configurable / custom layers; limited custom scope                                                                     |
@@ -743,7 +743,7 @@ We are raising pre-seed capital to complete Year 1 (Prove). Capital will be rele
 
 | **Use of funds**               | **Purpose**                                                                        |
 |--------------------------------|------------------------------------------------------------------------------------|
-| Curriculum & instructor guides | Instructor guides for all nine modules, rubrics, placement builds, Passport v1     |
+| Curriculum & instructor guides | Instructor guides for all nine modules, rubrics, placement builds, Maker Record v1     |
 | People                         | First Learning Engineers and core operating team                                   |
 | Marketing & admissions         | Build Experiences, Demo Days, content, school sales                                |
 | Operations                     | Location, scheduling, student support, safeguarding                                |
@@ -783,9 +783,9 @@ These items are needed before this plan goes to investors. Each is marked "To co
 | SANEA Embedded & IoT          | Three 3-month semesters for ages 14–19: builder, embedded engineer, IoT product developer                |
 | Module                        | One 3-month level or semester: 12 weekly 2-hour sessions                                                 |
 | Placement build               | A short practical task that lets an experienced student skip ahead                                       |
-| Student Passport              | An evidence-based record of capability and independence                                                  |
+| Maker Record              | An evidence-based record of capability and independence                                                  |
 | Guidance level                | A tag on each piece of evidence showing how independently it was produced                                |
 | Anchor knowledge              | Core concepts each level must secure regardless of project                                               |
 | Build Experience              | A 60–90 minute taster in which a new student builds and demos something                                  |
 | Demo Day                      | The end-of-cohort event where students present and defend their products                                 |
-| Verified Builder Progress     | The North Star: students demonstrating a new capability independently, with evidence                     |
+| Maker Score     | The main measure: students demonstrating a new capability independently, with evidence                     |

@@ -1,20 +1,20 @@
 ---
 id: SANEA-BRF
 title: "SANEA Platform: product brief"
-version: 1.0.0
+version: 1.1.0
 status: draft
 owner: Alaa
-updated: 2026-12-13
+updated: 2026-12-14
 live_doc: https://claude.ai/artifact/S4q2dePmSUhjZJSmE5cn2q
 ---
 
 # SANEA Platform: product brief
 
-The SANEA platform runs the work around live classes: enrollment and payment, lessons and tasks, verified evidence in the Maker Record, and certificates. The MVP and its first content are delivered on 31 December 2026, ready for the holiday programs on 23 January 2027.
+The SANEA platform runs the work around live classes: enrollment and payment, lessons and tasks, verified evidence in the Maker Record, and certificates. The MVP and its first content are delivered by the end of December 2026, ready for the mid-year holiday programs in Q1 2027.
 
 ## Problem and users
 
-Today enrollment runs through Messenger and WhatsApp, payments are checked by hand, and a student's progress lives in the instructor's head. Parents cannot see proof of skill, and SANEA cannot measure its North Star.
+Today enrollment runs through Messenger and WhatsApp, payments are checked by hand, and a student's progress lives in the instructor's head. Parents cannot see proof of skill, and SANEA cannot measure its Maker Score.
 
 | User | Job on the platform |
 | --- | --- |
@@ -78,9 +78,9 @@ The MVP has 11 feature areas; the AI Build Coach and gamification follow in phas
 
 | Release | Date | Adds |
 | --- | --- | --- |
-| MVP | 31 Dec 2026 | The table above |
-| Phase 2 | Summer 2027 | AI Build Coach, XP and badges, parent portal, card payments, embedded Zoom |
-| Phase 3 | 2028 | Curriculum Studio, school accounts |
+| MVP | End of Dec 2026 | The table above |
+| Phase 2 | 2027, quarter to confirm | AI Build Coach, XP and badges, parent portal, card payments, embedded Zoom |
+| Phase 3 | 2027, quarter to confirm | Curriculum Studio, school accounts |
 
 ## Success measures
 
@@ -97,9 +97,9 @@ The MVP has 11 feature areas; the AI Build Coach and gamification follow in phas
 
 | Item | Detail | Response |
 | --- | --- | --- |
-| Time | 18 days to 31 Dec 2026 | Must items only; Should items (quizzes, parent report) may slip to 20 Jan 2027; every change goes through the docs repo |
+| Time | MVP due end of Dec 2026 | Must items only; Should items (quizzes, parent report) may slip to Q1 2027; every change goes through the docs repo |
 | Child data | Students under 18; Egypt PDPL, Law 151/2020 | Parent consent at registration; minimum data; staff access by assignment |
 | Arabic RTL | Arabic-first interface and certificates | RTL from day one; test Arabic PDF fonts |
 | Manual payments | Fake or duplicate proofs | Reference field, duplicate check, audit log |
 | Zoom | Embedded SDK needs licence and review | MVP uses links released only to enrolled students |
-| Team | Builder and product owner not named | Decide by 15 Dec 2026 |
+| Team | Builder and product owner not named | Decide first |

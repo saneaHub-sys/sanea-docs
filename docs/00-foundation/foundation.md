@@ -1,14 +1,16 @@
 ---
 id: SANEA-FND
 title: "SANEA Foundation"
-version: 1.0.0
-status: draft
+version: 1.1.0
+status: archived
 owner: Alaa
-updated: 2026-12-13
+updated: 2026-12-14
 live_doc: https://claude.ai/artifact/5bQxVho1fnfmN1ytbo68rF
 ---
 
 # SANEA Foundation
+
+Replaced by the [SANEA master document](master.md) on 14 December 2026.
 
 SANEA turns Egyptians aged 10–19 into builders: students make real projects in live groups, and each skill is proven by evidence in the Maker Record.
 
@@ -85,7 +87,7 @@ flowchart LR
 | Product Thinking | Can the student think about users and value? |
 | Communication & Collaboration | Can the student explain, present and work with others? |
 
-North Star: **Verified Builder Progress**, the number of approved Maker Record entries per active student per month.
+Main measure: **Maker Score | مؤشر الصانع**, the number of approved Maker Record entries per active student per month.
 
 ## Delivery and locations
 
@@ -141,7 +143,7 @@ Target: 300 paying students by 30 June 2027.
 
 | KPI | Definition | Target by June 2027 |
 | --- | --- | --- |
-| Verified Builder Progress (North Star) | Approved Maker Record evidence per active student per month | ≥ 2 |
+| Maker Score \| مؤشر الصانع | Approved Maker Record evidence per active student per month | ≥ 2 |
 | Paying students | Students with an approved enrollment that month | 300 |
 | Module completion | Students who finish the module they started | ≥ 80% |
 | Renewal | Students who enroll in the next module | ≥ 70% |

@@ -1,10 +1,10 @@
 ---
 id: SANEA-DEC
 title: "SANEA decision log"
-version: 1.0.0
+version: 1.1.0
 status: approved
 owner: Alaa
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # SANEA decision log
@@ -13,7 +13,10 @@ Newest first. A decision changes the documents it names in the same pull request
 
 | ID | Date | Decision | Affects | Decided by |
 | --- | --- | --- | --- | --- |
-| D-011 | 2026-12-13 | MVP and first content delivered 31 Dec 2026 | BRF, SRS, FND, plan | Alaa |
+| D-014 | 2026-12-14 | One master document replaces the Foundation | All | Alaa |
+| D-013 | 2026-12-14 | Dates: MVP end of December 2026; everything else in 2027 by quarter, no assumed days | All | Alaa |
+| D-012 | 2026-12-14 | "North Star" renamed Maker Score \| مؤشر الصانع | All | Alaa |
+| D-011 | 2026-12-13 | MVP and first content delivered end of December 2026 | BRF, SRS, FND, plan | Alaa |
 | D-010 | 2026-12-13 | Docs live in GitHub; every merge is a numbered revision | All | Alaa |
 | D-009 | 2026-12-13 | Student Passport renamed Maker Record \| سجل الصانع | All | Founders |
 | D-008 | 2026-12-13 | Name SANEA \| صانع only | All | Founders |

@@ -1,10 +1,10 @@
 ---
 id: SANEA-PRG-EMB
 title: "SANEA Embedded & IoT program"
-version: 0.2.0
+version: 0.2.1
 status: needs-update
 owner: Aya
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 <img src="../../assets/media/SANEA-PRG-EMB/media/e7c3f095413dabb6099e7974000185697dfd1621.png" title="SANEA logo" style="width:1.5625in;height:1.53125in" alt="SANEA | صانع logo (provisional crop)" />
@@ -65,7 +65,7 @@ Students never sit through a lecture before they’ve broken something. They ope
 
 > **Time allocation, as the weekly default:** 70% building · 20% testing/debugging · 10% theory (delivered as a 10–15 minute “unlock,” not a lecture). Two weeks shift the balance on purpose: Semester 2 Week 8 (soldering, almost all hardware) and Semester 3 Week 4 (Web Dashboard, almost all software).
 
-The North Star question for every module is never “What are we teaching?” It is always **“What are they building, and what will they be forced to discover?”**
+The guiding question for every module is never “What are we teaching?” It is always **“What are they building, and what will they be forced to discover?”**
 
 <span id="s2" class="anchor"></span>2. Program Structure at a Glance
 

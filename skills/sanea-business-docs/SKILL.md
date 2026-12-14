@@ -27,7 +27,7 @@ Use for any SANEA document for founders, investors, partners, schools, the platf
 - Programs: Discover (10–13, 6 levels), Software Engineering Fundamentals (14–19, JavaScript), Embedded & IoT, Web (Node.js), AI (Nile AI Builders), Mini Maker Camp.
 - Pricing: per month EGP 600–950 (Discover), 1,000 / 1,200 / 1,300 (Embedded semesters); module = 3 × monthly; manual payment by InstaPay, Vodafone Cash, bank transfer.
 - Evidence: Maker Record | سجل الصانع, with 7 domains, 4 scores and a guidance level per entry.
-- North Star: Verified Builder Progress = approved Maker Record entries per active student per month.
+- Maker Score | مؤشر الصانع (main measure) = approved Maker Record entries per active student per month.
 - 2027 target: 300 paying students by 30 June 2027.
 - Platform: MVP 6 Feb 2027 (React + Vite, Node.js, PostgreSQL); phase 2 AI Build Coach, XP and badges, parent portal, card payments; phase 3 Curriculum Studio and school accounts.
 - Market facts (cite source when used): Egypt MoE 2025/26 has 25,689,571 students and 62,690 schools; Programming & AI is a subject in first-year general secondary from 2025/26. Data law: PDPL, Law 151/2020.
