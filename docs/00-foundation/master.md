@@ -1,7 +1,7 @@
 ---
 id: SANEA-MASTER
 title: "SANEA master document"
-version: 1.1.0
+version: 1.2.0
 status: approved
 owner: Alaa
 updated: 2026-12-14
@@ -168,7 +168,7 @@ The platform MVP and first content are delivered at the end of December 2026. Ev
 | End of Dec 2026 | Platform MVP: registration with parent consent, catalog and groups, enrollment, payment review, lessons and sessions, tasks and review, Maker Record, certificates, Arabic RTL. Content: Fundamentals, Mini Maker Camp, Discover L1 |
 | Q1 2027 | Mid-year holiday: Mini Maker Camp, Fundamentals, free tasters. Round 1 starts with the second school term: Discover L1, Embedded & IoT S1, Web S1. Quizzes and weekly parent report added |
 | Q2–Q3 2027 | Round 1 Demo Days; next modules start |
-| Q4 2027 | School pilots; 1,000 students by year end |
+| Q4 2027 | 4 school pilots; 1,000 students enrolled during 2027 |
 | 2027, quarter to confirm | Platform phase 2: AI Build Coach, XP and badges, parent portal, card payments, embedded Zoom. Phase 3: Curriculum Studio, school accounts |
 
 Stack: React + Vite; Node.js; PostgreSQL; object storage; Bunny or Vimeo for recordings. Requirements: SRS v1.0.
@@ -184,18 +184,18 @@ Stack: React + Vite; Node.js; PostgreSQL; object storage; Bunny or Vimeo for rec
 
 ## 12. Targets and measures
 
-Target: 1,000 students by the end of 2027.
+Target: 1,000 students enrolled during 2027 (every student counts once) and 4 school pilots in Q4 2027.
 
 | Measure | Definition | Target |
 | --- | --- | --- |
 | Maker Score | Approved Maker Record entries per active student per month | ≥ 2 |
-| Students | Approved enrollments | 1,000 by end of 2027 |
+| Students | Approved enrollments | 1,000 enrolled during 2027 |
 | Module completion | Students who finish the module they started | ≥ 80% |
 | Renewal | Students who enroll in the next module | ≥ 70% |
 | Lead to paid | WhatsApp leads that pay within 30 days | ≥ 20% |
 | Parent satisfaction | Survey at module end | ≥ 4.5 / 5 |
 | Payment review time | Proof upload to decision | ≤ 24 h |
-| School pilots | Schools running a pilot | Q4 2027, number to set |
+| School pilots | Schools running a pilot | 4 in Q4 2027 |
 
 ## 13. Open decisions
 
@@ -207,5 +207,5 @@ Target: 1,000 students by the end of 2027.
 - [ ] Kit partner supplier
 - [ ] Legal entity status and registered name
 - [ ] Funding: amount and use, or self-funded
-- [ ] 1,000 students: count active at the end of 2027, or total enrolled during 2027?
-- [ ] Number of school pilots in Q4 2027
+- [ ] Schools for the 4 pilots
+- [ ] Pilot fee per school

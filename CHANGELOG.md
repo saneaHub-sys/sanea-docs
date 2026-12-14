@@ -6,6 +6,9 @@ Format: `- <DOC-ID> vX.Y.Z: what changed (#PR)`
 
 ## [Unreleased]
 
+- SANEA-BP v3.1.0, SANEA-MASTER v1.2.0: 1,000 students enrolled during 2027; 4 school pilots in Q4 2027.
+- SANEA-DEC v1.3.0: decisions D-019, D-020.
+
 - SANEA-BP v3.0.0: business plan rewritten for 2027: 1,000 students, schools in Q4, roadmap by quarter.
 - SANEA-PRG-SHEETS v1.0.0: one-page sheets for Discover, Fundamentals, Embedded & IoT, Web, AI, Mini Maker Camp.
 - SANEA-PRG-DIS, SANEA-PRG-EMB, SANEA-PRG-WEB v0.3.0: mode, Maker Record, progression mode, prices and Fundamentals path added; month labels removed.

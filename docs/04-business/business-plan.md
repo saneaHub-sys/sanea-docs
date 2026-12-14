@@ -1,7 +1,7 @@
 ---
 id: SANEA-BP
 title: "SANEA business plan 2027"
-version: 3.0.0
+version: 3.1.0
 status: review
 owner: Alaa
 updated: 2026-12-14
@@ -10,7 +10,7 @@ live_doc: https://claude.ai/artifact/WQTMPi8Xvvsqnv7mo1bcKF
 
 # SANEA business plan 2027
 
-SANEA | صانع aims for 1,000 students by the end of 2027, online across Egypt and in person in Greater Cairo and Monufia, with school pilots in Q4 2027.
+SANEA | صانع aims for 1,000 students enrolled during 2027, online across Egypt and in person in Greater Cairo and Monufia, with 4 school pilots in Q4 2027.
 
 ## 1. Summary
 
@@ -19,8 +19,8 @@ SANEA | صانع aims for 1,000 students by the end of 2027, online across Egypt
 | Offer | Live, project-based technology programs for ages 10–19, with every skill proven in the Maker Record |
 | Programs | Discover (10–13); Fundamentals, then Web, Embedded & IoT or AI (14–19); holiday camps and workshops |
 | Where | Online across Egypt; in person or hybrid in Greater Cairo and Monufia |
-| Customers | Parents (B2C) all year; schools from Q4 2027 |
-| Target | 1,000 students by the end of 2027 |
+| Customers | Parents (B2C) all year; 4 school pilots in Q4 2027 |
+| Target | 1,000 students enrolled during 2027 (every student counts once) |
 | Main measure | Maker Score \| مؤشر الصانع: approved Maker Record entries per active student per month |
 | Platform | MVP at the end of December 2026 |
 | Team | Alaa (CEO, 50%), Aya (content, 25%), Salah (marketing and sales, 25%) |
@@ -108,7 +108,7 @@ The platform MVP and first content arrive in December 2026; programs run all yea
 ```mermaid
 flowchart LR
   D["Dec 2026: platform MVP, first content, registration opens 20 December"] --> Q1["Q1 2027: holiday camps, free tasters, Round 1 starts, quizzes and parent report"]
-  Q1 --> Q2["Q2 2027: Round 1 Demo Days, next modules start"] --> Q3["Q3 2027: modules continue"] --> Q4["Q4 2027: school pilots, 1,000 students by year end"]
+  Q1 --> Q2["Q2 2027: Round 1 Demo Days, next modules start"] --> Q3["Q3 2027: modules continue"] --> Q4["Q4 2027: 4 school pilots, 1,000 students enrolled in 2027"]
   X["2027, quarter to confirm: platform phase 2 (AI Build Coach, XP and badges, parent portal, card payments) and phase 3 (Curriculum Studio, school accounts)"]
 ```
 
@@ -116,7 +116,7 @@ Modules last 3 months, so each round's Demo Days open the next modules. The mid-
 
 ## 8. Go-to-market
 
-Parents (B2C) all year; schools by pilot from Q4 2027.
+Parents (B2C) all year; 4 school pilots in Q4 2027.
 
 **B2C engine**: build video → free taster → WhatsApp lead (one keyword per program) → registration with consent → module → Demo Day → renewal and referral.
 
@@ -136,7 +136,7 @@ Parents (B2C) all year; schools by pilot from Q4 2027.
 
 Instructor capacity is the limit on growth; groups stay at 10–12.
 
-- If 1,000 students are active at the same time, SANEA runs 84–100 groups.
+- 1,000 students enrolled across 2027 fill 84–100 group places; the number of groups running at once depends on how enrollments spread across quarters.
 - Instructors teach with a session guide, rubric and Maker Record mapping for every lesson; style may vary, the method may not.
 - Quality checks: session observation, review time (≤ 72 h), Maker Score per group, parent survey per module.
 - Instructors come from engineering students and graduates; advanced students mentor younger groups.
@@ -203,7 +203,7 @@ Open: each founder's experience and weekly time commitment; advisors.
 
 Funding is open: amount, instrument (equity, SAFE or other) and use split come from the 2027 monthly budget.
 
-- [ ] 1,000 students: count active at the end of 2027, or total enrolled during 2027?
+- [ ] Schools for the 4 pilots
 - [ ] Funding amount and instrument, or self-funded
 - [ ] 2027 monthly budget and break-even month
 - [ ] Instructor pay model, rate and hiring plan by quarter
