@@ -86,9 +86,11 @@ The parent pays and watches progress; the student builds and earns evidence. Bot
 ```mermaid
 flowchart TB
   subgraph Parent
+    direction TB
     P1[Sees a build video or alumni story] --> P2[Messages WhatsApp: program word] --> P3[Gives consent, uploads payment] --> P4[Gets the weekly progress report] --> P5[Watches Demo Day, sees evidence] --> P6[Renews; holiday fee is credited]
   end
   subgraph Student
+    direction TB
     S1[Joins a free 90-minute taster] --> S2["Placement chat (14+: short test)"] --> S3[Gets an account and a group] --> S4[Builds live, submits, is reviewed] --> S5[Earns Maker Record entries] --> S6[Starts the next level or track]
     S6 -- next module --> S4
   end
