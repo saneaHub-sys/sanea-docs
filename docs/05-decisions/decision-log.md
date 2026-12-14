@@ -1,7 +1,7 @@
 ---
 id: SANEA-DEC
 title: "SANEA decision log"
-version: 1.2.0
+version: 1.3.0
 status: approved
 owner: Alaa
 updated: 2026-12-14
@@ -13,6 +13,8 @@ Newest first. A decision changes the documents it names in the same pull request
 
 | ID | Date | Decision | Affects | Decided by |
 | --- | --- | --- | --- | --- |
+| D-020 | 2026-12-14 | 4 school pilots in Q4 2027 | BP, MASTER | Alaa |
+| D-019 | 2026-12-14 | 1,000 = students enrolled during 2027; every student counts once | BP, MASTER | Alaa |
 | D-018 | 2026-12-14 | Programs documented twice: short program sheets for parents and marketing; full curricula for instructors | Programs | Alaa |
 | D-017 | 2026-12-14 | Business plan covers 2027 only; years 2-3 and the Gulf pilot removed | BP | Alaa |
 | D-016 | 2026-12-14 | School (B2B) pilots start in Q4 2027 | BP, MASTER | Alaa |
