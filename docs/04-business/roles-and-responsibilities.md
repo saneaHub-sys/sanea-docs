@@ -1,10 +1,10 @@
 ---
 id: SANEA-ROLES
 title: "SANEA roles and responsibilities"
-version: 1.1.0
-status: needs-update
+version: 1.1.1
+status: review
 owner: Alaa
-updated: 2026-12-13
+updated: 2026-12-14
 lang: ar
 dir: rtl
 ---

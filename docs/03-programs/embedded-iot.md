@@ -1,8 +1,8 @@
 ---
 id: SANEA-PRG-EMB
 title: "SANEA Embedded & IoT program"
-version: 0.2.1
-status: needs-update
+version: 0.3.0
+status: review
 owner: Aya
 updated: 2026-12-14
 ---
@@ -77,11 +77,19 @@ The guiding question for every module is never “What are we teaching?” It is
 
 Three semesters = 36 challenges = 36 shipped builds = 36 portfolio artifacts by graduation.
 
-**Who it is for:** ages 14–19, from grade 9 to the first year of university. No prior coding or electronics is needed for Semester 1.
+**Who it is for:** ages 14–19, from grade 9 to the first year of university. No prior coding or electronics is needed for Semester 1; Software Engineering Fundamentals is recommended first.
 
 **Schedule:** each semester is one 3-month module of 12 weekly sessions, 2 hours each (24 contact hours). One week = one challenge.
 
 **Group size:** 10–12 students per instructor, so every student gets hands-on coaching during the build.
+
+**Mode:** live groups online across Egypt, or in person or hybrid in Greater Cairo and Monufia. Online hardware work starts on the Wokwi simulator.
+
+**Evidence:** reviewed builds become Maker Record | سجل الصانع entries (domain, four scores, guidance level); each module ends with Demo Day and a certificate.
+
+**Progression mode:** mastery; the next lesson opens when the lesson quiz is passed and all tasks are submitted.
+
+**Price (EGP per month):** Semester 1 1,000, Semester 2 1,200, Semester 3 1,300.
 
 **Entry and progression:** Semester 1 is open entry. Semester 2 requires Semester 1 or a short placement build (wire and program a sensor-driven Arduino circuit). Semester 3 requires Semester 2 or an equivalent placement. Students completing SANEA Discover Level 6 may take the Semester 1 placement and join an accelerated group.
 
@@ -114,15 +122,15 @@ Two clusters matter most for how this program is sequenced:
 
 2. **Research/innovation-fair cluster** (ISEF Egypt, EISTF, STEM Schools Capstone, IC-SIT, Robotics for Good) — rewards an original problem, real data, and a defensible engineering story. This is exactly what Semester 3’s IoT data-logging, dashboard, and pitch weeks are built around.
 
-Competition Calendar Alignment
+What Each Semester Prepares For
 
-Egyptian robotics nationals cluster around November–February, and research/innovation fairs cluster around Q1–Q2 (roughly January–July). The program’s 36-week, 3-semester structure is designed to be run on a school-year calendar so that its outputs land right before both windows:
+Egyptian robotics nationals cluster around November–February, and research/innovation fairs cluster around Q1–Q2 (roughly January–July). Round 1 starts with the second school term in Q1 2027, so each group's competition entry is planned from its own start month. What each semester prepares students for:
 
-| **Program Phase**                                             | **Calendar Fit** | **What Students Walk In With**                                                                                                                                                                                                         |
+| **Program Phase**                                             | **Length**     | **What Students Walk In With**                                                                                                                                                                                                         |
 |---------------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Semester 1 (Weeks 1–12) — Become a Builder**                | Aug–Oct          | A tuned drivebase, line follower, and obstacle robot — ready to form or join an FLL/VEX/RoboCupJunior rookie team right as those seasons kick off                                                                                      |
-| **Semester 2 (Weeks 1–12) — Become an Embedded Engineer**     | Nov–Jan          | Sensor integration, debugging discipline, and a soldered build — exactly the reliability robotics nationals (VEX/FLL finals, RoboCupJunior) demand in Dec–Feb, plus early research-project skills for an ISEF Egypt / EISTF submission |
-| **Semester 3 (Weeks 1–12) — Become an IoT Product Developer** | Feb–Apr          | A cloud-connected product, a real logged dataset, and a rehearsed judge-facing pitch — ready for ISEF Egypt, EISTF, STEM Schools Capstone, IC-SIT, or Robotics for Good in the Mar–Jul window                                          |
+| **Semester 1 (Weeks 1–12) — Become a Builder**                | Months 1–3       | A tuned drivebase, line follower, and obstacle robot — ready to form or join an FLL/VEX/RoboCupJunior rookie team                                                                                      |
+| **Semester 2 (Weeks 1–12) — Become an Embedded Engineer**     | Months 4–6       | Sensor integration, debugging discipline, and a soldered build — exactly the reliability robotics nationals (VEX/FLL finals, RoboCupJunior) demand, plus early research-project skills for an ISEF Egypt / EISTF submission |
+| **Semester 3 (Weeks 1–12) — Become an IoT Product Developer** | Months 7–9       | A cloud-connected product, a real logged dataset, and a rehearsed judge-facing pitch — ready for ISEF Egypt, EISTF, STEM Schools Capstone, IC-SIT, or Robotics for Good                                          |
 
 This alignment is revisited explicitly at the end of every semester in a “Competition Readiness Review,” now naming the specific Egyptian competitions each cohort is ready for (see Sections 4–6).
 

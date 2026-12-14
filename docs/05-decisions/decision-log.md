@@ -1,7 +1,7 @@
 ---
 id: SANEA-DEC
 title: "SANEA decision log"
-version: 1.1.0
+version: 1.2.0
 status: approved
 owner: Alaa
 updated: 2026-12-14
@@ -13,6 +13,10 @@ Newest first. A decision changes the documents it names in the same pull request
 
 | ID | Date | Decision | Affects | Decided by |
 | --- | --- | --- | --- | --- |
+| D-018 | 2026-12-14 | Programs documented twice: short program sheets for parents and marketing; full curricula for instructors | Programs | Alaa |
+| D-017 | 2026-12-14 | Business plan covers 2027 only; years 2-3 and the Gulf pilot removed | BP | Alaa |
+| D-016 | 2026-12-14 | School (B2B) pilots start in Q4 2027 | BP, MASTER | Alaa |
+| D-015 | 2026-12-14 | Target: 1,000 students by the end of 2027 | BP, MASTER | Alaa |
 | D-014 | 2026-12-14 | One master document replaces the Foundation | All | Alaa |
 | D-013 | 2026-12-14 | Dates: MVP end of December 2026; everything else in 2027 by quarter, no assumed days | All | Alaa |
 | D-012 | 2026-12-14 | "North Star" renamed Maker Score \| مؤشر الصانع | All | Alaa |

@@ -1,10 +1,10 @@
 ---
 id: SANEA-PRG-DIS
 title: "SANEA Discover curriculum roadmap"
-version: 0.2.0
-status: needs-update
+version: 0.3.0
+status: review
 owner: Aya
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 <img src="../../assets/media/SANEA-PRG-DIS/media/e7c3f095413dabb6099e7974000185697dfd1621.png" title="SANEA logo" style="width:1.45833in;height:1.42708in" alt="SANEA | صانع logo (provisional crop)" />
@@ -95,11 +95,19 @@ Small experiments (Level 1) → structured projects (Level 2) → AI tools (Leve
 
 Who It Is For and How It Runs
 
-**Ages:** 10–13. Students who reach 14 continue into SANEA Embedded & IoT (ages 14–19).
+**Ages:** 10–13. At 14 students continue into Software Engineering Fundamentals, or into SANEA Embedded & IoT Semester 1 after a placement build.
 
 **Schedule:** one 2-hour session per week, 12 sessions per Level (24 contact hours). Each Level is sold and run as one 3-month module.
 
 **Group size:** 10–12 students per instructor.
+
+**Mode:** live groups online across Egypt, or in person or hybrid in Greater Cairo and Monufia. Online hardware work starts on the Wokwi simulator.
+
+**Evidence:** reviewed builds become Maker Record | سجل الصانع entries (domain, four scores, guidance level); each module ends with Demo Day and a certificate.
+
+**Progression mode:** lessons open with each session; quizzes count toward progress but do not lock the next lesson.
+
+**Price (EGP per month):** L1 600, L2 650, L3 750, L4 800, L5 800, L6 950.
 
 **Entry and order:** Levels 1–2 are taken in order; a student with Scratch experience may enter at Level 2 after a short placement task. Levels 3–6 form one connected journey, because Levels 4–6 reuse the AI model trained in Level 3. A student joining at Level 4, 5 or 6 must complete Level 3 first or use the instructor’s reference Waste Classifier model.
 

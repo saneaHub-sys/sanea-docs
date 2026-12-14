@@ -1,8 +1,8 @@
 ---
 id: SANEA-PRG-WEB
 title: "SANEA Web program (Node.js)"
-version: 0.2.1
-status: needs-update
+version: 0.3.0
+status: review
 owner: Aya
 updated: 2026-12-14
 ---
@@ -81,6 +81,14 @@ Three semesters = 36 challenges = 36 shipped builds = 36 portfolio artifacts by 
 
 **Schedule:** each semester is one 3-month module of 12 weekly sessions, 2 hours each (24 contact hours), in groups of 10–12.
 
+**Mode:** live groups online across Egypt, or in person or hybrid in Greater Cairo and Monufia. Online hardware work starts on the Wokwi simulator.
+
+**Evidence:** reviewed builds become Maker Record | سجل الصانع entries (domain, four scores, guidance level); each module ends with Demo Day and a certificate.
+
+**Progression mode:** mastery; the next lesson opens when the lesson quiz is passed and all tasks are submitted.
+
+**Price:** to set.
+
 **Why Node.js:** students use one language, JavaScript, for the browser, the server, the tests and the tooling. Every week of Semester 1 already runs on Node.js through npm and Vite, Semester 2 builds the first Express API, and Semester 3 grows it into a full product with a real database.
 
 **Entry and progression:** Semester 2 requires Semester 1 or a placement build (a small interactive page that fetches data). Semester 3 requires Semester 2 or a placement build (a React page that reads from an Express route).
@@ -105,13 +113,13 @@ Egypt’s competition landscape for teen software/web builders is less centraliz
 | **University-hosted hackathons (GDG chapter events, TechX Egypt, IEEE student-branch events like Dev Duel/Sudo-i, AISprint)** | Team hackathons, 1–5 members, workshop-supported                                     | Primarily university, increasingly open to strong senior high-schoolers | Scattered through the year (varies by host)                    | Rapid full-stack building, live demo, judged pitch                                |
 | **Robotics for Good Youth Challenge Egypt**                                                                                   | Robot/AI/software solution to a themed global social challenge                       | Ages 10–18                                                              | Aligned with the global “AI for Good” calendar                 | Applying software to a real social problem, presenting to an international panel  |
 
-Competition Calendar Alignment
+What Each Semester Prepares For
 
-| **Program Phase**                                                | **Calendar Fit** | **What Students Walk In With**                                                                                                                                                                                               |
+| **Program Phase**                                                | **Length**     | **What Students Walk In With**                                                                                                                                                                                               |
 |------------------------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Semester 1 (Aug–Oct) — Become a Web Builder**                  | Aug–Oct          | A live, deployed personal site — ready groundwork for any fair requiring a public artifact                                                                                                                                   |
-| **Semester 2 (Nov–Jan) — Become a Front-End Engineer**           | Nov–Jan          | A debugged, interactive app and a personal debugging checklist — the technical depth ISEF/EISTF panels look for, and the dev-tools fluency EYCC’s web track rewards                                                          |
-| **Semester 3 (Feb–Apr) — Become a Full-Stack Product Developer** | Feb–Apr          | A real deployed product with a database, security hardening, and a rehearsed pitch — ready for ISEF Egypt, EISTF, STEM Schools Capstone, IC-SIT, EYCC’s advanced track, or a university hackathon team in the Mar–Jul window |
+| **Semester 1 — Become a Web Builder**                  | Months 1–3       | A live, deployed personal site — ready groundwork for any fair requiring a public artifact                                                                                                                                   |
+| **Semester 2 — Become a Front-End Engineer**           | Months 4–6       | A debugged, interactive app and a personal debugging checklist — the technical depth ISEF/EISTF panels look for, and the dev-tools fluency EYCC’s web track rewards                                                          |
+| **Semester 3 — Become a Full-Stack Product Developer** | Months 7–9       | A real deployed product with a database, security hardening, and a rehearsed pitch — ready for ISEF Egypt, EISTF, STEM Schools Capstone, IC-SIT, EYCC’s advanced track, or a university hackathon team |
 
 This alignment is revisited explicitly at the end of every semester in a “Competition Readiness Review”.
 

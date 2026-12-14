@@ -11,8 +11,8 @@ This repository is the single approved source for SANEA's business, product and 
 | `docs/00-foundation` | Master document (start here); Foundation (archived) | Alaa |
 | `docs/01-product` | Product brief, SRS v1.0 | Alaa |
 | `docs/02-strategy` | Launch plan, AI Tutor | Salah, Aya |
-| `docs/03-programs` | Discover, Embedded & IoT, Web (Node.js) | Aya |
-| `docs/04-business` | Business plan, roles (Arabic) | Alaa |
+| `docs/03-programs` | Program sheets (parents, marketing); full curricula: Discover, Embedded & IoT, Web (Node.js) | Aya |
+| `docs/04-business` | Business plan 2027, roles (Arabic) | Alaa |
 | `docs/05-decisions` | Decision log | Alaa |
 | `content/` | Lessons loaded into the platform | Aya |
 | `plan/` | MVP and content delivery, 14-31 Dec 2026 | Alaa |
@@ -20,7 +20,7 @@ This repository is the single approved source for SANEA's business, product and 
 | `originals/` | Word and PDF files the docs were imported from (read only) | - |
 | `assets/` | Logo and images | - |
 
-Docs with `status: needs-update` were imported before the 13 December decisions and still need the SANEA-wide changes (see `docs/05-decisions`).
+Start with `docs/00-foundation/master.md`. Docs with `status: review` wait for founder approval.
 
 ## How a revision works
 
