@@ -1,0 +1,38 @@
+name: Revision request
+description: Ask for a change to a SANEA document or content
+title: "[Revision] "
+labels: ["revision"]
+body:
+  - type: dropdown
+    id: doc
+    attributes:
+      label: Document
+      options:
+        - Foundation (SANEA-FND)
+        - Product brief (SANEA-BRF)
+        - SRS (SANEA-SRS)
+        - Launch plan (SANEA-LCH)
+        - AI Tutor (SANEA-AIT)
+        - Business plan (SANEA-BP)
+        - Roles (SANEA-ROLES)
+        - Program: Discover / Embedded / Web / Fundamentals
+        - Lesson content
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+      description: Quote the current text and write the new text or rule.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      options: ["patch: wording", "minor: new or changed rule, section or price", "major: scope change"]

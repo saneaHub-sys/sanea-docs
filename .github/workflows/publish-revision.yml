@@ -1,0 +1,81 @@
+name: Publish revision
+
+# Every merge to main that touches docs, content, plan or skills becomes one numbered
+# revision: rev-001, rev-002, ... with DOCX/HTML files attached to a GitHub Release.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "content/**"
+      - "plan/**"
+      - "skills/**"
+      - "CHANGELOG.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-revision
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: "!contains(github.event.head_commit.message, '[skip revision]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install pandoc
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq pandoc zip
+
+      - name: Build DOCX and HTML
+        run: bash scripts/build.sh
+
+      - name: Next revision number
+        id: rev
+        run: |
+          last=$(git tag -l 'rev-*' | sed 's/rev-//' | sort -n | tail -1)
+          next=$(( ${last:-0} + 1 ))
+          tag=$(printf 'rev-%03d' "$next")
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "date=$(TZ=Africa/Cairo date +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+
+      - name: Release notes from CHANGELOG
+        run: |
+          awk '/^## \[Unreleased\]/{f=1;next} /^## \[/{f=0} f' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "No changelog lines for this revision." > notes.md
+          { echo; echo "### Documents in this revision"; echo; \
+            grep -H -m1 '^version:' $(find docs content -name '*.md' ! -name README.md ! -path '*/templates/*' | sort) \
+            | sed 's#^\(.*\)\.md:version: #- `\1` v#'; } >> notes.md
+
+      - name: Stamp CHANGELOG with the revision
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import re, os
+          tag, date = os.environ["TAG"], os.environ["DATE"]
+          s = open("CHANGELOG.md", encoding="utf-8").read()
+          s = s.replace("## [Unreleased]", f"## [Unreleased]\n\n## [{tag}] - {date}", 1)
+          open("CHANGELOG.md", "w", encoding="utf-8").write(s)
+          PY
+          git config user.name "sanea-bot"
+          git config user.email "sanea-bot@users.noreply.github.com"
+          git commit -am "chore: stamp ${TAG} [skip revision]" && git push
+        env:
+          TAG: ${{ steps.rev.outputs.tag }}
+          DATE: ${{ steps.rev.outputs.date }}
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.rev.outputs.tag }}
+          name: "Revision ${{ steps.rev.outputs.tag }} (${{ steps.rev.outputs.date }})"
+          body_path: notes.md
+          files: |
+            dist/sanea-docs.zip
+            dist/docx/*.docx
