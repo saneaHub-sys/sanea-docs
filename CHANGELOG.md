@@ -6,6 +6,8 @@ Format: `- <DOC-ID> vX.Y.Z: what changed (#PR)`
 
 ## [Unreleased]
 
+## [rev-001] - 2026-12-14
+
 - SANEA-BP v3.1.0, SANEA-MASTER v1.2.0: 1,000 students enrolled during 2027; 4 school pilots in Q4 2027.
 - SANEA-DEC v1.3.0: decisions D-019, D-020.
 
