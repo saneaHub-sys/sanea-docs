@@ -1,10 +1,10 @@
 ---
 id: SANEA-SRS
 title: "SANEA Platform: software requirements specification"
-version: 1.0.0
+version: 1.1.0
 status: draft
 owner: Alaa
-updated: 2026-12-13
+updated: 2026-12-14
 live_doc: https://claude.ai/artifact/KtS7Pi3BvK4H8DJtzYzr7v
 ---
 
@@ -14,7 +14,7 @@ This SRS replaces "SANA3 MVP Functional Requirements & Frontend Implementation S
 
 ## 1. Purpose, scope and changes
 
-The MVP (delivery 31 December 2026) supports live classes for students aged 10–19: enrollment, manual payment, groups and sessions, lessons, tasks, the Maker Record, quizzes, certificates and parent reports. Requirement IDs below are binding; items marked Phase 2 are designed for but not built.
+The MVP (delivery end of December 2026) supports live classes for students aged 10–19: enrollment, manual payment, groups and sessions, lessons, tasks, the Maker Record, quizzes, certificates and parent reports. Requirement IDs below are binding; items marked Phase 2 are designed for but not built.
 
 **Changes from spec v0.1**
 
@@ -24,7 +24,7 @@ The MVP (delivery 31 December 2026) supports live classes for students aged 10�
 | C2 | Video lessons, Zoom optional | Live group sessions are the core; lessons belong to a group's session | SANEA teaches live |
 | C3 | No group entity | Group (cohort) with mode, location, schedule, instructor, capacity 12 | Groups of 10–12 |
 | C4 | Quiz pass unlocks next lesson | Ages 10–13: lessons unlock by schedule; quiz counts for progress only. Ages 14+: v0.1 rule kept | Fits younger learners |
-| C5 | No evidence record | Maker Record entry on each approved task | North Star |
+| C5 | No evidence record | Maker Record entry on each approved task | Maker Score |
 | C6 | Parent data only, no consent | Recorded parent consent at registration; media consent separate | PDPL, Law 151/2020 |
 | C7 | Module price = base − discount | Kept; base = 3 × monthly price; monthly instalments allowed | Current price list |
 | C8 | Backend not chosen | Node.js, PostgreSQL | Team stack |
@@ -163,7 +163,7 @@ v0.1 rules AUTH-01–06 and ENR-01–08 stand unless changed here.
 | MR-02 | Tasks marked "evidence task" require a Maker Record entry before approval completes. | MVP |
 | MR-03 | Student sees their Maker Record: entries by domain, guidance trend, linked builds. | MVP |
 | MR-04 | Shareable Maker Record page: off by default; for students under 18 it switches on only with parent approval; shows first name only, no contact data. | MVP |
-| MR-05 | Verified Builder Progress = approved entries per active student per month, on the Admin dashboard. | MVP |
+| MR-05 | Maker Score = approved entries per active student per month, on the Admin dashboard. | MVP |
 
 ## 8. Requirements: quizzes, progression, certificates, reports, admin
 
@@ -180,7 +180,7 @@ v0.1 rules AUTH-01–06 and ENR-01–08 stand unless changed here.
 | CRT-03 | Correction re-issues with a new version; the old code shows "replaced". | MVP |
 | RPT-01 | Weekly parent report per student: attendance, tasks done, new Maker Record entries, next session; sent Thursday by WhatsApp link or email. | MVP |
 | RPT-02 | Instructor dashboard: group attendance, overdue reviews, students at risk (2 absences or 2 missed tasks). | MVP |
-| RPT-03 | Admin dashboard: paying students, revenue due and received, Verified Builder Progress, completion, renewal. | MVP |
+| RPT-03 | Admin dashboard: paying students, revenue due and received, Maker Score, completion, renewal. | MVP |
 | NTF-01 | Notifications by email and WhatsApp link: application status, payment decision, session change, review result. | MVP |
 | ADM-01 | Users, roles and scoped assignments; disable account. | MVP |
 | ADM-02 | Audit log: payment decisions, grade changes, role changes, certificate issue and correction, consent changes. | MVP |

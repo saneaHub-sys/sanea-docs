@@ -8,7 +8,7 @@ This repository is the single approved source for SANEA's business, product and 
 
 | Folder | Contents | Owner |
 | --- | --- | --- |
-| `docs/00-foundation` | Foundation: identity, programs, pricing, team, KPIs | Alaa |
+| `docs/00-foundation` | Master document (start here); Foundation (archived) | Alaa |
 | `docs/01-product` | Product brief, SRS v1.0 | Alaa |
 | `docs/02-strategy` | Launch plan, AI Tutor | Salah, Aya |
 | `docs/03-programs` | Discover, Embedded & IoT, Web (Node.js) | Aya |

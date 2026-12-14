@@ -1,10 +1,10 @@
 ---
 id: SANEA-BP
 title: "SANEA business plan"
-version: 2.0.0
+version: 2.0.1
 status: needs-update
 owner: Alaa
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 <img src="../../assets/media/SANEA-BP/media/e7c3f095413dabb6099e7974000185697dfd1621.png" style="width:1.35417in;height:1.33333in" />
@@ -645,16 +645,16 @@ The model will contain: assumptions, B2C revenue, B2B revenue, variable costs, f
 
 # 14. How We Measure Success
 
-## 14.1 North Star: Verified Builder Progress
+## 14.1 main measure: Maker Score
 
-Neither the number of students, revenue nor sessions delivered measures SANEA's core value. Our North Star is **Verified Builder Progress**: the number of students who demonstrate a meaningful new capability **independently**, backed by shipped project evidence in the Passport. We do not use completion rate. A student can attend every session and still be unable to build something new when asked.
+Neither the number of students, revenue nor sessions delivered measures SANEA's core value. Our main measure is **Maker Score**: the number of students who demonstrate a meaningful new capability **independently**, backed by shipped project evidence in the Passport. We do not use completion rate. A student can attend every session and still be unable to build something new when asked.
 
 ## 14.2 The founder dashboard: ten numbers
 
 | **\#** | **Metric**                                     | **Group**             |
 |--------|------------------------------------------------|-----------------------|
 | 1      | Active students                                | Growth                |
-| 2      | Verified Builder Progress                      | Learning (North Star) |
+| 2      | Maker Score                      | Learning (main measure) |
 | 3      | Ship rate                                      | Learning              |
 | 4      | Independence progression                       | Learning              |
 | 5      | Renewal / progression rate                     | Customer              |
@@ -788,4 +788,4 @@ These items are needed before this plan goes to investors. Each is marked "To co
 | Anchor knowledge              | Core concepts each level must secure regardless of project                                               |
 | Build Experience              | A 60–90 minute taster in which a new student builds and demos something                                  |
 | Demo Day                      | The end-of-cohort event where students present and defend their products                                 |
-| Verified Builder Progress     | The North Star: students demonstrating a new capability independently, with evidence                     |
+| Maker Score     | The main measure: students demonstrating a new capability independently, with evidence                     |
