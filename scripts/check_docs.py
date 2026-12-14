@@ -29,7 +29,7 @@ RETIRED = {
     r"Baccalaureate": "(program retired)",
     r"\bWebCraft\b": "SANEA Web",
 }
-ALLOW_WORDS = ("retired", "replaces", "renamed", "formerly", "v0.1", "previously")
+ALLOW_WORDS = ("retired", "old page", "replaces", "renamed", "formerly", "v0.1", "previously")
 
 
 def git(*args):

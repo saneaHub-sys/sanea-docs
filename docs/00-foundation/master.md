@@ -136,7 +136,7 @@ Videos of real builds reach about 5 times more people than image posts on the ص
 | 2 | Alumni stories: «البداية واحدة… والطرق كتير» | Reels, Stories | Trust |
 | 3 | Free 90-minute taster workshops | Online | Leads |
 | 4 | WhatsApp click-to-chat link with one keyword per program | All posts | Count leads by program |
-| 5 | Invite people who reacted to follow; move the Gen Z Coders audience (1,449 followers) to the صانع page | Facebook | Followers |
+| 5 | Invite people who reacted to follow; move the audience of the old page Gen Z Coders (1,449 followers) to the صانع page | Facebook | Followers |
 | 6 | Demo Day clips, with parent media consent | Reels | Proof |
 | 7 | Parent evening at the last holiday session, with a path recommendation | Live | Enrollment |
 | 8 | Holiday fee credited toward the first module | Offer | Conversion |
