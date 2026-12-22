@@ -54,6 +54,7 @@ SANEA's difference: one journey, one method, measured independence.
 | --- | --- | --- |
 | Program tuition | Students × module price × renewal | Q1 2027 |
 | Camps | Seats × camp fee; fee credited to the first module | Q1 2027 |
+| Workshops | Seats × workshop fee | To set |
 | Kit referral | Margin from a partner supplier | Supplier to confirm |
 | School pilots | Pilot fee, then annual contract | Q4 2027 |
 
@@ -74,6 +75,7 @@ Modules last 3 months, so each round's Demo Days open the next modules. The mid-
 | Facebook, Instagram, TikTok | Build videos and alumni stories (video reaches about 5× image posts on the صانع page) |
 | WhatsApp | Leads, counted by program keyword; weekly parent report |
 | Camps (mid-year holiday, on demand) | One finished product; fee credited toward the first module |
+| Workshops (on demand, in person) | One 3 h build; a short first contact with SANEA |
 | Parent groups | Greater Cairo, Monufia, national groups |
 | Referrals | Credit for both families |
 | Meta ads | One video with a Send Message button at registration peaks |
@@ -153,7 +155,7 @@ Funding is open: amount, instrument (equity, SAFE or other) and use split come f
 - [ ] Funding amount and instrument, or self-funded
 - [ ] 2027 monthly budget and break-even month
 - [ ] Instructor pay model, rate and hiring plan by quarter
-- [ ] Prices: Fundamentals, Smart Systems, Web, camps
+- [ ] Prices: Fundamentals, Smart Systems, Web, camps, workshops
 - [ ] In-person locations in Greater Cairo and Monufia
 - [ ] Kit partner supplier
 - [ ] Legal entity and Ministry requirements for school programs
