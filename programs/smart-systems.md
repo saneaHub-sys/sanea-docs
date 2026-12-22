@@ -1,34 +1,39 @@
 # SANEA Smart Systems · ages 14–19
 
-Dec 14, 2026 · @Sane3
+Dec 22, 2026 · @Sane3
+
+From a first Arduino circuit to an IoT product that solves a daily problem and can be sold. Every semester ends with a product the student can show.
 
 ## Sheet
 
 | Item | Detail |
 | --- | --- |
 | Length | 3 semesters; each 12 sessions × 2 h, one a week |
-| Entry | S1 by placement; S2 and S3 after the previous semester or a placement build |
-| Needs | Own kit: Arduino (S1), components and soldering tools (S2), ESP32 and sensors (S3); online students start on the Wokwi simulator |
+| Entry | S1 by Fundamentals L1 Basic, the Maker: Smart Systems camp, or a placement build; S2 and S3 after the previous semester or a placement build |
+| Needs | Own kit: Arduino (S1), ESP32, relay and sensors (S2); laptop with Node-RED; Android phone with MIT AI2 Companion (S2); online students start on the Wokwi simulator |
+| Safety | Low-voltage loads only (12 V max); no mains wiring |
 | Competitions | FLL, FTC, ISEF Egypt, Robotics for Good, IC-SIT |
 
 | Semester | Capstone | EGP / month |
 | --- | --- | --- |
-| S1 Become a Builder | "My Invention": an original robot or device | 1,000 |
-| S2 Become an Embedded Engineer | Documented embedded product | 1,200 |
-| S3 Become an IoT Product Developer | Cloud-connected product with dashboard and pitch | 1,300 |
+| S1 Become a Builder | Device that solves a home problem | 1,000 |
+| S2 Become a Connected Builder | IoT system for a daily problem, with Node-RED dashboard and phone app | 1,200 |
+| S3 Become an IoT Product Maker | Market-ready product with price, marketing kit and pitch | 1,300 |
 
 ## Camp: Maker: Smart Systems
 
-Product: a smart room model that lights itself, opens its door and raises an alarm, controlled from a phone.
+Ages 15–19 · in person or hybrid · 6 sessions × 2 h. Crash course of S1 and S2: sessions 1–3 are S1 weeks 6–8, sessions 4–6 are S2 weeks 4–8. Product: an obstacle-avoiding robot on the network, run from a Node-RED dashboard and a phone app the student builds.
 
-| Session | Feature | Knowledge | Done when |
-| --- | --- | --- | --- |
-| 1 | Room light | Digital output, breadboard, timing | LED switches on and off on schedule |
-| 2 | Automatic light | Light sensor, analog input, threshold | Light turns on when the room is dark |
-| 3 | Automatic door | Servo, distance sensor | Door opens when someone is near |
-| 4 | Intruder alarm | Motion sensor, buzzer, conditions | Alarm sounds only when armed |
-| 5 | Phone control | Bluetooth module, serial commands | Phone turns the light and door on and off |
-| 6 | Full room and demo | Integration, testing, presenting | All four features work together in a demo |
+| Session | From | Feature | Knowledge | Done when |
+| --- | --- | --- | --- | --- |
+| 1 | S1 | Robot drive base | ESP32, motor driver, PWM speed, turning | Robot drives straight and turns on command |
+| 2 | S1 | Robot senses obstacles | Ultrasonic ranging, thresholds, decision logic | Stops and turns before hitting a wall |
+| 3 | S1 | Obstacle-avoiding robot | Servo sensor scan, choosing the clear side, I2C OLED status, battery | Finishes the obstacle course on its own |
+| 4 | S2 | Robot on the network | ESP32 WiFi, MQTT publish / subscribe, local broker | Robot sends distance and battery and obeys commands over MQTT |
+| 5 | S2 | IoT system in Node-RED | Node-RED flows, dashboard, Telegram alert node | Dashboard shows live data, switches the robot's mode and sends an alert |
+| 6 | S2 | Phone app and demo | App Inventor screens, buttons, HTTP to Node-RED | Phone app drives the robot and shows its readings; system demoed |
+
+Before session 4: Node-RED installed on each laptop; phone and laptop on the same WiFi.
 
 ## Week by week
 
@@ -36,49 +41,49 @@ Product: a smart room model that lights itself, opens its door and raises an ala
 
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | SOS rescue light | Digital output, timing, breadboarding | Blinks the SOS pattern | Building |
-| 2 | Smart traffic light | State sequencing, timing | 3 LEDs follow real timing | Problem Solving |
-| 3 | Automatic door | Sensor input, servo, thresholds | Door opens on motion | Building |
-| 4 | Smart lamp | Analog sensing, PWM dimming | Lamp dims with room light | Design |
-| 5 | Security alarm | Multi-input logic, buzzer | Triggers on motion or entry | Debugging & Testing |
-| 6 | Robot chassis and drivebase | Motor driver, calibration | Drives straight and turns on command | Building |
-| 7 | Line follower | IR sensing, feedback control | Follows the course line | Technical Decision-Making |
-| 8 | Obstacle-avoiding robot | Ultrasonic ranging, decision logic | Avoids every obstacle on the course | Building |
-| 9 | Bluetooth-controlled robot | Serial communication, command parsing | App drives the robot | Design |
-| 10 | Smart parking system | Integration, multi-sensor states | Gate and occupancy display agree | Product Thinking |
-| 11 | Robot challenge arena | Weeks 6–9 combined | One robot completes a multi-stage course | Debugging & Testing |
-| 12 | Capstone: "My Invention" | Self-selected S1 toolkit | Original invention works and is presented | Communication & Collaboration |
+| 1 | SOS light | Arduino, digital output, breadboard, timing | Blinks the SOS pattern | Building |
+| 2 | Smart traffic light | Sequencing, states, timing | 3 LEDs follow real timing | Problem Solving |
+| 3 | Automatic night light | Light sensor, analog input, threshold | Turns on only when dark | Building |
+| 4 | Door alarm | Motion and door sensors, buzzer, conditions | Alarm only when armed | Design |
+| 5 | Fridge-door alert | `millis()` timers, combining inputs | Beeps if the door stays open 30 s | Product Thinking |
+| 6 | Robot drive base | Motor driver, PWM speed, turning | Drives straight and turns on command | Building |
+| 7 | Robot senses obstacles | Ultrasonic ranging, decision logic | Stops before hitting a wall | Problem Solving |
+| 8 | Obstacle-avoiding robot | Servo sensor scan, choosing the clear side | Finishes the obstacle course alone | Technical Decision-Making |
+| 9 | Phone-controlled robot | Bluetooth, serial commands | Phone app drives the robot | Building |
+| 10 | Debugging lab | Multimeter, isolate → test → verify | Planted faults found and fixed | Debugging & Testing |
+| 11 | Home problem sprint | Problem statement, sketch, parts list | Problem and plan approved | Product Thinking |
+| 12 | Capstone: My Invention | S1 toolkit | Device solves a home problem; demoed | Communication & Collaboration |
 
-### S2 Become an Embedded Engineer
-
-| Wk | Feature | Knowledge | Done when | Evidence |
-| --- | --- | --- | --- | --- |
-| 1 | Weather station | Libraries, I2C display | Temperature and humidity on the LCD | Building |
-| 2 | Smart fan controller | Relay, hysteresis | Fan switches without flicker | Problem Solving |
-| 3 | Interrupt doorbell | Hardware interrupts, ISR limits | Bell responds while another task runs | Building |
-| 4 | Multi-sensor dashboard | I2C addressing, code structure | LCD cycles through four readings | Design |
-| 5 | RFID access control | SPI, UID matching | Known card opens the lock; access logged | Debugging & Testing |
-| 6 | Robotic arm | Multi-servo PWM, motion sequences | Arm picks and places an object | Building |
-| 7 | Two-way serial devices | UART framing, message protocol | Sensor node reports to base station | Technical Decision-Making |
-| 8 | Soldered mini project | Soldering, layout planning | Perfboard version of an earlier build works | Building |
-| 9 | Battery-powered device | Regulators, mAh runtime estimate | Runs on battery; runtime estimate checked | Design |
-| 10 | Debugging bootcamp | Multimeter, isolate → test → hypothesise → verify | Booby-trapped circuit restored | Debugging & Testing |
-| 11 | Maze solver or mini sumo | S2 toolkit combined | Robot completes the challenge | Debugging & Testing |
-| 12 | Capstone: embedded product review | S2 toolkit, independent | Product works and is documented | Communication & Collaboration |
-
-### S3 Become an IoT Product Developer
+### S2 Become a Connected Builder
 
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | WiFi weather station | WiFi, HTTP requests | ESP32 uploads readings to the cloud | Building |
-| 2 | MQTT smart switch | MQTT topics, publish and subscribe | Switch obeys published commands | Problem Solving |
-| 3 | Realtime plant monitor | Firebase, JSON trees | Moisture visible live; optional auto-watering | Design |
-| 4 | Web dashboard | HTML and JS just in time, reading cloud data | Dashboard shows live data | Design |
-| 5 | Phone app control | App widgets to pins, mobile UI | App controls the device | Product Thinking |
-| 6 | Data logger | SD card or cloud history, CSV | Week of data logged and summarised | Building |
-| 7 | Over-the-air updates | OTA workflow | New firmware installed without a cable | Technical Decision-Making |
-| 8 | Motion alert | Telegram bot or email API, events | Motion sends an alert (optional snapshot) | Building |
-| 9 | TinyML on the ESP32 | Data collection, Edge Impulse, deployment | On-device classifier works | Design |
-| 10 | Team smart city or agriculture system | S3 toolkit at team scale | Several devices report to one dashboard | Communication & Collaboration |
-| 11 | Startup prototype sprint | Scoping under time pressure | MVP with name, user and working core feature | Product Thinking |
-| 12 | Capstone Demo Day | Whole program toolkit | Final product demoed and pitched | Communication & Collaboration |
+| 1 | ESP32 on WiFi | ESP32, WiFi, reading sensors | Readings print over WiFi | Building |
+| 2 | Status screen | I2C OLED, libraries | Screen shows live readings | Building |
+| 3 | Switching real loads safely | Relay module, low-voltage loads, safety rules | Relay switches a 12 V pump or lamp safely | Technical Decision-Making |
+| 4 | Devices talk: MQTT | Publish / subscribe, topics, local broker | Two devices exchange messages | Problem Solving |
+| 5 | Node-RED flows | Nodes, logic, debugging flows | Flow reacts to sensor messages | Design |
+| 6 | Node-RED dashboard | Gauges, buttons, charts | Dashboard shows data and controls a device | Design |
+| 7 | Alerts | Telegram node, conditions, rate limits | Alert reaches the phone once per event | Product Thinking |
+| 8 | Phone app | App Inventor screens, buttons, HTTP to Node-RED | App controls the device and shows readings | Product Thinking |
+| 9 | Data history | Logging, daily summary, charts | A week of data charted | Building |
+| 10 | Guided system: water tank monitor | Water level sensing, pump relay, dashboard, app, alerts | Pump stops when full; app shows level | Debugging & Testing |
+| 11 | Team system sprint | Choosing a daily problem, system diagram | Diagram and parts list approved | Communication & Collaboration |
+| 12 | Capstone: IoT system | S2 toolkit | System solves a daily problem; demoed | Communication & Collaboration |
+
+### S3 Become an IoT Product Maker
+
+| Wk | Feature | Knowledge | Done when | Evidence |
+| --- | --- | --- | --- | --- |
+| 1 | Users and problem | Interviewing 3 users, problem statement | Problem confirmed by real users | Product Thinking |
+| 2 | Spec and cost | Requirements, bill of materials, cost per unit | Spec and BOM written | Design |
+| 3 | Reliable firmware | State machines, watchdog, WiFi reconnect | Runs 24 h without a reset | Debugging & Testing |
+| 4 | Power and enclosure | Battery, sleep modes, case design | Runs on battery inside its case | Building |
+| 5 | Cloud access | Cloud MQTT or Firebase, passwords, TLS basics | Works from outside the home network | Technical Decision-Making |
+| 6 | Over-the-air updates | OTA workflow, versioning | New firmware installed without a cable | Building |
+| 7 | Smart feature | Rules on data or a TinyML model | Device detects a pattern on its own | Problem Solving |
+| 8 | User testing | Test with 2 real users, fix list | Top 3 issues fixed | Debugging & Testing |
+| 9 | Product polish | App UX, onboarding, setup steps | New user sets it up without help | Design |
+| 10 | Price and market | Cost, price, target buyer, channel | One-page business case | Product Thinking |
+| 11 | Marketing kit | Landing page, 30-second demo video, one-pager | Kit published | Communication & Collaboration |
+| 12 | Demo Day and pitch | Whole program toolkit | Product demoed and pitched | Communication & Collaboration |

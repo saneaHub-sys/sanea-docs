@@ -22,7 +22,7 @@ Theme: **البداية واحدة… والطرق كتير**. Main post at 7–
 | Mon 14 Dec | Reel: the four alumni stories cut into 40 seconds, ending with "كلهم بدأوا من نفس النقطة. إنت هتبدأ منين؟" | Poll: "تحب تبني إيه؟" Website / Smart device / Game | Close the story series and open the question |
 | Tue 15 Dec | Reel + carousel: the SANEA map. A two-week camp leads into each program: Discover for 10–13; Software Engineering Fundamentals (C++), Smart Systems and Web for 14–19 | Quiz: "أنهي مسار يناسبك؟" | Explain the offer in one picture |
 | Wed 16 Dec | Reel: a 10–13 student showing a Scratch game, with the parent's reaction. Caption speaks to parents | Countdown sticker to 20 December | Discover for parents of 10–13 |
-| Thu 17 Dec | Reel: a teen's smart room build (light, door, alarm, phone control), problem first, build second | Behind the scenes: preparing kits and the lab | Smart Systems for 14–19 |
+| Thu 17 Dec | Reel: a teen's obstacle-avoiding robot run from a Node-RED dashboard and a phone app, problem first, build second | Behind the scenes: preparing kits and the lab | Smart Systems for 14–19 |
 | Fri 18 Dec | Facebook Live, 30 minutes, 8 pm: "اسأل صانع". Alaa answers parents and students on choosing a path | Reminders 2 hours and 15 minutes before | Answer objections live and collect leads |
 | Sat 19 Dec | Carousel: everything a parent asks (ages, schedule, prices, place or online, kits, group of 10–12, what the child builds) | "بكرة" countdown + Q&A box | Remove friction before opening |
 | Sun 20 Dec | Registration opens: 45-second video + pinned post with one link per program, and the founding-cohort benefit | Every story links to registration | Convert |
@@ -48,7 +48,7 @@ Open registration on 20 December for the holiday camps first, with Round 1 of th
 | --- | --- | --- | --- |
 | Mini Maker Camp | 10–13 | 23 Jan – 4 Feb | Discover L1 |
 | Maker: Fundamentals Basic | 14–19 | 23 Jan – 4 Feb | Fundamentals Basic |
-| Maker: Smart Systems | 14–19 | 23 Jan – 4 Feb | Smart Systems S1 |
+| Maker: Smart Systems | 15–19 | 23 Jan – 4 Feb, in person or hybrid | Smart Systems S1 |
 | Maker: Web | 14–19 | 23 Jan – 4 Feb | Web S1 |
 | Round 1: Discover L1, Fundamentals Basic, Smart Systems S1, Web S1 | 10–13 / 14–19 | From the week of 6 Feb | Next modules |
 
@@ -68,7 +68,7 @@ Each camp runs 6 sessions × 2 h across the two weeks, live online with in-perso
 | --- | --- |
 | Mini Maker Camp | Smart Recycling Robot: story, game, AI model, phone scanner, web page, servo sorter |
 | Maker: Fundamentals Basic | Canteen order app in C++ that saves the day's sales |
-| Maker: Smart Systems | Smart room: auto light, automatic door, alarm, phone control |
+| Maker: Smart Systems | Obstacle-avoiding robot on MQTT, Node-RED dashboard and App Inventor phone app |
 | Maker: Web | Live registration site for a school event |
 
 ## 

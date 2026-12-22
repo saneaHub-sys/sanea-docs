@@ -7,7 +7,7 @@
 | [business-plan-2027.md](business-plan-2027.md) · [PDF with diagrams](business-plan-2027.pdf) | Market, Business Model Canvas, pricing, 2027 plan, operations, finance, risks |
 | [programs/discover.md](programs/discover.md) | SANEA Discover, Mini Maker Camp |
 | [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Fundamentals Basic and Advanced (C++), Maker camps |
-| [programs/smart-systems.md](programs/smart-systems.md) | SANEA Smart Systems, Maker: Smart Systems |
+| [programs/smart-systems.md](programs/smart-systems.md) | SANEA Smart Systems (Arduino → IoT product), Maker: Smart Systems camp |
 | [programs/web.md](programs/web.md) | SANEA Web, Maker: Web |
 | [launch-plan.md](launch-plan.md) | Registration launch from 20 December |
 | [srs.md](srs.md) · [PDF with diagrams](srs.pdf) | Platform requirements v1.1: camps, placement, feature-cycle lessons, gamification, platform journey |
