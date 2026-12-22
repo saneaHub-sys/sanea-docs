@@ -32,18 +32,20 @@ Dec 14, 2026 · @Sane3
 
 ## 3. Service types
 
-|  | Camp | Program |
-| --- | --- | --- |
-| Depth | Crash version of one program, no depth | Full program, step by step |
-| Format | 6 sessions × 2 h over 2 weeks | Modules of 12 sessions × 2 h |
-| When | Mid-year holiday or on demand | All year |
-| Output | One finished product, Maker Record entries | Capstone per module, Maker Record, certificate |
-| Entry | Open to the age group | Placement |
-| Fee | Credited toward the first program module | Monthly; InstaPay, Vodafone Cash or bank transfer |
-| Hardware | Simulator online, SANEA kits in person | Simulator online, own kit later |
-| Group | 10–12 students, live, ages 10–13 and 14–19 apart | Same |
-| Place | Online across Egypt; in person or hybrid in Greater Cairo and Monufia | Same |
-| Parents | Consent at registration; final demo | Consent at registration; weekly report; Demo Day each module |
+|  | Workshop | Camp | Program |
+| --- | --- | --- | --- |
+| Depth | One build on one topic, not tied to a program | Crash version of one program, no depth | Full program, step by step |
+| Format | 1 session × 3 h | 6 sessions × 2 h over 2 weeks | Modules of 12 sessions × 2 h |
+| When | On demand | Mid-year holiday or on demand | All year |
+| Output | One working build, Maker Record entry | One finished product, Maker Record entries | Capstone per module, Maker Record, certificate |
+| Entry | Open to the workshop's age range | Open to the age group | Placement |
+| Fee | One payment (to set) | Credited toward the first program module | Monthly; InstaPay, Vodafone Cash or bank transfer |
+| Hardware | SANEA kits, pre-wired | Simulator online, SANEA kits in person | Simulator online, own kit later |
+| Group | 10–12 students | 10–12 students, live, ages 10–13 and 14–19 apart | Same as camp |
+| Place | In person in Greater Cairo and Monufia | Online across Egypt; in person or hybrid in Greater Cairo and Monufia | Same as camp |
+| Parents | Consent at registration | Consent at registration; final demo | Consent at registration; weekly report; Demo Day each module |
+
+Current workshop: Sanea Voice (15–19), details in [programs/workshops.md](programs/workshops.md).
 
 ## 4. Roles
 
@@ -66,4 +68,5 @@ Dec 14, 2026 · @Sane3
 | [Software Engineering Fundamentals](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, two Maker camps, week by week Basic and Advanced |
 | [SANEA Smart Systems](https://claude.ai/artifact/NGECJwvKAqXmnvRcbEpJQU) | Sheet, Maker: Smart Systems, week by week S1–S3 |
 | [SANEA Web](https://claude.ai/artifact/2KqWXFT9kKgFTuAtSKKgFL) | Sheet, Maker: Web, week by week S1–S3 |
+| [Workshops](programs/workshops.md) | Sanea Voice workshop |
 | [Launch plan](https://claude.ai/artifact/UHLN67PHKrQJoftQa9aP2A) | Registration launch from 20 December |
