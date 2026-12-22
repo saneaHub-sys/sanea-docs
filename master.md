@@ -65,7 +65,7 @@ Current workshop: Sanea Voice (15–19), details in [programs/workshops.md](prog
 | [Learning journey and programs matrix](https://claude.ai/artifact/VqRNk2oYQZvjz8QsqtBMJV) | Programs by age, camp → program, the student and parent journey |
 | [Business plan 2027](https://claude.ai/artifact/WQTMPi8Xvvsqnv7mo1bcKF) | Market, Business Model Canvas, pricing rules, 2027 plan, operations, finance, equity, risks |
 | [SANEA Discover](https://claude.ai/artifact/ASwGRiLQSsMQq8Nzgq45En) | Sheet, Mini Maker Camp, week by week L1–L6 |
-| [Software Engineering Fundamentals](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, two Maker camps, week by week Basic and Advanced |
+| [Software Engineering Fundamentals](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, week by week L1 Basic and L2 Advanced; direct registration, no camp |
 | [SANEA Smart Systems](https://claude.ai/artifact/NGECJwvKAqXmnvRcbEpJQU) | Sheet, Maker: Smart Systems, week by week S1–S3 |
 | [SANEA Web](https://claude.ai/artifact/2KqWXFT9kKgFTuAtSKKgFL) | Sheet, Maker: Web, week by week S1–S3 |
 | [Workshops](programs/workshops.md) | Sanea Voice workshop |

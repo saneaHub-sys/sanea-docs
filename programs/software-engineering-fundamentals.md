@@ -10,7 +10,7 @@ Product for both levels: a booking system for a PlayStation café or a football 
 | --- | --- |
 | Language | C++ (g++ and VS Code; online compiler in L1 for students without setup) |
 | Length | 2 levels; each 12 sessions × 2 h, one a week |
-| Entry | L1 Basic: placement, no experience needed; L2 Advanced: L1 or a placement build |
+| Entry | Direct registration, no camp. L1 Basic: no experience needed; L2 Advanced: L1 or a placement build |
 | Needs | Laptop; free GitHub account; VS Code and g++ installed before L2 |
 | Provided by SANEA | Ready phone booking page (HTML) that calls the student's API in L2; students write all logic and the server |
 | Leads to | L1: SANEA Smart Systems S1 or SANEA Web S1; L2: required for Web S2 |
@@ -20,34 +20,6 @@ Product for both levels: a booking system for a PlayStation café or a football 
 | --- | --- | --- |
 | L1 Basic | Console booking system for one venue | Variables, decisions, loops, arrays, vectors, structs, functions, files, testing, Git |
 | L2 Advanced | Booking server: customers book from their phones, owner page with password | OOP, data structures (map, queue, stack, sorting, binary search, Big-O), JSON, HTTP API, concurrency |
-
-## Camps
-
-### Maker: Fundamentals Basic
-
-Product: a console booking system for one PlayStation café: shows the day, takes bookings, refuses clashes and saves the day.
-
-| Session | Feature | Knowledge | Done when |
-| --- | --- | --- | --- |
-| 1 | Show today's schedule | Compile and run, `cout`, strings | Every hour prints with its price |
-| 2 | Book a slot | `int`, `double`, `cin`, arithmetic | 2 hours on a PS5 gives the right price |
-| 3 | Refuse wrong bookings | `if`/`else`, comparisons | Wrong hour or taken slot refused |
-| 4 | A full day of bookings | `while`, `for`, running total | Day's income correct |
-| 5 | Schedule as data | `std::vector`, `struct` | New device needs no new code |
-| 6 | Save the day and demo | `ofstream`; presenting | Bookings survive a restart; student demos it |
-
-### Maker: Fundamentals Advanced
-
-Product: a booking server that a phone page books through.
-
-| Session | Feature | Knowledge | Done when |
-| --- | --- | --- | --- |
-| 1 | Booking as a class | Class, constructor, private members | Invalid booking rejected by the class |
-| 2 | Find a customer fast | `std::map`, lookup vs loop | Booking found by phone number |
-| 3 | Waiting list | `std::queue` | Cancelled slot goes to the first in line |
-| 4 | Save as JSON | JSON, nlohmann/json | Saved and reloaded unchanged |
-| 5 | Booking API | GET, status codes, cpp-httplib | Phone page shows free slots |
-| 6 | Book from the phone and demo | POST, request body | Phone books a slot; schedule updates |
 
 ## Week by week
 

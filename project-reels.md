@@ -6,7 +6,7 @@ Dec 14, 2026 · @Sane3
 
 | Item | Rule |
 | --- | --- |
-| Reels | 5, one per camp product |
+| Reels | 5, one per camp or program product |
 | Length | 20–30 s |
 | Order | Working result in the first 2 s, then how it was built, then end card |
 | Footage | Screen recordings (Scratch, Teachable Machine, App Inventor, VS Code terminal, browser, Wokwi simulator) plus simple motion graphics; no filming |
@@ -33,7 +33,7 @@ Dec 14, 2026 · @Sane3
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #برمجة\_للأطفال #روبوتات #ذكاء\_اصطناعي
 
-## Reel 2: Booking system · Maker: Fundamentals Basic · 14–19
+## Reel 2: Booking system · Fundamentals L1 Basic · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Dec 14, 2026 · @Sane3
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #تعليم\_البرمجة #هندسة\_البرمجيات #برمجة
 
-## Reel 3: Booking server · Maker: Fundamentals Advanced · 14–19
+## Reel 3: Booking server · Fundamentals L2 Advanced · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |

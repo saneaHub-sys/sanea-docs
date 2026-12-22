@@ -6,7 +6,7 @@
 | [learning-journey-and-programs-matrix.pdf](learning-journey-and-programs-matrix.pdf) | Programs matrix, learning journey and full journey (reel to referral) |
 | [business-plan-2027.md](business-plan-2027.md) · [PDF with diagrams](business-plan-2027.pdf) | Market, Business Model Canvas, pricing, 2027 plan, operations, finance, risks |
 | [programs/discover.md](programs/discover.md) | SANEA Discover, Mini Maker Camp |
-| [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Fundamentals Basic and Advanced (C++), Maker camps |
+| [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Fundamentals L1 Basic and L2 Advanced (C++), direct registration |
 | [programs/smart-systems.md](programs/smart-systems.md) | SANEA Smart Systems (Arduino → IoT product), Maker: Smart Systems camp |
 | [programs/web.md](programs/web.md) | SANEA Web, Maker: Web |
 | [programs/workshops.md](programs/workshops.md) | Sanea Voice workshop |
