@@ -67,7 +67,7 @@ Each camp runs 6 sessions × 2 h across the two weeks, live online with in-perso
 | Camp | Product shown on the last day |
 | --- | --- |
 | Mini Maker Camp | Smart Recycling Robot: story, game, AI model, phone scanner, web page, servo sorter |
-| Maker: Fundamentals Basic | Canteen order app in C++ that saves the day's sales |
+| Maker: Fundamentals Basic | Booking system in C++ for a PlayStation café that refuses clashes and saves the day |
 | Maker: Smart Systems | Obstacle-avoiding robot on MQTT, Node-RED dashboard and App Inventor phone app |
 | Maker: Web | Live registration site for a school event |
 
