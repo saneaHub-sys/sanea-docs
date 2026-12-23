@@ -65,7 +65,7 @@ Current workshops: Sanea Voice (15–19) and Booking System in 3 Hours (14–19,
 | [Learning journey and programs matrix](https://claude.ai/artifact/VqRNk2oYQZvjz8QsqtBMJV) | Programs by age, camp → program, the student and parent journey |
 | [Business plan 2027](https://claude.ai/artifact/WQTMPi8Xvvsqnv7mo1bcKF) | Market, Business Model Canvas, pricing rules, 2027 plan, operations, finance, equity, risks |
 | [SANEA Tech Explorer](https://claude.ai/artifact/ASwGRiLQSsMQq8Nzgq45En) | Sheet, Mini Maker Camp, week by week L1–L6 |
-| [Software Maker](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, week by week L1 Basic and L2 Advanced; direct registration, no camp |
+| [Software Maker](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, week by week M1–M3 (C++ or Python); direct registration, no camp |
 | [SANEA IoT Maker](https://claude.ai/artifact/NGECJwvKAqXmnvRcbEpJQU) | Sheet, IoT Maker Camp, week by week S1–S3 |
 | [SANEA Web Maker](https://claude.ai/artifact/2KqWXFT9kKgFTuAtSKKgFL) | Sheet, Web Maker Camp, week by week S1–S3 |
 | [Workshops](programs/workshops.md) | Sanea Voice; Booking System in 3 Hours |

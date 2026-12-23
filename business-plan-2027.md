@@ -48,8 +48,8 @@ SANEA's difference: one journey, one method, measured independence.
 | --- | --- | --- | --- |
 | Public Maker Record | A page per project with video, evidence and a QR code; grows with every level | The record stays with SANEA; leaving means leaving it | To build (platform) |
 | Projects that build on each other | Camp robot → IoT S1 car → S2 Scooter Guard → S3 own product; L2 game → L3 AI controller → L5 site | A competitor must copy the whole journey, not one course | In the programs |
-| Partner network | Cafés, gyms and pitches that receive student booking systems, sites and tournaments | Real users and a local channel take time to build | To start |
-| SANEA kits and tools | SANEA kits sold to students, or a recommended parts list from partner shops; SANEA booking page; lab files | Hardware and tools tuned to the curriculum | Students buy; kit price: to set |
+| Partner network | Shops, cafés, gyms and pitches that receive student cashier programs, AI shop assistants, sites and tournaments | Real users and a local channel take time to build | To start |
+| SANEA kits and tools | SANEA kits sold to students, or a recommended parts list from partner shops; SANEA chat and orders pages; lab files | Hardware and tools tuned to the curriculum | Students buy; kit price: to set |
 | SANEA League | Yearly event: robot car race, Scooter Guard hackathon, Demo Day | A community and reel source competitors lack | To plan (date to set) |
 | Egyptian Arabic and weekly parent report | Content in Egyptian Arabic; a WhatsApp report every Thursday | Trust built week by week | In the platform plan |
 | Instructor system | Session guides, rubrics, instructor certificate | Quality stays the same as SANEA grows | To build |

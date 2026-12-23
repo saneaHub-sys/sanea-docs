@@ -24,16 +24,16 @@ One session, one working build. Free for students of the program each workshop b
 
 ## Booking System in 3 Hours · ages 14–19
 
-The way into Software Maker, which has no camp. The student leaves with a working first version of the L1 product.
+The way into Software Maker, which has no camp. The student leaves with a working console program and a taste of the M1 method.
 
 | Item | Detail |
 | --- | --- |
 | Length | 1 session × 3 h, in person or online |
 | Product | Console booking system for a PlayStation café: shows the day's slots, books one, refuses a clash, prints the day's income |
 | Needs | Laptop; online C++ compiler (nothing to install) |
-| Program | Software Maker; free for Software Maker students, run during L1 as a first build day |
-| Leads to | For guests: Software Maker L1 Basic (keyword SOFTWARE) |
-| Fee | Free for Software Maker students; guests: to set; whether a guest fee is credited to L1: to confirm |
+| Program | Software Maker; free for Software Maker students, run during M1 as a first build day |
+| Leads to | For guests: Software Maker M1 (keyword SOFTWARE) |
+| Fee | Free for Software Maker students; guests: to set; whether a guest fee is credited to M1: to confirm |
 
 | Time | Step | Knowledge | Done when |
 | --- | --- | --- | --- |

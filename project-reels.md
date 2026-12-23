@@ -33,42 +33,42 @@ Dec 14, 2026 · @Sane3
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #برمجة\_للأطفال #روبوتات #ذكاء\_اصطناعي
 
-## Reel 2: Booking system · Software Maker L1 Basic · 14–19
+## Reel 2: Shop Cashier · Software Maker M1 · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
-| 0–2 s | PlayStation café notebook full of crossed-out bookings | محل البلايستيشن لسه بيحجز في كشكول؟ |
-| 2–5 s | Terminal prints today's schedule with prices | ١. مواعيد اليوم |
-| 5–9 s | User books 2 hours on a PS5; price appears | ٢. يحجز ويحسب |
-| 9–12 s | Same slot typed again → "Slot taken" | ٣. ما يقبلش حجزين في نفس الميعاد |
-| 12–16 s | Full day booked → day's income | ٤. دخل اليوم |
-| 16–19 s | Code: one new line adds a device | ٥. جهاز جديد من غير كود جديد |
-| 19–22 s | Program restarts; bookings still there | ٦. بيحفظ اليوم |
-| 22–25 s | End card | أساسيات هندسة البرمجيات / Software Maker |
+| 0–2 s | Shop owner adding prices on a calculator, paper receipts | المحل لسه بيحسب بالآلة الحاسبة؟ |
+| 2–5 s | Terminal shows the product list with prices | ١. المنتجات والأسعار |
+| 5–9 s | Items rung up; total exact to the piastre | ٢. يحسب الفاتورة صح |
+| 9–12 s | Wrong code typed → refused | ٣. ما يقبلش إدخال غلط |
+| 12–16 s | Change shown in the fewest notes | ٤. يطلّع الباقي بأقل فلوس |
+| 16–19 s | Program restarts; the day's sales still there | ٥. بيحفظ اليوم |
+| 19–22 s | Daily report; the owner nods | ٦. تقرير آخر اليوم |
+| 22–25 s | End card | Software Maker · C++ أو Python |
 
 **Caption**
 
-> سيستم حجز لمحل بلايستيشن من الصفر بـ C++: يحجز، يرفض الحجز المكرر، ويحسب دخل اليوم. أساسيات هندسة البرمجيات Software Maker لسن ١٤–١٩ · من غير خبرة سابقة 📩 ابعتلنا رسالة على الصفحة.
+> كاشير لمحل حقيقي من الصفر: فاتورة، باقي، وتقرير آخر اليوم. Software Maker لسن ١٤–١٩ · C++ أو Python · من غير خبرة سابقة 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #تعليم\_البرمجة #هندسة\_البرمجيات #برمجة
 
-## Reel 3: Booking server · Software Maker L2 Advanced · 14–19
+## Reel 3: AI Shop Assistant · Software Maker M3 · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
-| 0–2 s | Two phones open the booking page; free slots appear | سيرفر عملته بإيدك والزباين بيحجزوا منه |
-| 2–6 s | Code: Booking class rejecting a bad time | ١. كل حجز Object |
-| 6–10 s | Customer found instantly by phone number | ٢. بحث سريع بـ map |
-| 10–13 s | Cancel → next person in the waiting list gets the slot | ٣. قايمة انتظار بـ queue |
-| 13–18 s | Both phones press "Book" on the same slot; only one succeeds | ٤. حجزين في نفس اللحظة؟ واحد بس |
-| 18–21 s | Owner page asks for a password, then shows the day | ٥. لوحة صاحب المحل |
-| 21–24 s | End card | أساسيات هندسة البرمجيات — متقدم / Software Maker · Advanced |
+| 0–2 s | Shop phone full of unanswered "بكام؟" messages | المحل بيضيّع زباين عشان مش بيرد؟ |
+| 2–6 s | Customer asks "فاتحين؟" on the chat page; correct answer | ١. بيرد من بيانات المحل |
+| 6–10 s | Customer asks about an item not on the menu | ٢. اللي مش عارفه بيقول هسأل صاحب المحل |
+| 10–14 s | "عايز 2 شاورما وبيبسي" → order with the right total | ٣. الرسالة تبقى طلب |
+| 14–18 s | Owner's page shows the new order | ٤. صاحب المحل يشوف الطلب |
+| 18–21 s | Owner on camera: "بيرد أسرع مني" | ٥. شغّال في محل حقيقي |
+| 21–24 s | End card | Software Maker M3 · AI + APIs |
 
 **Caption**
 
-> من برنامج على الترمنال لسيرفر حجز بيشتغل من الموبايل: OOP وData Structures وJSON وHTTP بـ C++. أساسيات هندسة البرمجيات — متقدم لسن ١٤–١٩ · بعد المستوى الأساسي أو اختبار تحديد مستوى 📩 ابعتلنا رسالة على الصفحة.
+> طالب عمل مساعد AI بيرد على زباين محل حقيقي وبياخد الطلبات: JSON وHTTP وAPI وربط بموديل AI. Software Maker M3 لسن ١٤–١٩ · بعد M2 أو اختبار تحديد مستوى 📩 ابعتلنا رسالة على الصفحة.
 >
-> \#صانع #SANEA #نتعلم\_لنصنع #هندسة\_البرمجيات #برمجة #مبرمج
+> \#صانع #SANEA #نتعلم\_لنصنع #ذكاء\_اصطناعي #برمجة
 
 ## Reel 4: Robot + Scooter Guard · IoT Maker Camp · 15–19
 
