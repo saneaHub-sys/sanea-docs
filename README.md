@@ -5,6 +5,7 @@
 | [master.md](master.md) | Vision, objectives, content philosophy, service types (workshop, camp, program), roles |
 | [learning-journey-and-programs-matrix.pdf](learning-journey-and-programs-matrix.pdf) | Programs matrix, learning journey and full journey (reel to referral) |
 | [programs-session-map-2027.pdf](programs-session-map-2027.pdf) · [PowerPoint](programs-session-map-2027.pptx) | Session-by-session map of every program, camp and workshop (25 pages) |
+| [fonts/](fonts/README.md) | SANEA fonts (Baloo Bhaijaan 2, Rubik) and how to install them |
 | [business-plan-2027.md](business-plan-2027.md) · [PDF with diagrams](business-plan-2027.pdf) | Market, Business Model Canvas, pricing, 2027 plan, operations, finance, risks |
 | [programs/discover.md](programs/discover.md) | SANEA Tech Explorer, Mini Maker Camp |
 | [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Software Maker L1 Basic and L2 Advanced (C++), direct registration |
