@@ -16,7 +16,7 @@ Dec 14, 2026 · @Sane3
 | Semester | Capstone |
 | --- | --- |
 | S1 Become a Web Builder | Live, deployed personal portfolio site |
-| S2 Become a Front-End Engineer | Interactive React app with its own Express API and a written spec |
+| S2 Become a Front-End Maker | Interactive React app with its own Express API and a written spec |
 | S3 Become a Full-Stack Product Developer | Deployed product with database, login and security, plus a pitch |
 
 ## Camp: Web Maker Camp
@@ -51,7 +51,7 @@ Product: a live registration site for a school event that saves every sign-up.
 | 11 | Deploy day | GitHub, static hosting | Public link works | Debugging & Testing |
 | 12 | Capstone: personal portfolio site | S1 toolkit, self-directed | Live portfolio presented | Communication & Collaboration |
 
-### S2 Become a Front-End Engineer
+### S2 Become a Front-End Maker
 
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
