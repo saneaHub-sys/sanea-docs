@@ -42,17 +42,22 @@ SANEA's difference: one journey, one method, measured independence.
 
 **Positioning**: for ages 10–19 and their parents, SANEA builds the ability to solve problems and ship products, proven in the Maker Record.
 
-**Barriers to entry**: content is easy to copy, and competitors compete on scale and price. SANEA builds advantages that grow over time.
+**Barriers to entry**: content is easy to copy, and competitors compete on scale and price. SANEA builds advantages that grow over time, starting with what the programs already produce from February 2027.
 
 | Barrier | What it is | Why it is hard to copy | Status |
 | --- | --- | --- | --- |
-| Public Maker Record | A page per project with video, evidence and a QR code; grows with every level | The record stays with SANEA; leaving means leaving it | To build (platform) |
-| Projects that build on each other | Camp robot → IoT S1 car → S2 Scooter Guard → S3 own product; L2 game → L3 AI controller → L5 site | A competitor must copy the whole journey, not one course | In the programs |
-| Partner network | Shops, cafés, gyms and pitches that receive student cashier programs, AI shop assistants, sites and tournaments | Real users and a local channel take time to build | To start |
-| SANEA kits and tools | SANEA kits sold to students, or a recommended parts list from partner shops; SANEA chat and orders pages; lab files | Hardware and tools tuned to the curriculum | Students buy; kit price: to set |
-| SANEA League | Yearly event: robot car race, Scooter Guard hackathon, Demo Day | A community and reel source competitors lack | To plan (date to set) |
+| SANEA shop network | Each student brings a real shop or venue: a cashier (Software Maker M1), an AI shop assistant (M3), a business site (Web Maker S1), tournaments (Web Maker S2–S3) | The relationship lasts across modules; each shop is a local channel and live proof | Starts with M1, February 2027 |
+| SANEA keeps products running | After hand-over SANEA owns the shop's assistant and site technically; the next cohort updates and extends them as course work | The shop keeps needing SANEA; a competitor delivers a project and leaves | From the first M3 hand-over |
+| Owner sign-off in the Maker Record | The shop owner confirms the product works in their shop; shown on the student's public Maker Record page with video and QR code | Evidence from a real user cannot be faked; the record stays with SANEA | To build (platform) |
+| Brief bank | Every owner interview (M3 week 1, Web Maker S1 week 1) is saved as a real brief for future projects | Curriculum refreshed from the Egyptian market; competitors lack the briefs | Starts with M3 and Web Maker S1 |
+| Projects that build on each other | Camp robot → IoT S1 car → S2 Scooter Guard → S3 own product; L2 game → L3 AI controller → L5 site; M1 cashier → M3 AI assistant for the same shop | A competitor must copy the whole journey, not one course | In the programs |
+| Alumni ladder | Student → mentor for younger groups → co-instructor → instructor | Instructors trained in the SANEA method at lower cost; quality kept as SANEA grows | To start with the first graduates |
+| SANEA kits and tools | SANEA kits or a recommended parts list from partner shops; SANEA chat and orders pages; lab files | Hardware and tools tuned to the curriculum | Students buy; kit price: to set |
+| SANEA League | Yearly event: robot car race, Scooter Guard hackathon, AI shop challenge judged by partner shops, Demo Day | Community, reels and publicity for partner shops | To plan (date to set) |
 | Egyptian Arabic and weekly parent report | Content in Egyptian Arabic; a WhatsApp report every Thursday | Trust built week by week | In the platform plan |
 | Instructor system | Session guides, rubrics, instructor certificate | Quality stays the same as SANEA grows | To build |
+
+**Moat measures, tracked from 2027**: active partner shops; share of projects signed off by a real user; share of students who continue to the next module (target ≥ 70%); alumni mentors.
 
 **Claims we do not make**: "the first", "the only", "the best", guaranteed university or job outcomes.
 
@@ -158,6 +163,8 @@ Open: each founder's experience and weekly time commitment; advisors.
 | School sales cycle and late payment | Pilot first; deposits and milestone payments |
 | Safeguarding or data incident | Policies in section 9 from day one |
 | Leads not tracked | One WhatsApp keyword per program; daily lead log |
+| AI shop assistant fails or misleads a customer | Answers only from the shop's data; no payments or sensitive customer data; "I'll ask the owner" fallback; usage limit per key; written terms with the owner |
+| Shop products left without upkeep | SANEA is the technical owner after hand-over; the next cohort updates them |
 
 ## 13. Funding and open items
 

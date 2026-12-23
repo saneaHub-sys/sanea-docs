@@ -12,6 +12,7 @@ Three modules at university scope, each with its own product for a real user. Tw
 | Needs | Laptop; free GitHub and Render accounts; a free AI API key in M3 (Gemini free tier) |
 | Provided by SANEA | Ready customer chat page and owner orders page (HTML) that call the student's API in M3; students write all logic and the server |
 | Safety | No real customer phone numbers or payment data; the AI answers only from the shop's own data; usage limit set on every key |
+| After hand-over | SANEA is the technical owner of each shop's assistant; the next M3 cohort updates and extends it; the owner signs off in the student's Maker Record; written terms with the owner |
 | Leads to | M1: SANEA IoT Maker S1 or SANEA Web Maker S1; M1 also required for Web Maker S2 |
 | Price | To set |
 
@@ -65,7 +66,7 @@ Small shops get the same questions all day ("بكام؟", "فاتحين؟", "ع�
 
 | Wk | Feature | Knowledge | C++ | Python | Done when | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Pick the shop; interview the owner | Top 10 customer questions; project set-up and build tool | CMake | venv, pip | Questions list written; project builds with one command | Product Thinking |
+| 1 | Pick the shop; interview the owner | Top 10 customer questions saved as a brief; project set-up and build tool | CMake | venv, pip | Brief saved; project builds with one command | Product Thinking |
 | 2 | Shop data in a file | JSON: menu, prices, hours, delivery; read and write | nlohmann/json | `json` | Shop data loads and saves without loss | Building |
 | 3 | Rule-based answers, no AI | Answering "open?" and "how much is X?" from the data; where rules stop working | | | Rule answers correct; failed questions listed | Problem Solving |
 | 4 | Data from the internet | HTTP: GET, status codes, reading JSON from a public API | cpp-httplib | `requests` | Public API read; errors handled | Building |
@@ -76,4 +77,4 @@ Small shops get the same questions all day ("بكام؟", "فاتحين؟", "ع�
 | 9 | AI turns a message into an order | "عايز 2 شاورما وبيبسي" → JSON order with prices; checked before saving | | | 10 test messages give correct orders | Problem Solving |
 | 10 | Chat page and orders page | SANEA's customer chat page and owner orders page call the student's API | | | Customer orders from a phone; owner sees it | Product Thinking |
 | 11 | Test with 5 real customers | User testing, top 3 fixes, usage limit for cost | | | Top 3 issues fixed; limit set | Debugging & Testing |
-| 12 | Hand over and Demo Day | Deploy on Render, hand the link to the owner, present | | | Live link used by the shop; owner's feedback shown | Communication & Collaboration |
+| 12 | Hand over and Demo Day | Deploy on Render, hand the link to the owner, hand-over notes for SANEA, present | | | Live link used by the shop; owner signs off in the Maker Record | Communication & Collaboration |
