@@ -10,7 +10,7 @@ Product for both levels: a booking system for a PlayStation café or a football 
 | --- | --- |
 | Language | C++ (g++ and VS Code; online compiler in L1 for students without setup) |
 | Length | 2 levels; each 12 sessions × 2 h, one a week |
-| Entry | Direct registration, no camp. L1 Basic: no experience needed; L2 Advanced: L1 or a placement build |
+| Entry | Direct registration, no camp; newcomers can start with the Booking System in 3 Hours workshop (free for enrolled students, run during L1). L1 Basic: no experience needed; L2 Advanced: L1 or a placement build |
 | Needs | Laptop; free GitHub account; VS Code and g++ installed before L2 |
 | Provided by SANEA | Ready phone booking page (HTML) that calls the student's API in L2; students write all logic and the server |
 | Leads to | L1: SANEA IoT Maker S1 or SANEA Web Maker S1; L2: required for Web Maker S2 |
