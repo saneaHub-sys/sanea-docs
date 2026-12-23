@@ -71,7 +71,7 @@ One program Module = 12 sessions × 2 h sold as one unit; one camp = 6 sessions 
 | Program | Semester = | Module = | Lessons per module | Entry | Gate mode |
 | --- | --- | --- | --- | --- | --- |
 | SANEA Tech Explorer (10–13) | Stage: L1–2, L3–4, L5–6 | One level, 3 months | 12 | L1 open; later levels by placement task | Schedule |
-| Software Maker (14–19, C++) | One semester | Basic; Advanced (OOP, JSON, files, HTTP) | 12 | Basic by placement; Advanced after Basic or placement build | Mastery |
+| Software Maker (14–19, C++) | One semester | Basic; Advanced (OOP, JSON, files, HTTP) | 12 | Basic by direct registration; Advanced after Basic or placement build | Mastery |
 | SANEA IoT Maker (14–19) | Semester 1–3 | The whole 12-week semester | 12 | S1 by placement; S2, S3 after previous or placement build | Mastery |
 | SANEA Web Maker (14–19) | Semester 1–3 | The whole 12-week semester | 12 | S1 by placement; S2, S3 after previous or placement build | Mastery |
 | Camps: Mini Maker, IoT Maker Camp, Web Maker Camp | None | One camp | 6 | Open to the age group | Schedule |
