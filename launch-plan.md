@@ -20,21 +20,21 @@ Theme: **البداية واحدة… والطرق كتير**. Main post at 7–
 | Day | Main post | Stories (same day) | Goal |
 | --- | --- | --- | --- |
 | Mon 14 Dec | Reel: the four alumni stories cut into 40 seconds, ending with "كلهم بدأوا من نفس النقطة. إنت هتبدأ منين؟" | Poll: "تحب تبني إيه؟" Website / Smart device / Game | Close the story series and open the question |
-| Tue 15 Dec | Reel + carousel: the SANEA map. A two-week camp leads into each program: Discover for 10–13; Software Engineering Fundamentals (C++), Smart Systems and Web for 14–19 | Quiz: "أنهي مسار يناسبك؟" | Explain the offer in one picture |
-| Wed 16 Dec | Reel: a 10–13 student showing a Scratch game, with the parent's reaction. Caption speaks to parents | Countdown sticker to 20 December | Discover for parents of 10–13 |
-| Thu 17 Dec | Reel: a teen's obstacle-avoiding robot run from a Node-RED dashboard and a phone app, problem first, build second | Behind the scenes: preparing kits and the lab | Smart Systems for 14–19 |
+| Tue 15 Dec | Reel + carousel: the SANEA map. Tech Explorer for 10–13; Software Maker (C++), IoT Maker and Web Maker for 14–19. Tech Explorer and IoT Maker start with a two-week camp; Software Maker by direct registration | Quiz: "أنهي مسار يناسبك؟" | Explain the offer in one picture |
+| Wed 16 Dec | Reel: a 10–13 student showing a Scratch game, with the parent's reaction. Caption speaks to parents | Countdown sticker to 20 December | Tech Explorer for parents of 10–13 |
+| Thu 17 Dec | Reel: a teen's obstacle-avoiding robot, then Scooter Guard sending a phone alert when someone moves the scooter, problem first, build second | Behind the scenes: preparing kits and the lab | IoT Maker for 14–19 |
 | Fri 18 Dec | Facebook Live, 30 minutes, 8 pm: "اسأل صانع". Alaa answers parents and students on choosing a path | Reminders 2 hours and 15 minutes before | Answer objections live and collect leads |
 | Sat 19 Dec | Carousel: everything a parent asks (ages, schedule, prices, place or online, kits, group of 10–12, what the child builds) | "بكرة" countdown + Q&A box | Remove friction before opening |
 | Sun 20 Dec | Registration opens: 45-second video + pinned post with one link per program, and the founding-cohort benefit | Every story links to registration | Convert |
 
-**Every post ends with one action:** send the program word (DISCOVER, FUNDAMENTALS, SMART, WEB) on WhatsApp or Messenger. Use a separate click-to-chat link per program with that word pre-filled, so each inquiry shows which post and program it came from.
+**Every post ends with one action:** send the program word (EXPLORER, SOFTWARE, IOT, WEB) on WhatsApp or Messenger. Use a separate click-to-chat link per program with that word pre-filled, so each inquiry shows which post and program it came from.
 
 ## Growing followers this week
 
 1. **Invite everyone who reacted.** On Facebook, page admins can invite people who reacted to a post to follow the page. Do this on the five best posts (workshop, elevator puzzle, "Not every idea needs Arduino", Hana, AgriSky).
 2. **Ask the alumni to share their own story.** Omar, Hana, Nada and the AgriSky founder each share their video to their profile and tag the page. Their friends are exactly the audience.
 3. **Use the workshop WhatsApp group.** Send the map reel and ask members to follow the page and forward it to one friend who should start.
-4. **Post in local parent groups** across Egypt (national parent and education groups) and locally in Greater Cairo and Monufia, following each group's rules: the parent-facing Discover reel and the Live invitation.
+4. **Post in local parent groups** across Egypt (national parent and education groups) and locally in Greater Cairo and Monufia, following each group's rules: the parent-facing Tech Explorer reel and the Live invitation.
 5. **Reply to every comment within an hour,** and ask a question back. Comments were highest on posts that asked one.
 6. **Run one small boost, only on 20 December,** on the registration video, with a Send Message button. Target parents across Egypt for the online programs, and Greater Cairo and Monufia for in-person groups.
 
@@ -46,11 +46,10 @@ Open registration on 20 December for the holiday camps first, with Round 1 of th
 
 | What opens on 20 December | Ages | Dates | Leads into |
 | --- | --- | --- | --- |
-| Mini Maker Camp | 10–13 | 23 Jan – 4 Feb | Discover L1 |
-| Maker: Fundamentals Basic | 14–19 | 23 Jan – 4 Feb | Fundamentals Basic |
-| Maker: Smart Systems | 15–19 | 23 Jan – 4 Feb, in person or hybrid | Smart Systems S1 |
-| Maker: Web | 14–19 | 23 Jan – 4 Feb | Web S1 |
-| Round 1: Discover L1, Fundamentals Basic, Smart Systems S1, Web S1 | 10–13 / 14–19 | From the week of 6 Feb | Next modules |
+| Mini Maker Camp | 10–13 | 23 Jan – 4 Feb | Tech Explorer L1 |
+| IoT Maker Camp | 15–19 | 23 Jan – 4 Feb, in person or hybrid | IoT Maker S1 |
+| Web Maker Camp | 14–19 | 23 Jan – 4 Feb | Web Maker S1 |
+| Round 1: Tech Explorer L1, Software Maker L1, IoT Maker S1, Web Maker S1 | 10–13 / 14–19 | From the week of 6 Feb | Next modules |
 
 **On the day:**
 
@@ -67,8 +66,7 @@ Each camp runs 6 sessions × 2 h across the two weeks, live online with in-perso
 | Camp | Product shown on the last day |
 | --- | --- |
 | Mini Maker Camp | Smart Recycling Robot: story, game, AI model, phone scanner, web page, servo sorter |
-| Maker: Fundamentals Basic | Booking system in C++ for a PlayStation café that refuses clashes and saves the day |
-| Maker: Smart Systems | Obstacle-avoiding robot on MQTT, Node-RED dashboard and App Inventor phone app |
-| Maker: Web | Live registration site for a school event |
+| IoT Maker Camp | Obstacle-avoiding robot; Scooter Guard anti-theft system with Node-RED dashboard, Telegram alert and App Inventor phone app |
+| Web Maker Camp | Live sign-up site for a PlayStation or football tournament |
 
 ## 

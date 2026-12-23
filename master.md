@@ -34,18 +34,18 @@ Dec 14, 2026 · @Sane3
 
 |  | Workshop | Camp | Program |
 | --- | --- | --- | --- |
-| Depth | One build on one topic, not tied to a program | Crash version of one program, no depth | Full program, step by step |
+| Depth | One build on one topic, run during a program | Crash version of one program, no depth | Full program, step by step |
 | Format | 1 session × 3 h | 6 sessions × 2 h over 2 weeks | Modules of 12 sessions × 2 h |
-| When | On demand | Mid-year holiday or on demand | All year |
+| When | During the program term | Mid-year holiday or on demand | All year |
 | Output | One working build, Maker Record entry | One finished product, Maker Record entries | Capstone per module, Maker Record, certificate |
-| Entry | Open to the workshop's age range | Open to the age group | Placement |
-| Fee | One payment (to set) | Credited toward the first program module | Monthly; InstaPay, Vodafone Cash or bank transfer |
-| Hardware | SANEA kits, pre-wired | Simulator online, SANEA kits in person | Simulator online, own kit later |
+| Entry | Program students, plus guests in the age range | Open to the age group | Placement |
+| Fee | Free for program students; guests: one payment (to set) | Credited toward the first program module | Monthly; InstaPay, Vodafone Cash or bank transfer |
+| Hardware | SANEA kits in the room when the build needs hardware | Simulator first; kit optional | Simulator first; kit bought by the student (SANEA kit or recommended list), optional until IoT Maker S3 |
 | Group | 10–12 students | 10–12 students, live, ages 10–13 and 14–19 apart | Same as camp |
 | Place | In person in Greater Cairo and Monufia | Online across Egypt; in person or hybrid in Greater Cairo and Monufia | Same as camp |
 | Parents | Consent at registration | Consent at registration; final demo | Consent at registration; weekly report; Demo Day each module |
 
-Current workshop: Sanea Voice (15–19), details in [programs/workshops.md](programs/workshops.md).
+Current workshops: Sanea Voice (15–19) and Booking System in 3 Hours (14–19, the way into Software Maker), details in [programs/workshops.md](programs/workshops.md).
 
 ## 4. Roles
 
@@ -64,9 +64,9 @@ Current workshop: Sanea Voice (15–19), details in [programs/workshops.md](prog
 | [SANEA master document](https://claude.ai/artifact/83LC5ZQA477JiArjsHUDED) | Vision, objectives, philosophy, service types, roles |
 | [Learning journey and programs matrix](https://claude.ai/artifact/VqRNk2oYQZvjz8QsqtBMJV) | Programs by age, camp → program, the student and parent journey |
 | [Business plan 2027](https://claude.ai/artifact/WQTMPi8Xvvsqnv7mo1bcKF) | Market, Business Model Canvas, pricing rules, 2027 plan, operations, finance, equity, risks |
-| [SANEA Discover](https://claude.ai/artifact/ASwGRiLQSsMQq8Nzgq45En) | Sheet, Mini Maker Camp, week by week L1–L6 |
-| [Software Engineering Fundamentals](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, two Maker camps, week by week Basic and Advanced |
-| [SANEA Smart Systems](https://claude.ai/artifact/NGECJwvKAqXmnvRcbEpJQU) | Sheet, Maker: Smart Systems, week by week S1–S3 |
-| [SANEA Web](https://claude.ai/artifact/2KqWXFT9kKgFTuAtSKKgFL) | Sheet, Maker: Web, week by week S1–S3 |
-| [Workshops](programs/workshops.md) | Sanea Voice workshop |
+| [SANEA Tech Explorer](https://claude.ai/artifact/ASwGRiLQSsMQq8Nzgq45En) | Sheet, Mini Maker Camp, week by week L1–L6 |
+| [Software Maker](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, week by week L1 Basic and L2 Advanced; direct registration, no camp |
+| [SANEA IoT Maker](https://claude.ai/artifact/NGECJwvKAqXmnvRcbEpJQU) | Sheet, IoT Maker Camp, week by week S1–S3 |
+| [SANEA Web Maker](https://claude.ai/artifact/2KqWXFT9kKgFTuAtSKKgFL) | Sheet, Web Maker Camp, week by week S1–S3 |
+| [Workshops](programs/workshops.md) | Sanea Voice; Booking System in 3 Hours |
 | [Launch plan](https://claude.ai/artifact/UHLN67PHKrQJoftQa9aP2A) | Registration launch from 20 December |

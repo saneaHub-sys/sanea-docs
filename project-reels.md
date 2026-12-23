@@ -6,7 +6,7 @@ Dec 14, 2026 · @Sane3
 
 | Item | Rule |
 | --- | --- |
-| Reels | 5, one per camp product |
+| Reels | 5, one per camp or program product |
 | Length | 20–30 s |
 | Order | Working result in the first 2 s, then how it was built, then end card |
 | Footage | Screen recordings (Scratch, Teachable Machine, App Inventor, VS Code terminal, browser, Wokwi simulator) plus simple motion graphics; no filming |
@@ -33,7 +33,7 @@ Dec 14, 2026 · @Sane3
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #برمجة\_للأطفال #روبوتات #ذكاء\_اصطناعي
 
-## Reel 2: Booking system · Maker: Fundamentals Basic · 14–19
+## Reel 2: Booking system · Software Maker L1 Basic · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
@@ -44,15 +44,15 @@ Dec 14, 2026 · @Sane3
 | 12–16 s | Full day booked → day's income | ٤. دخل اليوم |
 | 16–19 s | Code: one new line adds a device | ٥. جهاز جديد من غير كود جديد |
 | 19–22 s | Program restarts; bookings still there | ٦. بيحفظ اليوم |
-| 22–25 s | End card | أساسيات هندسة البرمجيات / Software Engineering Fundamentals |
+| 22–25 s | End card | أساسيات هندسة البرمجيات / Software Maker |
 
 **Caption**
 
-> سيستم حجز لمحل بلايستيشن من الصفر بـ C++: يحجز، يرفض الحجز المكرر، ويحسب دخل اليوم. أساسيات هندسة البرمجيات Software Engineering Fundamentals لسن ١٤–١٩ · من غير خبرة سابقة 📩 ابعتلنا رسالة على الصفحة.
+> سيستم حجز لمحل بلايستيشن من الصفر بـ C++: يحجز، يرفض الحجز المكرر، ويحسب دخل اليوم. أساسيات هندسة البرمجيات Software Maker لسن ١٤–١٩ · من غير خبرة سابقة 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #تعليم\_البرمجة #هندسة\_البرمجيات #برمجة
 
-## Reel 3: Booking server · Maker: Fundamentals Advanced · 14–19
+## Reel 3: Booking server · Software Maker L2 Advanced · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ Dec 14, 2026 · @Sane3
 | 10–13 s | Cancel → next person in the waiting list gets the slot | ٣. قايمة انتظار بـ queue |
 | 13–18 s | Both phones press "Book" on the same slot; only one succeeds | ٤. حجزين في نفس اللحظة؟ واحد بس |
 | 18–21 s | Owner page asks for a password, then shows the day | ٥. لوحة صاحب المحل |
-| 21–24 s | End card | أساسيات هندسة البرمجيات — متقدم / Software Engineering Fundamentals · Advanced |
+| 21–24 s | End card | أساسيات هندسة البرمجيات — متقدم / Software Maker · Advanced |
 
 **Caption**
 
@@ -70,39 +70,39 @@ Dec 14, 2026 · @Sane3
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #هندسة\_البرمجيات #برمجة #مبرمج
 
-## Reel 4: Robot + Node-RED + phone app · Maker: Smart Systems · 15–19
+## Reel 4: Robot + Scooter Guard · IoT Maker Camp · 15–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
-| 0–2 s | Robot drives toward a wall and turns away just before it | روبوت بيشوف لوحده |
-| 2–6 s | Motors, ultrasonic sensor on a servo, OLED status | ١. روبوت بيتفادى العوائق |
-| 6–10 s | Laptop: MQTT messages arrive from the robot | ٢. الروبوت متوصّل بالشبكة |
-| 10–15 s | Node-RED dashboard: live distance and battery; button switches mode | ٣. نظام IoT على Node-RED |
-| 15–19 s | Telegram alert on a phone | ٤. تنبيه على موبايلك |
-| 19–23 s | App Inventor app drives the robot | ٥. أبلكيشن إنت عامله |
-| 23–26 s | End card | الأنظمة الذكية / SANEA Smart Systems |
+| 0–2 s | Someone grabs a parked scooter; a phone lights up with an alert | حد لمس السكوتر بتاعك |
+| 2–6 s | Robot drives toward a wall and turns away just before it | ١. روبوت بيتفادى العوائق |
+| 6–10 s | Hands strap the small guard box to a scooter | ٢. جهاز حماية للسكوتر |
+| 10–14 s | Laptop: MQTT alarm arrives; Node-RED dashboard shows armed state and log | ٣. نظام IoT على Node-RED |
+| 14–18 s | Telegram alert on a phone: "السكوتر اتحرك 18:42" | ٤. تنبيه على موبايلك |
+| 18–23 s | App Inventor app: arm, disarm, find; the guard beeps | ٥. أبلكيشن إنت عامله |
+| 23–26 s | End card | الأنظمة الذكية / SANEA IoT Maker |
 
 **Caption**
 
-> روبوت بيتفادى العوائق، متوصّل بنظام IoT على Node-RED، وبتتحكم فيه من أبلكيشن إنت عامله. الأنظمة الذكية SANEA Smart Systems لسن ١٥–١٩ · حضوري أو هايبرد 📩 ابعتلنا رسالة على الصفحة.
+> 3 سيشنز روبوت بيتفادى العوائق، و3 سيشنز سيستم حماية للسكوتر: لو حد حرّكه يجيلك تنبيه على موبايلك، وتتحكم فيه من أبلكيشن إنت عامله. الأنظمة الذكية SANEA IoT Maker لسن ١٥–١٩ · حضوري أو هايبرد 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #IoT #روبوتات #ESP32
 
-## Reel 5: Event registration site · Maker: Web · 14–19
+## Reel 5: Tournament sign-up site · Web Maker Camp · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
-| 0–2 s | Phone fills the sign-up form; name appears in the list live | موقع حقيقي — واشتغل فعلًا |
-| 2–5 s | HTML event page builds up | ١. صفحة الحدث |
+| 0–2 s | Phone signs a team up; the team appears in the list live | بطولة البلايستيشن ليها موقع تسجيل |
+| 2–5 s | HTML tournament page builds up: game, date, prize | ١. صفحة البطولة |
 | 5–9 s | Same page resizes from laptop to phone | ٢. مظبوط على الموبايل واللاب |
-| 9–12 s | Wrong email → form refuses | ٣. بيرفض البيانات الغلط |
+| 9–12 s | Wrong phone number → form refuses | ٣. بيرفض البيانات الغلط |
 | 12–16 s | VS Code: Express route; terminal shows the request | ٤. API بـ Node.js |
-| 16–19 s | Submit → entry appears in the list | ٥. الفورم متصل بالسيرفر |
-| 19–22 s | Deploy completes; public link opens | ٦. أونلاين بلينك تشاركه |
-| 22–25 s | End card | تطوير المواقع / SANEA Web |
+| 16–19 s | Submit → team appears in the list | ٥. الفورم متصل بالسيرفر |
+| 19–22 s | Deploy completes; friends open the link | ٦. أونلاين بلينك تشاركه |
+| 22–25 s | End card | تطوير المواقع / SANEA Web Maker |
 
 **Caption**
 
-> موقع تسجيل لحدث المدرسة: فورم، سيرفر، ولينك أونلاين — في ٦ جلسات. تطوير المواقع SANEA Web لسن ١٤–١٩ 📅 التسجيل يفتح ٢٠ ديسمبر 📩 ابعتلنا رسالة على الصفحة.
+> موقع تسجيل لبطولة بلايستيشن أو كورة: فورم، سيرفر، ولينك أونلاين صحابك يسجلوا منه، في ٦ جلسات. تطوير المواقع SANEA Web Maker لسن ١٤–١٩ 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #تطوير\_المواقع #برمجة #NodeJS

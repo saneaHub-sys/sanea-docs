@@ -4,11 +4,15 @@
 | --- | --- |
 | [master.md](master.md) | Vision, objectives, content philosophy, service types (workshop, camp, program), roles |
 | [learning-journey-and-programs-matrix.pdf](learning-journey-and-programs-matrix.pdf) | Programs matrix, learning journey and full journey (reel to referral) |
+| Session map: Arabic [PDF](programs-session-map-2027-ar.pdf) · [PowerPoint](programs-session-map-2027-ar.pptx); English [PDF](programs-session-map-2027-en.pdf) · [PowerPoint](programs-session-map-2027-en.pptx) | Session-by-session map of every program, camp and workshop (26 pages) |
+| [fonts/](fonts/README.md) | SANEA fonts (Baloo Bhaijaan 2, Rubik) and how to install them |
+| [program-validation-and-moat.pdf](program-validation-and-moat.pdf) | Program and camp review, before and after the 23 Dec upgrade; barriers to entry |
+| [sanea-offer-map.excalidraw](sanea-offer-map.excalidraw) | Offer map: every camp, program and workshop with topics, skills and product (open in excalidraw.com) |
 | [business-plan-2027.md](business-plan-2027.md) · [PDF with diagrams](business-plan-2027.pdf) | Market, Business Model Canvas, pricing, 2027 plan, operations, finance, risks |
-| [programs/discover.md](programs/discover.md) | SANEA Discover, Mini Maker Camp |
-| [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Fundamentals Basic and Advanced (C++), Maker camps |
-| [programs/smart-systems.md](programs/smart-systems.md) | SANEA Smart Systems (Arduino → IoT product), Maker: Smart Systems camp |
-| [programs/web.md](programs/web.md) | SANEA Web, Maker: Web |
+| [programs/discover.md](programs/discover.md) | SANEA Tech Explorer, Mini Maker Camp |
+| [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Software Maker L1 Basic and L2 Advanced (C++), direct registration |
+| [programs/smart-systems.md](programs/smart-systems.md) | SANEA IoT Maker (Arduino → IoT product), IoT Maker Camp camp |
+| [programs/web.md](programs/web.md) | SANEA Web Maker, Web Maker Camp |
 | [programs/workshops.md](programs/workshops.md) | Sanea Voice workshop |
 | [launch-plan.md](launch-plan.md) | Registration launch from 20 December |
 | [srs.md](srs.md) · [PDF with diagrams](srs.pdf) | Platform requirements v1.1: camps, placement, feature-cycle lessons, gamification, platform journey |

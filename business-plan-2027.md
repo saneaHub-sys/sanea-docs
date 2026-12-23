@@ -42,6 +42,18 @@ SANEA's difference: one journey, one method, measured independence.
 
 **Positioning**: for ages 10–19 and their parents, SANEA builds the ability to solve problems and ship products, proven in the Maker Record.
 
+**Barriers to entry**: content is easy to copy, and competitors compete on scale and price. SANEA builds advantages that grow over time.
+
+| Barrier | What it is | Why it is hard to copy | Status |
+| --- | --- | --- | --- |
+| Public Maker Record | A page per project with video, evidence and a QR code; grows with every level | The record stays with SANEA; leaving means leaving it | To build (platform) |
+| Projects that build on each other | Camp robot → IoT S1 car → S2 Scooter Guard → S3 own product; L2 game → L3 AI controller → L5 site | A competitor must copy the whole journey, not one course | In the programs |
+| Partner network | Cafés, gyms and pitches that receive student booking systems, sites and tournaments | Real users and a local channel take time to build | To start |
+| SANEA kits and tools | SANEA kits sold to students, or a recommended parts list from partner shops; SANEA booking page; lab files | Hardware and tools tuned to the curriculum | Students buy; kit price: to set |
+| SANEA League | Yearly event: robot car race, Scooter Guard hackathon, Demo Day | A community and reel source competitors lack | To plan (date to set) |
+| Egyptian Arabic and weekly parent report | Content in Egyptian Arabic; a WhatsApp report every Thursday | Trust built week by week | In the platform plan |
+| Instructor system | Session guides, rubrics, instructor certificate | Quality stays the same as SANEA grows | To build |
+
 **Claims we do not make**: "the first", "the only", "the best", guaranteed university or job outcomes.
 
 ## 4. Business Model Canvas
@@ -54,8 +66,8 @@ SANEA's difference: one journey, one method, measured independence.
 | --- | --- | --- |
 | Program tuition | Students × module price × renewal | Q1 2027 |
 | Camps | Seats × camp fee; fee credited to the first module | Q1 2027 |
-| Workshops | Seats × workshop fee | To set |
-| Kit referral | Margin from a partner supplier | Supplier to confirm |
+| Workshops | Guest seats × guest fee (free for program students) | To set |
+| Kits | Margin on SANEA kits; referral margin from partner shops on the recommended list | Kit price and partner shops to confirm |
 | School pilots | Pilot fee, then annual contract | Q4 2027 |
 
 Pricing rules: monthly payment; module = 3 × monthly price; program prices EGP 600–1,300 per month (details in each program file); online about 15% below in person; kits paid by families; discounts only for founding cohort, siblings, referrals, scholarships.
@@ -75,7 +87,7 @@ Modules last 3 months, so each round's Demo Days open the next modules. The mid-
 | Facebook, Instagram, TikTok | Build videos and alumni stories (video reaches about 5× image posts on the صانع page) |
 | WhatsApp | Leads, counted by program keyword; weekly parent report |
 | Camps (mid-year holiday, on demand) | One finished product; fee credited toward the first module |
-| Workshops (on demand, in person) | One 3 h build; a short first contact with SANEA |
+| Workshops (during programs) | Free 3 h build for program students; guests get a first contact with SANEA |
 | Parent groups | Greater Cairo, Monufia, national groups |
 | Referrals | Credit for both families |
 | Meta ads | One video with a Send Message button at registration peaks |
@@ -155,7 +167,7 @@ Funding is open: amount, instrument (equity, SAFE or other) and use split come f
 - [ ] Funding amount and instrument, or self-funded
 - [ ] 2027 monthly budget and break-even month
 - [ ] Instructor pay model, rate and hiring plan by quarter
-- [ ] Prices: Fundamentals, Smart Systems, Web, camps, workshops
+- [ ] Prices: Software Maker, IoT Maker, Web Maker, camps, workshops
 - [ ] In-person locations in Greater Cairo and Monufia
 - [ ] Kit partner supplier
 - [ ] Legal entity and Ministry requirements for school programs
