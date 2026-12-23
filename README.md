@@ -10,6 +10,7 @@
 | [program-validation-and-moat.pdf](program-validation-and-moat.pdf) | Program and camp review, before and after the 23 Dec upgrade; barriers to entry |
 | [sanea-offer-map.excalidraw](sanea-offer-map.excalidraw) | Offer map: every camp, program and workshop with topics, skills and product (open in excalidraw.com) |
 | [business-plan-2027.md](business-plan-2027.md) · [PDF with diagrams](business-plan-2027.pdf) | Market, Business Model Canvas, pricing, 2027 plan, operations, finance, risks |
+| [business-plan-2027.pptx](business-plan-2027.pptx) | Business plan 2027 as a 19-slide PowerPoint (English) |
 | [programs/discover.md](programs/discover.md) | SANEA Tech Explorer, Mini Maker Camp |
 | [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Software Maker M1 Fundamentals, M2 OOP and Data Structures, M3 Real-world software (C++ or Python track), direct registration |
 | [programs/smart-systems.md](programs/smart-systems.md) | SANEA IoT Maker (Arduino → IoT product), IoT Maker Camp camp |

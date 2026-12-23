@@ -104,7 +104,7 @@ Modules last 3 months, so each round's Demo Days open the next modules. The mid-
 - Instructors teach with a session guide, rubric and Maker Record mapping for every lesson; style may vary, the method may not.
 - Quality checks: session observation, review time (≤ 72 h), Maker Score per group, parent survey per module.
 - Instructors come from engineering students and graduates; advanced students mentor younger groups.
-- Online groups use Zoom and the Wokwi simulator; in-person and hybrid groups in Greater Cairo and Monufia use rented rooms (locations to confirm).
+- Online groups use Zoom and a circuit simulator (Wokwi, Tinkercad Circuits or similar); kits are bought by students; in-person and hybrid groups in Greater Cairo and Monufia use rented rooms (locations to confirm).
 
 Open: groups per instructor, instructor pay model and rate, number of instructors to hire by quarter.
 
@@ -158,7 +158,7 @@ Open: each founder's experience and weekly time commitment; advisors.
 | Quality drops with growth | Observation, Maker Score per group, parent survey; pause new groups when review time exceeds 72 h |
 | Parents compare on price | Sell evidence: camp products, Demo Days, Maker Record |
 | Platform MVP late | Must items only; camps can run on WhatsApp and Zoom |
-| Kit cost blocks hardware programs | Budget parts list; partner supplier; Wokwi online |
+| Kit cost blocks hardware programs | Simulator first; SANEA kit or a recommended list from partner shops |
 | School sales cycle and late payment | Pilot first; deposits and milestone payments |
 | Safeguarding or data incident | Policies in section 9 from day one |
 | Leads not tracked | One WhatsApp keyword per program; daily lead log |
@@ -174,6 +174,6 @@ Funding is open: amount, instrument (equity, SAFE or other) and use split come f
 - [ ] Instructor pay model, rate and hiring plan by quarter
 - [ ] Prices: Software Maker, IoT Maker, Web Maker, camps, workshops
 - [ ] In-person locations in Greater Cairo and Monufia
-- [ ] Kit partner supplier
+- [ ] Kit price and partner shops
 - [ ] Legal entity and Ministry requirements for school programs
 - [ ] Market sizing: reachable families
