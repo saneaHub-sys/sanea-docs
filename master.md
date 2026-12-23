@@ -4,7 +4,9 @@ Dec 14, 2026 · @Sane3
 
 ## 1. Vision and objectives
 
-**Vision**: every Egyptian aged 10–19 can build real technology.
+**Vision**: the maker hub for everyone under 20 | مجتمع الصُنّاع لكل اللي تحت العشرين.
+
+**What we do**: need-based learning. Every project starts from a real need, and the student learns the knowledge that meets it: need first, knowledge second.
 
 **Mission**: turn learners into builders through projects, engineering habits and proof of skill.
 
