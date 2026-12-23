@@ -10,7 +10,8 @@ From a first Arduino circuit to an IoT product that solves a daily problem and c
 | --- | --- |
 | Length | 3 semesters; each 12 sessions × 2 h, one a week |
 | Entry | S1 by Software Maker L1 Basic, the IoT Maker Camp camp, or a placement build; S2 and S3 after the previous semester or a placement build |
-| Needs | Own kit: Arduino robot car kit (S1); ESP32, MPU6050, OLED, relay, 12 V siren and power bank (S2); laptop with Node-RED; Android phone with MIT AI2 Companion (S2); online students start on the Wokwi simulator |
+| Needs | Laptop with a circuit simulator (Wokwi, Tinkercad Circuits or similar) and Node-RED; Android phone with MIT AI2 Companion (S2). Simulator first: every session runs on the simulator, and students with a kit move the same code to hardware. A kit is optional in S1 and S2 and needed from S3 week 4 (power, case, real users) |
+| Kits | Bought by the student: a SANEA kit, or a recommended parts list from partner shops. S1: Arduino robot car parts; S2: ESP32, MPU6050, OLED, relay, 12 V siren, power bank. Not included in tuition; kit price: to set |
 | Safety | Low-voltage loads only (12 V max); no mains wiring |
 | Competitions | FLL, FTC, ISEF Egypt, Robotics for Good, IC-SIT |
 
@@ -35,7 +36,7 @@ Ages 15–19 · in person or hybrid · 6 sessions × 2 h. Crash course of the tw
 
 Before session 4: Node-RED installed on each laptop; phone and laptop on the same WiFi.
 
-Scooter Guard kit: ESP32, MPU6050, buzzer, OLED, power bank, small case with a strap. It runs on its own power bank and never connects to the scooter's battery or wiring. Students test it on the desk; a scooter or bike is used only for the demo.
+Scooter Guard on the simulator: virtual ESP32, MPU6050, buzzer and OLED, talking to a real Node-RED and phone app. With a kit (ESP32, MPU6050, buzzer, OLED, power bank, small case with a strap), it runs on its own power bank and never connects to the scooter's battery or wiring; a real scooter or bike is used only for the demo.
 
 ## Week by week
 
@@ -52,7 +53,7 @@ Two projects. Weeks 1–9: **Smart Robot Car**, the same robot as the camp, one 
 | 5 | Drive base | Motor driver, PWM speed, turning, battery safety | Car drives straight and turns on command | Building |
 | 6 | Stops before a crash | Combining distance and motors, decision logic | Car stops and turns before hitting a wall | Problem Solving |
 | 7 | Obstacle-avoiding car | Servo sensor scan, choosing the clear side, states | Car finishes the obstacle course on its own | Technical Decision-Making |
-| 8 | Phone remote | Bluetooth, serial commands, manual and auto modes | Phone drives the car and switches it to auto | Product Thinking |
+| 8 | Phone remote | Serial commands, manual and auto modes; Bluetooth on a kit, the same commands over Serial on the simulator | Phone (or Serial on the simulator) drives the car and switches it to auto | Product Thinking |
 | 9 | Debugging lab on the car | Multimeter, isolate → test → verify | Planted faults found and fixed | Debugging & Testing |
 | 10 | My Invention: problem and plan | Problem statement, one real user, sketch, parts list | Problem and plan approved | Product Thinking |
 | 11 | My Invention: build and test | S1 toolkit, testing with the user | Device works for its user; top fix made | Debugging & Testing |

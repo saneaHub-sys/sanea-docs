@@ -8,7 +8,8 @@ Dec 14, 2026 · @Sane3
 | --- | --- |
 | Length | 6 levels; each level 12 sessions × 2 h |
 | Entry | Level 1 open; later levels by placement task |
-| Needs | Laptop or tablet; webcam from L3; Android phone in L4 and L6; micro:bit or Arduino kit in L6 (simulator online) |
+| Needs | Laptop or tablet; webcam from L3; Android phone in L4 and L6; L6 runs on a simulator first, and a micro:bit or Arduino kit is optional |
+| Kits | Bought by the family: a SANEA kit, or a recommended parts list from partner shops; not included in tuition; kit price: to set |
 | Thread | The L2 game is reused in L3 and L5; the waste model trained in L4 is reused in L5 and L6 |
 | Leads to | At 14: placement into any 14–19 program |
 

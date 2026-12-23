@@ -2,7 +2,7 @@
 
 Dec 22, 2026 · @Sane3
 
-One session, one working build. Not tied to a camp or program.
+One session, one working build. Free for students of the program each workshop belongs to, and run during that program's term. Guests from outside can register; guest fee: to set.
 
 ## Sanea Voice · ages 15–19
 
@@ -10,8 +10,9 @@ One session, one working build. Not tied to a camp or program.
 | --- | --- |
 | Length | 1 session × 3 h, in person |
 | Product | Voice assistant on an ESP32 that wakes on «صانع» and runs «نوّر» and «اطفي» with no internet |
-| Needs | Laptop; SANEA kit (ESP32, I2S microphone, LED ring, speaker), pre-wired before the workshop |
-| Fee | To set |
+| Needs | Laptop; SANEA kit (ESP32, I2S microphone, LED ring, speaker), pre-wired and used in the room. Real hardware is needed: a simulator has no working microphone |
+| Program | IoT Maker, during S2 or S3; free for IoT Maker students |
+| Fee | Free for IoT Maker students; guests: to set |
 
 | Time | Step | Knowledge | Done when |
 | --- | --- | --- | --- |
@@ -30,8 +31,9 @@ The way into Software Maker, which has no camp. The student leaves with a workin
 | Length | 1 session × 3 h, in person or online |
 | Product | Console booking system for a PlayStation café: shows the day's slots, books one, refuses a clash, prints the day's income |
 | Needs | Laptop; online C++ compiler (nothing to install) |
-| Leads to | Software Maker L1 Basic (keyword SOFTWARE) |
-| Fee | To set; whether it is credited to L1: to confirm |
+| Program | Software Maker; free for Software Maker students, run during L1 as a first build day |
+| Leads to | For guests: Software Maker L1 Basic (keyword SOFTWARE) |
+| Fee | Free for Software Maker students; guests: to set; whether a guest fee is credited to L1: to confirm |
 
 | Time | Step | Knowledge | Done when |
 | --- | --- | --- | --- |

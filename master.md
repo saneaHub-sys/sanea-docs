@@ -34,13 +34,13 @@ Dec 14, 2026 · @Sane3
 
 |  | Workshop | Camp | Program |
 | --- | --- | --- | --- |
-| Depth | One build on one topic, not tied to a program | Crash version of one program, no depth | Full program, step by step |
+| Depth | One build on one topic, run during a program | Crash version of one program, no depth | Full program, step by step |
 | Format | 1 session × 3 h | 6 sessions × 2 h over 2 weeks | Modules of 12 sessions × 2 h |
-| When | On demand | Mid-year holiday or on demand | All year |
+| When | During the program term | Mid-year holiday or on demand | All year |
 | Output | One working build, Maker Record entry | One finished product, Maker Record entries | Capstone per module, Maker Record, certificate |
-| Entry | Open to the workshop's age range | Open to the age group | Placement |
-| Fee | One payment (to set) | Credited toward the first program module | Monthly; InstaPay, Vodafone Cash or bank transfer |
-| Hardware | SANEA kits, pre-wired | Simulator online, SANEA kits in person | Simulator online, own kit later |
+| Entry | Program students, plus guests in the age range | Open to the age group | Placement |
+| Fee | Free for program students; guests: one payment (to set) | Credited toward the first program module | Monthly; InstaPay, Vodafone Cash or bank transfer |
+| Hardware | SANEA kits in the room when the build needs hardware | Simulator first; kit optional | Simulator first; kit bought by the student (SANEA kit or recommended list), optional until IoT Maker S3 |
 | Group | 10–12 students | 10–12 students, live, ages 10–13 and 14–19 apart | Same as camp |
 | Place | In person in Greater Cairo and Monufia | Online across Egypt; in person or hybrid in Greater Cairo and Monufia | Same as camp |
 | Parents | Consent at registration | Consent at registration; final demo | Consent at registration; weekly report; Demo Day each module |
