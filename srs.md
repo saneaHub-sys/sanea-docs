@@ -15,7 +15,7 @@ The MVP (delivery end of December 2026) supports live classes for students aged 
 | C1 | Product name SANA3 | SANEA \| صانع | Single brand |
 | C2 | Video lessons, Zoom optional | Live group sessions are the core; lessons belong to a group's session | SANEA teaches live |
 | C3 | No group entity | Group (cohort) with mode, location, schedule, instructor, capacity 12 | Groups of 10–12 |
-| C4 | Quiz pass unlocks next lesson | Discover and camps: lessons unlock by schedule; quiz counts for progress only. Fundamentals, Smart Systems, Web: v0.1 rule kept | Fits younger learners and camps |
+| C4 | Quiz pass unlocks next lesson | Tech Explorer and camps: lessons unlock by schedule; quiz counts for progress only. Fundamentals, Smart Systems, Web: v0.1 rule kept | Fits younger learners and camps |
 | C5 | No evidence record | Maker Record entry on each approved feature | Maker Score |
 | C6 | Parent data only, no consent | Recorded parent consent at registration; media consent separate | PDPL, Law 151/2020 |
 | C7 | Module price = base − discount | Kept; base = 3 × monthly price; monthly instalments allowed | Current price list |
@@ -70,7 +70,7 @@ One program Module = 12 sessions × 2 h sold as one unit; one camp = 6 sessions 
 
 | Program | Semester = | Module = | Lessons per module | Entry | Gate mode |
 | --- | --- | --- | --- | --- | --- |
-| SANEA Discover (10–13) | Stage: L1–2, L3–4, L5–6 | One level, 3 months | 12 | L1 open; later levels by placement task | Schedule |
+| SANEA Tech Explorer (10–13) | Stage: L1–2, L3–4, L5–6 | One level, 3 months | 12 | L1 open; later levels by placement task | Schedule |
 | Software Engineering Fundamentals (14–19, C++) | One semester | Basic; Advanced (OOP, JSON, files, HTTP) | 12 | Basic by placement; Advanced after Basic or placement build | Mastery |
 | SANEA Smart Systems (14–19) | Semester 1–3 | The whole 12-week semester | 12 | S1 by placement; S2, S3 after previous or placement build | Mastery |
 | SANEA Web (14–19) | Semester 1–3 | The whole 12-week semester | 12 | S1 by placement; S2, S3 after previous or placement build | Mastery |
@@ -146,7 +146,7 @@ v0.1 rules AUTH-01–06 and ENR-01–08 stand unless changed here.
 | ASM-01 | Lesson quizzes and module assessments: single choice, multiple select, true/false; auto-graded. | MVP |
 | ASM-02 | Settings: pass mark (default 60%), attempts (default 3), cooldown (default 24 h), time limit, shuffle. | MVP |
 | ASM-03 | Instructor grants extra attempts after exhaustion (v0.1 ASM-03). | MVP |
-| PRG-01 | Gate mode per program: *schedule* (Discover and camps) or *mastery* (Fundamentals, Smart Systems, Web). See section 9. | MVP |
+| PRG-01 | Gate mode per program: *schedule* (Tech Explorer and camps) or *mastery* (Fundamentals, Smart Systems, Web). See section 9. | MVP |
 | PRG-02 | Module complete = all evidence tasks approved with Function ≥ 2 + module assessment passed + attendance ≥ 75%. | MVP |
 | PRG-03 | The server returns every lock with its reason; the frontend never calculates locks. | MVP |
 | CRT-01 | Module, semester, program certificates as Arabic/English PDF with unique code and QR to a public verification page. Camps issue no certificate. | MVP |
@@ -162,9 +162,9 @@ v0.1 rules AUTH-01–06 and ENR-01–08 stand unless changed here.
 
 ## 9. Progression rules
 
-Each program has a gate mode (PRG-01): Discover and all camps use *schedule*; Fundamentals, Smart Systems and Web use *mastery*.
+Each program has a gate mode (PRG-01): Tech Explorer and all camps use *schedule*; Fundamentals, Smart Systems and Web use *mastery*.
 
-*Diagram: Discover and camps move with the class; 14–19 programs move by mastery (lesson and module states · 2 gate modes)*
+*Diagram: Tech Explorer and camps move with the class; 14–19 programs move by mastery (lesson and module states · 2 gate modes)*
 
 Enrollment is checked before every state change: a student can be academically eligible and still locked for an unpaid module (v0.1 section 2.3 kept).
 
@@ -221,7 +221,7 @@ v0.1 scenarios AC-01 to AC-18 stand, with AC-09 changed by AC-21. New scenarios:
 | --- | --- | --- |
 | AC-19 | A parent has not given consent | The student cannot submit an enrollment application |
 | AC-20 | A group has 12 approved students | The group shows as full; new applicants see the next group |
-| AC-21 | A Discover student (schedule mode) fails a lesson quiz | The next lesson still opens at its session; progress shows the quiz as not passed |
+| AC-21 | A Tech Explorer student (schedule mode) fails a lesson quiz | The next lesson still opens at its session; progress shows the quiz as not passed |
 | AC-22 | A Fundamentals student (mastery mode) has not submitted all tasks | The next lesson stays locked with the reason shown |
 | AC-23 | An instructor approves an evidence task without a Maker Record entry | Approval is refused until the entry is added |
 | AC-24 | A student not enrolled in a group opens its session | No Zoom link and no recording are returned |

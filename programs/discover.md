@@ -1,4 +1,4 @@
-# SANEA Discover · ages 10–13
+# SANEA Tech Explorer · مستكشف التكنولوجيا · ages 10–13
 
 Dec 14, 2026 · @Sane3
 
@@ -23,7 +23,7 @@ Dec 14, 2026 · @Sane3
 
 ## Camp: Mini Maker Camp
 
-Product: **Smart Recycling Robot | روبوت إعادة التدوير الذكي**. One Discover level per session; the robot is the same character from the story in session 1 to the working sorter in session 6. Parents see a physical product and a video they can share.
+Product: **Smart Recycling Robot | روبوت إعادة التدوير الذكي**. One Tech Explorer level per session; the robot is the same character from the story in session 1 to the working sorter in session 6. Parents see a physical product and a video they can share.
 
 | Session | Level | Feature | Knowledge | Done when |
 | --- | --- | --- | --- | --- |
