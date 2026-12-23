@@ -15,7 +15,7 @@ Dec 14, 2026 · @Sane3
 
 | Semester | Capstone |
 | --- | --- |
-| S1 Become a Web Builder | Live website for a real local business, handed to its owner, plus a portfolio |
+| S1 Become a Web Builder | Live website for a local business (a real one when possible), plus a portfolio |
 | S2 Become a Front-End Maker | Tournament Manager: React app with its own Express API, used in a real tournament |
 | S3 Become a Full-Stack Product Developer | Tournament Platform: deployed with database, accounts, live scores and test-mode payments, plus a pitch |
 
@@ -36,22 +36,22 @@ Product: a live sign-up site for a PlayStation or football tournament, which sav
 
 ### S1 Become a Web Builder
 
-Two projects: **a website for a real local business** (a café, gym, PlayStation shop or tutor), handed to its owner in week 9, then **my portfolio** (wk 10–12).
+Two projects: **a website for a local business** (a café, gym, PlayStation shop or tutor), live in week 9, then **my portfolio** (wk 10–12). We try to find a real business for each student; its use of the site is optional. Without one, the student works on a realistic SANEA business case.
 
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Pick the business; interview the owner | Audience, goals, content list; interview saved as a brief | Owner's goals and content list written; brief saved | Product Thinking |
+| 1 | Pick a business; interview the owner or use a SANEA business case | Audience, goals, content list; interview saved as a brief | Owner's goals and content list written; brief saved | Product Thinking |
 | 2 | Home page structure | HTML structure, semantic tags | Name, offer, location and contact on the page | Building |
-| 3 | The business's look | CSS selectors, box model, colours, fonts | Page matches the brand the owner picked | Design |
+| 3 | The business's look | CSS selectors, box model, colours, fonts | Page matches the business's brand | Design |
 | 4 | Phone and laptop layout | Flexbox, grid, media queries | Usable on a phone and a laptop | Building |
 | 5 | Menu or price list from data | JavaScript arrays and objects, creating DOM elements | Changing one array updates the page | Building |
 | 6 | Booking request by WhatsApp | Form events, validation, building a WhatsApp link | Valid form opens WhatsApp with the message filled | Product Thinking |
 | 7 | 'Open now' badge | Date and time, conditions | Badge correct at any hour of the week | Technical Decision-Making |
 | 8 | Photo gallery with filters | `filter`, `map`, markup from data | Filters show the right photos | Building |
-| 9 | Fast, accessible, live; handed to the owner | Alt text, contrast, Lighthouse, Git, static hosting | Lighthouse issues fixed; owner has the live link | Debugging & Testing |
+| 9 | Fast, accessible, live | Alt text, contrast, Lighthouse, Git, static hosting | Lighthouse issues fixed; live link works (offered to the owner when a real business takes part) | Debugging & Testing |
 | 10 | Portfolio: projects from data | Reusing S1 code, JSON data | Portfolio lists the business site and camp project | Building |
 | 11 | Portfolio feedback from 3 visitors | User testing, fixing from notes | Top 3 fixes made | Debugging & Testing |
-| 12 | Present the business site and portfolio | Presenting a product and its user | Both presented; owner's feedback shown | Communication & Collaboration |
+| 12 | Present the business site and portfolio | Presenting a product and its user | Both presented; owner's feedback shown when a real business took part | Communication & Collaboration |
 
 ### S2 Become a Front-End Maker
 
