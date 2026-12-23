@@ -88,21 +88,21 @@ Dec 14, 2026 · @Sane3
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #IoT #روبوتات #ESP32
 
-## Reel 5: Event registration site · Web Maker Camp · 14–19
+## Reel 5: Tournament sign-up site · Web Maker Camp · 14–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
-| 0–2 s | Phone fills the sign-up form; name appears in the list live | موقع حقيقي — واشتغل فعلًا |
-| 2–5 s | HTML event page builds up | ١. صفحة الحدث |
+| 0–2 s | Phone signs a team up; the team appears in the list live | بطولة البلايستيشن ليها موقع تسجيل |
+| 2–5 s | HTML tournament page builds up: game, date, prize | ١. صفحة البطولة |
 | 5–9 s | Same page resizes from laptop to phone | ٢. مظبوط على الموبايل واللاب |
-| 9–12 s | Wrong email → form refuses | ٣. بيرفض البيانات الغلط |
+| 9–12 s | Wrong phone number → form refuses | ٣. بيرفض البيانات الغلط |
 | 12–16 s | VS Code: Express route; terminal shows the request | ٤. API بـ Node.js |
-| 16–19 s | Submit → entry appears in the list | ٥. الفورم متصل بالسيرفر |
-| 19–22 s | Deploy completes; public link opens | ٦. أونلاين بلينك تشاركه |
+| 16–19 s | Submit → team appears in the list | ٥. الفورم متصل بالسيرفر |
+| 19–22 s | Deploy completes; friends open the link | ٦. أونلاين بلينك تشاركه |
 | 22–25 s | End card | تطوير المواقع / SANEA Web Maker |
 
 **Caption**
 
-> موقع تسجيل لحدث المدرسة: فورم، سيرفر، ولينك أونلاين — في ٦ جلسات. تطوير المواقع SANEA Web Maker لسن ١٤–١٩ 📅 التسجيل يفتح ٢٠ ديسمبر 📩 ابعتلنا رسالة على الصفحة.
+> موقع تسجيل لبطولة بلايستيشن أو كورة: فورم، سيرفر، ولينك أونلاين صحابك يسجلوا منه، في ٦ جلسات. تطوير المواقع SANEA Web Maker لسن ١٤–١٩ 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #تطوير\_المواقع #برمجة #NodeJS

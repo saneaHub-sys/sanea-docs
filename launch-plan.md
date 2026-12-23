@@ -67,6 +67,6 @@ Each camp runs 6 sessions × 2 h across the two weeks, live online with in-perso
 | --- | --- |
 | Mini Maker Camp | Smart Recycling Robot: story, game, AI model, phone scanner, web page, servo sorter |
 | IoT Maker Camp | Obstacle-avoiding robot; Scooter Guard anti-theft system with Node-RED dashboard, Telegram alert and App Inventor phone app |
-| Web Maker Camp | Live registration site for a school event |
+| Web Maker Camp | Live sign-up site for a PlayStation or football tournament |
 
 ## 

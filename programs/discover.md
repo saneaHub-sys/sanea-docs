@@ -9,16 +9,16 @@ Dec 14, 2026 · @Sane3
 | Length | 6 levels; each level 12 sessions × 2 h |
 | Entry | Level 1 open; later levels by placement task |
 | Needs | Laptop or tablet; webcam from L3; Android phone in L4 and L6; micro:bit or Arduino kit in L6 (simulator online) |
-| Thread | The Waste Classifier trained in L3 is reused in L4, L5 and L6 |
+| Thread | The L2 game is reused in L3 and L5; the waste model trained in L4 is reused in L5 and L6 |
 | Leads to | At 14: placement into any 14–19 program |
 
 | Level | Capstone | EGP / month |
 | --- | --- | --- |
-| L1 Scratch Foundations | A complete Scratch game or interactive story | 600 |
-| L2 Advanced Scratch | Multi-level game with score, lives, timer and game states | 650 |
-| L3 AI Model Explorer | Waste Classifier image model with a model card | 750 |
-| L4 Mobile + AI | AI Waste Scanner phone app | 800 |
-| L5 Web + AI | Waste Awareness website with a classifier demo | 800 |
+| L1 Scratch Foundations | Greeting card, catch game and adventure game, published on Scratch | 600 |
+| L2 Advanced Scratch | My Arcade Game: multi-level game released on Scratch | 650 |
+| L3 AI Model Explorer | AI Game Controller: play the L2 game with gestures and voice, with a model card | 750 |
+| L4 Mobile + AI | Recycling Scanner phone app with its own waste model | 800 |
+| L5 Web + AI | My Maker Site: published site for the student's game, AI and app | 800 |
 | L6 Robotics + AI + Mobile | Smart Waste Sorting Robot: phone AI → Bluetooth → board → servo | 950 |
 
 ## Camp: Mini Maker Camp
@@ -40,102 +40,114 @@ Every week is one feature: Feature → Analyse → Learn → Build → Test → 
 
 ### L1 Scratch Foundations
 
+Three projects, each built feature by feature: **Greeting Card** (wk 1–4), **Catch the Fruit** game (wk 5–8), **Adventure Story** game (wk 9–12).
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Animated "All About Me" greeting scene | Scratch interface, sprites and backdrops, motion and looks, saving | Sprites move and speak | Building |
-| 2 | Character follows a path or dance in order | Breaking a problem into steps, algorithms, sequence | Steps run in the right order | Problem Solving |
-| 3 | Character reacts to keys and clicks | Events, sound, costumes, coordinates | Each key or click triggers its action | Product Thinking |
-| 4 | Player-controlled game that earns points | Events, conditions, variables, game logic | Score changes on the right events | Design |
-| 5 | Pattern art and a looping scene | Repeat, forever, pen, spotting repeated steps | Repeated blocks replaced by a loop | Debugging & Testing |
-| 6 | Maze or catch-the-fruit game | Sensing, if/else, random numbers, win and lose rules | Sprite reacts to touch and colour | Building |
-| 7 | Fix a deliberately broken game | Finding bugs, step-by-step testing, reading others' code | Every planted bug fixed | Debugging & Testing |
-| 8 | Two-character conversation or multi-scene adventure | Broadcast, multiple sprites, scene changes | Sprites coordinate through broadcast | Building |
-| 9 | Interactive story with player choices | Story structure, dialogue timing, choices | Each choice leads to its own ending | Product Thinking |
-| 10 | Quiz or number-guessing game | Operators, ask and answer, random numbers | Answers checked correctly | Product Thinking |
-| 11 | Plan the final project and build version 1 | Choosing an idea, storyboard, feature list | Plan written; version 1 plays | Design |
-| 12 | Finish and present a full game or story | Polishing, testing with a friend, presenting | Project complete; student explains how it works | Communication & Collaboration |
+| 1 | Greeting Card: characters and scene | Scratch interface, sprites, backdrops, looks, saving | Card shows the family's names and a scene | Building |
+| 2 | Greeting Card: animation in order | Breaking a task into steps, sequence, motion, wait | Characters move and speak in the right order | Problem Solving |
+| 3 | Greeting Card: reacts to clicks and keys | Events, sound, costumes | Each click or key plays its part | Product Thinking |
+| 4 | Greeting Card: moving pattern finale; sent to family | Repeat, forever, pen; spotting repeated steps | Repeated blocks replaced by loops; card shared | Design |
+| 5 | Catch the Fruit: player moves | Arrow-key events, x and y coordinates | Basket moves left and right, stays on screen | Building |
+| 6 | Catch the Fruit: falling fruit | Random numbers, forever, sensing touch | Fruit falls from random places; caught fruit disappears | Building |
+| 7 | Catch the Fruit: score and lives | Variables, if/else, game-over rule | Score rises, lives fall, game ends at 0 | Problem Solving |
+| 8 | Catch the Fruit: bug hunt with a classmate | Finding bugs, step-by-step testing, reading others' code | Every planted bug fixed; game played by a classmate | Debugging & Testing |
+| 9 | Adventure Story: scenes and characters talk | Broadcast, multiple sprites, scene changes | Scenes change on cue; characters take turns | Building |
+| 10 | Adventure Story: player choices | Ask and answer, conditions, story branches | Each choice leads to its own ending | Product Thinking |
+| 11 | Adventure Story: puzzle gate | Operators, random numbers, checking answers | Player passes only with the right answer | Design |
+| 12 | Publish and present both games | Sharing on Scratch, testing with a friend, presenting | Both games published; student explains how they work | Communication & Collaboration |
 
 ### L2 Advanced Scratch
 
+One product: **My Arcade Game**, a multi-level game released on Scratch. Weeks 1–6 build the core game; weeks 7–12 turn it into a finished release.
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Analyse a game, sketch an original idea | What makes a game fun, genres, goals and rules | Goal, rules and challenge described | Design |
-| 2 | Project plan for the L2 game | Game flow, feature list, milestones | Step-by-step build plan | Design |
-| 3 | Score and lives in a starter game | Global vs sprite variables, resetting | Score and lives track and reset | Building |
-| 4 | Quiz with a question bank or high-score board | Lists: add, delete, read, loop through | Questions come from a list | Design |
-| 5 | Refactor a messy script into custom blocks | Custom blocks, inputs, reuse | Same behaviour with fewer blocks | Debugging & Testing |
-| 6 | Falling-objects or enemy-wave game | Clones: spawn, move, delete | Many objects from one sprite | Building |
+| 1 | Game idea and plan | What makes a game fun, genres, goal, rules, feature list | Goal, rules and feature list written | Design |
+| 2 | Player runs and jumps | Velocity variables, gravity, collision with ground | Player jumps and lands on platforms | Building |
+| 3 | Score and lives that reset | Global vs sprite variables, resetting on restart | Score and lives track and reset | Building |
+| 4 | Waves of enemies | Clones: spawn, move, delete | Many enemies from one sprite | Building |
+| 5 | Code grows: clean it up | Custom blocks, inputs, reuse | Same game with fewer blocks | Debugging & Testing |
+| 6 | High-score board | Lists: add, sort, show top 5 | Top 5 scores shown after each game | Design |
 | 7 | Title, game-over and restart screens | Game states, state variable, menus | Each state behaves correctly | Technical Decision-Making |
-| 8 | One controller sprite runs the game | Broadcast architecture, message naming | Messages traceable from one sprite | Design |
-| 9 | Countdown and three levels of rising difficulty | Timers, levels, balancing | Each level is harder and still winnable | Design |
-| 10 | Tutorial, feedback and effects | Instructions, feedback, sound, visuals | New player understands without help | Product Thinking |
-| 11 | Playtest a classmate's game; fix your top issues | Playtesting, feedback, prioritising fixes | Top 3 issues fixed | Debugging & Testing |
-| 12 | Class game expo | Presenting design decisions, reflection | Game shown; choices explained | Communication & Collaboration |
+| 8 | One controller runs the game | Broadcast architecture, message naming | Messages traceable from one sprite | Design |
+| 9 | Three levels with a countdown | Timers, levels, balancing difficulty | Each level harder and still winnable | Design |
+| 10 | Tutorial, sound and effects | Instructions, feedback, sound, visual effects | New player understands without help | Product Thinking |
+| 11 | Playtest with 3 players; fix top issues | Playtesting, feedback, prioritising fixes | Top 3 issues fixed | Debugging & Testing |
+| 12 | Release and game expo | Publishing, release notes, presenting design decisions | Game published and shown; choices explained | Communication & Collaboration |
 
 ### L3 AI Model Explorer
 
+One product: **AI Game Controller**. The student trains models that let them play their L2 game with hand gestures and voice. Weeks 1–4 build the gesture model, weeks 5–8 connect it to the game, weeks 9–12 make it fair and ready to show. Tools: Teachable Machine with a Scratch AI extension (PictoBlox or Machine Learning for Kids).
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Compare a rule-based Scratch program with an AI demo | Rules vs learning, machine learning in one idea | Difference between coded rule and learned pattern explained | Building |
-| 2 | First two-class image model (pen vs cup) | Model, data, class, label, training, prediction | Model predicts both classes | Problem Solving |
-| 3 | Few images vs many images | Data quantity, variety, quality | Better data shown to give a better model | Building |
-| 4 | Test with fresh images, record results | Confidence, test vs training data | Results table filled | Debugging & Testing |
-| 5 | Fix a weak model through its data | Accuracy, finding mistakes, "nothing" class | Accuracy rises | Debugging & Testing |
-| 6 | Fruit or animal classifier, 3+ classes | Multi-class, similar classes, lighting | Classifier works on 3+ classes | Building |
-| 7 | Rock/paper/scissors or gesture classifier | Gesture classes, camera setup, live prediction | Model responds live to the camera | Technical Decision-Making |
-| 8 | Sound classifier | Audio classes, background noise | Sound model tested | Building |
-| 9 | Find where a model fails on new people or objects | Bias in data, missing groups, limits | Bias found and its cause explained | Debugging & Testing |
-| 10 | Classroom rules for good AI, tested on a model | Privacy, permission, human in the loop | Rules written and checked | Debugging & Testing |
-| 11 | Waste Classifier for L4–L6 | Choosing classes, varied data, saving and sharing | Reusable model at agreed accuracy | Debugging & Testing |
-| 12 | Present the Waste Classifier with a model card | Model card: classes, accuracy, limits | Model, accuracy and limits presented | Communication & Collaboration |
+| 1 | Why the keyboard can't see your hand | Rules vs learning, machine learning in one idea | Difference between a coded rule and a learned pattern explained | Problem Solving |
+| 2 | First gesture model: left and right | Model, data, class, label, training, prediction | Model tells left from right | Building |
+| 3 | Model that works in any room | Data quantity, variety, lighting, backgrounds | Accuracy rises with better data | Building |
+| 4 | Test with new people; add 'nothing' | Test vs training data, confidence, 'nothing' class | Results table filled; idle hand does nothing | Debugging & Testing |
+| 5 | Hand moves the player | Model in Scratch, prediction as input | Player moves by gesture | Building |
+| 6 | Jump and fire gestures | Multi-class models, similar classes | 4 gestures control the game | Technical Decision-Making |
+| 7 | No more wrong moves | Confidence threshold, smoothing predictions | Wrong moves drop in a timed test | Debugging & Testing |
+| 8 | Voice command: «اقفز» | Sound classes, background noise | Voice makes the player jump | Building |
+| 9 | Works for everyone? | Bias in data, testing on classmates, fixing gaps | Model works for 5 classmates; gap explained | Debugging & Testing |
+| 10 | Camera rules | Privacy, permission, human in the loop | Rules written and applied to the game | Product Thinking |
+| 11 | Model card and polish | Model card: classes, accuracy, limits | Model card written; game polished | Design |
+| 12 | Play it live at the expo | Presenting an AI product, explaining limits | Visitors play with gestures; limits explained | Communication & Collaboration |
 
 ### L4 Mobile + AI
 
+One product: **Recycling Scanner** phone app. Weeks 1–4 build the app, weeks 5–8 add the AI scanner (the student trains the waste model reused in L5 and L6), weeks 9–12 ship it to the family.
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Tap-counter or greeting app | App Inventor designer and blocks, running on a phone | App runs on a phone or emulator | Product Thinking |
-| 2 | Clean home screen for a Fun Facts app | Layout, images, colours, simple UX | Screen clear to a new user | Design |
-| 3 | Mood picker or random-fortune app | Button events, variables, conditions | App responds to taps with logic | Product Thinking |
-| 4 | Quiz or unit-converter app | Text input, pickers, feedback messages | Input checked and answered | Product Thinking |
-| 5 | Three-screen guide app | Multiple screens, navigation | All screens connected | Product Thinking |
-| 6 | Recycling-tips app | Lists, list pickers, procedures | Tips shown from a list | Product Thinking |
-| 7 | Shake-to-roll dice or talking helper | Sensors, text to speech | Phone feature used in the app | Product Thinking |
-| 8 | Save a high score or history | Local storage, saving and loading | App remembers after restart | Building |
-| 9 | Waste Classifier on a camera screen | Model in an app, camera input, reading predictions | Prediction shown in the app | Design |
-| 10 | Show the item and how to recycle it | Result screen, confidence, "not sure" | Helpful result for every class | Product Thinking |
-| 11 | User test with family or classmate, then improve | Device testing, usability fixes | Fixes made from test notes | Debugging & Testing |
-| 12 | Present the AI Waste Scanner live | Polish, icon, sharing, demo | Live demo and explanation | Communication & Collaboration |
+| 1 | First app on my phone | App Inventor designer and blocks, AI2 Companion | App runs on a phone with its name and icon | Building |
+| 2 | Clean home screen | Layout, images, colours, simple UX | Screen clear to a new user | Design |
+| 3 | Tips screen | Multiple screens, navigation | Every screen reachable and back | Product Thinking |
+| 4 | Recycling tips from a list | Lists, list pickers, procedures | Tips shown from one list | Building |
+| 5 | Train the waste model | Classes (paper, plastic, can, other), varied data, export | Model passes a test of 10 new items | Building |
+| 6 | Scanner screen | Model in an app, camera input, reading predictions | Camera shows the class live | Technical Decision-Making |
+| 7 | Right bin, or 'not sure' | Confidence, conditions, result screen | Bin colour shown; low confidence says 'not sure' | Product Thinking |
+| 8 | Talks and remembers | Text to speech, TinyDB storage | App says the bin; scan history survives restart | Building |
+| 9 | Family challenge | Points, variables, saved scores | Points add up across days | Product Thinking |
+| 10 | User test with family | Device testing, usability notes | Test notes from 2 users | Debugging & Testing |
+| 11 | Fix and polish | Prioritising fixes, icon, sharing the APK | Top 3 fixes made; app installed on a family phone | Debugging & Testing |
+| 12 | Present the Recycling Scanner live | Live demo, explaining the model | Live demo and explanation | Communication & Collaboration |
 
 ### L5 Web + AI
 
+One product: **My Maker Site**, a published website for the student's own builds: the L2 game, the L3 AI controller and the L4 app, with a live classifier demo.
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Compare three sites and one app; choose the site idea | Website vs web app vs mobile app, audience | Idea and audience chosen | Product Thinking |
-| 2 | Sketch pages of the Waste Awareness site | Site map, wireframe, content list | Plan before building | Design |
-| 3 | One-page About Me site | Pages, text, images, buttons, preview | Page previews correctly | Building |
-| 4 | Home page with hero, info and footer | Stacks, grids, spacing | Clear sections | Design |
-| 5 | Restyle so the key message stands out | Typography, contrast, hierarchy | Key message read first | Design |
-| 6 | Menu and multi-page structure | Navigation, links, anchors | Every page reachable | Design |
+| 1 | Who will visit my site? | Website vs app, audience, purpose | Audience and goal written | Product Thinking |
+| 2 | Site map and wireframe | Pages, wireframe, content list | Plan approved before building | Design |
+| 3 | Home page | Pages, text, images, buttons, preview | Home page previews correctly | Building |
+| 4 | Sections and layout | Stacks, grids, spacing | Clear sections on the home page | Design |
+| 5 | Game page with trailer | Embedding Scratch and video | Visitors play the game on the page | Building |
+| 6 | App page with screenshots | Cards, gallery, reusable components | App page consistent with the home page | Design |
 | 7 | Phone and laptop views | Responsive design, breakpoints | Usable at each size | Technical Decision-Making |
-| 8 | Feedback form and reusable cards | Components, hover effects, forms | Form works; design consistent | Design |
-| 9 | "Why waste matters" pages | Writing for the web, checking facts | Facts sourced and clear | Design |
-| 10 | "Try the classifier" section | Embedding a model page, explaining AI, limits | Visitor can try the model | Product Thinking |
-| 11 | Publish and gather feedback from three visitors | Publishing, user testing, accessibility | Live link; fixes from feedback | Debugging & Testing |
-| 12 | Present the site plus a portfolio page of L1–L5 | Portfolio, presenting a product | Site and portfolio presented | Communication & Collaboration |
+| 8 | Try my AI | Embedding the model page, explaining AI and its limits | Visitor tries the waste model | Product Thinking |
+| 9 | Key message stands out | Typography, contrast, hierarchy | Key message read first | Design |
+| 10 | Everyone can use it | Alt text, contrast, keyboard navigation | Accessibility checklist passed | Debugging & Testing |
+| 11 | Publish; feedback from 3 visitors | Publishing, user testing | Live link; fixes from feedback | Debugging & Testing |
+| 12 | Present the site | Presenting a product and a portfolio | Site presented to families | Communication & Collaboration |
 
 ### L6 Robotics + AI + Mobile
 
+One product: **Smart Waste Sorting Robot**, built from week 1. Weeks 1–4 build its body and senses, weeks 5–8 connect it to the L4 phone scanner, weeks 9–12 build the sorter box and test it.
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | LED face that reacts to a button | Sense → decide → act, inputs, outputs, safety | Face changes on press | Building |
-| 2 | Light or temperature alarm | Sensors, reading values | Alarm at the set value | Problem Solving |
-| 3 | Servo waving arm or gate | Servo, buzzer, wiring | Servo moves on command | Building |
-| 4 | Automatic night-light or plant-dryness alert | Thresholds, combining inputs, tuning | Reacts to its environment | Design |
-| 5 | Traffic light or button-controlled LEDs | Breadboard, digital input and output | Circuit works as designed | Debugging & Testing |
-| 6 | Parking-distance sensor with LEDs and buzzer | Ultrasonic sensor, analog input, thresholds | Warning rises as distance falls | Building |
-| 7 | Servo gate or moving robot base | DC motor basics, PWM, safe power | Controlled movement | Technical Decision-Making |
-| 8 | Obstacle-avoiding robot or auto-open bin lid | Sensors plus actuators, hardware debugging | Senses, decides, acts | Building |
-| 9 | Control the servo from a phone | Bluetooth, sending commands | App command moves the servo | Product Thinking |
-| 10 | Waste Scanner sends a command by class | Class → action mapping, full-chain testing | Each class triggers its action | Product Thinking |
-| 11 | Build and test the Smart Waste Sorting Robot | Sorting mechanism, handling wrong predictions | Sorts test items reliably | Debugging & Testing |
-| 12 | Demo fair and portfolio reflection | System demo, how technologies connect | Robot demoed; next interest named | Communication & Collaboration |
+| 1 | Robot face | Sense → decide → act, outputs, safety | Face lights up on a button press | Building |
+| 2 | Item detected | Distance or IR sensor, reading values, thresholds | Robot notices an item in front of it | Problem Solving |
+| 3 | Gate to the bins | Servo, angles, wiring | Gate turns to 3 bin positions on command | Building |
+| 4 | Sorting cycle | Combining inputs and outputs, waiting, resetting | Item in → gate moves → gate returns | Design |
+| 5 | Phone controls the gate | Bluetooth, sending commands | App command moves the gate | Product Thinking |
+| 6 | Scanner sorts | L4 scanner class → command → bin | Each class sends its bin | Product Thinking |
+| 7 | When the AI is wrong | 'Not sure' bin, retry, safe defaults | Unsure items go to the check bin | Technical Decision-Making |
+| 8 | Debugging lab | Hardware debugging, isolate → test → verify | Planted faults found and fixed | Debugging & Testing |
+| 9 | Sorter box | Mechanism, cardboard build, cable tidy | Robot and bins work as one box | Building |
+| 10 | Test with 10 items | Accuracy table, finding patterns in errors | Results table filled | Debugging & Testing |
+| 11 | Improve the top issues | Prioritising fixes, retesting | Accuracy higher than week 10 | Debugging & Testing |
+| 12 | Demo fair | System demo, how the technologies connect | Robot demoed; next track named | Communication & Collaboration |

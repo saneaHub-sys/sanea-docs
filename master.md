@@ -45,7 +45,7 @@ Dec 14, 2026 · @Sane3
 | Place | In person in Greater Cairo and Monufia | Online across Egypt; in person or hybrid in Greater Cairo and Monufia | Same as camp |
 | Parents | Consent at registration | Consent at registration; final demo | Consent at registration; weekly report; Demo Day each module |
 
-Current workshop: Sanea Voice (15–19), details in [programs/workshops.md](programs/workshops.md).
+Current workshops: Sanea Voice (15–19) and Booking System in 3 Hours (14–19, the way into Software Maker), details in [programs/workshops.md](programs/workshops.md).
 
 ## 4. Roles
 
@@ -68,5 +68,5 @@ Current workshop: Sanea Voice (15–19), details in [programs/workshops.md](prog
 | [Software Maker](https://claude.ai/artifact/Es6LJJfCRVrr2YXA8NNY6Q) | Sheet, week by week L1 Basic and L2 Advanced; direct registration, no camp |
 | [SANEA IoT Maker](https://claude.ai/artifact/NGECJwvKAqXmnvRcbEpJQU) | Sheet, IoT Maker Camp, week by week S1–S3 |
 | [SANEA Web Maker](https://claude.ai/artifact/2KqWXFT9kKgFTuAtSKKgFL) | Sheet, Web Maker Camp, week by week S1–S3 |
-| [Workshops](programs/workshops.md) | Sanea Voice workshop |
+| [Workshops](programs/workshops.md) | Sanea Voice; Booking System in 3 Hours |
 | [Launch plan](https://claude.ai/artifact/UHLN67PHKrQJoftQa9aP2A) | Registration launch from 20 December |

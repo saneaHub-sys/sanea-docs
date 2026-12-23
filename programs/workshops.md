@@ -20,3 +20,23 @@ One session, one working build. Not tied to a camp or program.
 | 1:00–1:40 | Train the model | Keyword model, accuracy, test set | Model passes its test set |
 | 1:40–2:30 | Run it on ESP32 | Arduino library export, inference, command → action | Commands switch the light with no internet |
 | 2:30–3:00 | Test and present | Testing with a new voice, presenting | Works with a new voice; student demos it |
+
+## Booking System in 3 Hours · ages 14–19
+
+The way into Software Maker, which has no camp. The student leaves with a working first version of the L1 product.
+
+| Item | Detail |
+| --- | --- |
+| Length | 1 session × 3 h, in person or online |
+| Product | Console booking system for a PlayStation café: shows the day's slots, books one, refuses a clash, prints the day's income |
+| Needs | Laptop; online C++ compiler (nothing to install) |
+| Leads to | Software Maker L1 Basic (keyword SOFTWARE) |
+| Fee | To set; whether it is credited to L1: to confirm |
+
+| Time | Step | Knowledge | Done when |
+| --- | --- | --- | --- |
+| 0:00–0:20 | Show today's slots | Compile and run, `cout`, strings | Every hour prints with its price |
+| 0:20–1:00 | Book a slot | Variables, `cin`, arithmetic | 2 hours on a PS5 gives the right price |
+| 1:00–1:40 | Refuse a clash | `if`/`else`, an array of taken hours | Booking a taken hour is refused |
+| 1:40–2:30 | A full day | `while` loop, running total | Many bookings; day's income correct |
+| 2:30–3:00 | Test and present | Testing with a classmate, presenting | Classmate books without help; student demos it |

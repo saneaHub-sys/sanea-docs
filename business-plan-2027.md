@@ -42,6 +42,18 @@ SANEA's difference: one journey, one method, measured independence.
 
 **Positioning**: for ages 10–19 and their parents, SANEA builds the ability to solve problems and ship products, proven in the Maker Record.
 
+**Barriers to entry**: content is easy to copy, and competitors compete on scale and price. SANEA builds advantages that grow over time.
+
+| Barrier | What it is | Why it is hard to copy | Status |
+| --- | --- | --- | --- |
+| Public Maker Record | A page per project with video, evidence and a QR code; grows with every level | The record stays with SANEA; leaving means leaving it | To build (platform) |
+| Projects that build on each other | Camp robot → IoT S1 car → S2 Scooter Guard → S3 own product; L2 game → L3 AI controller → L5 site | A competitor must copy the whole journey, not one course | In the programs |
+| Partner network | Cafés, gyms and pitches that receive student booking systems, sites and tournaments | Real users and a local channel take time to build | To start |
+| SANEA kits and tools | Pre-wired kits, SANEA booking page, lab files | Hardware and tools tuned to the curriculum | Kit cost per kit: to set |
+| SANEA League | Yearly event: robot car race, Scooter Guard hackathon, Demo Day | A community and reel source competitors lack | To plan (date to set) |
+| Egyptian Arabic and weekly parent report | Content in Egyptian Arabic; a WhatsApp report every Thursday | Trust built week by week | In the platform plan |
+| Instructor system | Session guides, rubrics, instructor certificate | Quality stays the same as SANEA grows | To build |
+
 **Claims we do not make**: "the first", "the only", "the best", guaranteed university or job outcomes.
 
 ## 4. Business Model Canvas
