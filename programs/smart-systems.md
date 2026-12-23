@@ -10,19 +10,19 @@ From a first Arduino circuit to an IoT product that solves a daily problem and c
 | --- | --- |
 | Length | 3 semesters; each 12 sessions × 2 h, one a week |
 | Entry | S1 by Software Maker L1 Basic, the IoT Maker Camp camp, or a placement build; S2 and S3 after the previous semester or a placement build |
-| Needs | Own kit: Arduino (S1), ESP32, relay and sensors (S2); laptop with Node-RED; Android phone with MIT AI2 Companion (S2); online students start on the Wokwi simulator |
+| Needs | Own kit: Arduino robot car kit (S1); ESP32, MPU6050, OLED, relay, 12 V siren and power bank (S2); laptop with Node-RED; Android phone with MIT AI2 Companion (S2); online students start on the Wokwi simulator |
 | Safety | Low-voltage loads only (12 V max); no mains wiring |
 | Competitions | FLL, FTC, ISEF Egypt, Robotics for Good, IC-SIT |
 
 | Semester | Capstone | EGP / month |
 | --- | --- | --- |
-| S1 Become a Builder | Device that solves a home problem | 1,000 |
-| S2 Become a Connected Builder | IoT system for a daily problem, with Node-RED dashboard and phone app | 1,200 |
+| S1 Become a Builder | Smart Robot Car, then My Invention: a device for a home problem | 1,000 |
+| S2 Become a Connected Builder | Scooter Guard, then a team IoT system for a daily problem, with Node-RED dashboard and phone app | 1,200 |
 | S3 Become an IoT Product Maker | Market-ready product with price, marketing kit and pitch | 1,300 |
 
 ## Camp: IoT Maker Camp
 
-Ages 15–19 · in person or hybrid · 6 sessions × 2 h. Crash course of S1 and S2: sessions 1–3 are S1 weeks 6–8, sessions 4–6 are S2 weeks 4–8. Two separate builds: an obstacle-avoiding robot (sessions 1–3), then Scooter Guard, an anti-theft system for a scooter or bike with a Node-RED dashboard, Telegram alerts and a phone app (sessions 4–6).
+Ages 15–19 · in person or hybrid · 6 sessions × 2 h. Crash course of the two semester projects: sessions 1–3 are S1 weeks 5–7 (Smart Robot Car), sessions 4–6 are S2 weeks 1 and 4–8 (Scooter Guard). Two separate builds: an obstacle-avoiding robot (sessions 1–3), then Scooter Guard, an anti-theft system for a scooter or bike with a Node-RED dashboard, Telegram alerts and a phone app (sessions 4–6).
 
 | Session | From | Feature | Knowledge | Done when |
 | --- | --- | --- | --- | --- |
@@ -41,37 +41,41 @@ Scooter Guard kit: ESP32, MPU6050, buzzer, OLED, power bank, small case with a s
 
 ### S1 Become a Builder
 
+Two projects. Weeks 1–9: **Smart Robot Car**, the same robot as the camp, one feature a week. Weeks 10–12: **My Invention**, a device for a real problem at home.
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | SOS light | Arduino, digital output, breadboard, timing | Blinks the SOS pattern | Building |
-| 2 | Smart traffic light | Sequencing, states, timing | 3 LEDs follow real timing | Problem Solving |
-| 3 | Automatic night light | Light sensor, analog input, threshold | Turns on only when dark | Building |
-| 4 | Door alarm | Motion and door sensors, buzzer, conditions | Alarm only when armed | Design |
-| 5 | Fridge-door alert | `millis()` timers, combining inputs | Beeps if the door stays open 30 s | Product Thinking |
-| 6 | Robot drive base | Motor driver, PWM speed, turning | Drives straight and turns on command | Building |
-| 7 | Robot senses obstacles | Ultrasonic ranging, decision logic | Stops before hitting a wall | Problem Solving |
-| 8 | Obstacle-avoiding robot | Servo sensor scan, choosing the clear side | Finishes the obstacle course alone | Technical Decision-Making |
-| 9 | Phone-controlled robot | Bluetooth, serial commands | Phone app drives the robot | Building |
-| 10 | Debugging lab | Multimeter, isolate → test → verify | Planted faults found and fixed | Debugging & Testing |
-| 11 | Home problem sprint | Problem statement, sketch, parts list | Problem and plan approved | Product Thinking |
-| 12 | Capstone: My Invention | S1 toolkit | Device solves a home problem; demoed | Communication & Collaboration |
+| 1 | Headlights and turn signals | Arduino, digital output, breadboard, resistors, blink timing | Turn signals blink at a real car's rate | Building |
+| 2 | Automatic headlights | Light sensor, analog input, threshold, hysteresis | Lights turn on only in the dark, without flicker | Problem Solving |
+| 3 | Horn and reverse beeper | Buzzer, `tone()`, `millis()` timers instead of `delay()` | Horn sounds while the signals keep blinking | Technical Decision-Making |
+| 4 | Parking sensor | Ultrasonic ranging, mapping distance to beep rate | Beeps get faster as the wall gets closer | Building |
+| 5 | Drive base | Motor driver, PWM speed, turning, battery safety | Car drives straight and turns on command | Building |
+| 6 | Stops before a crash | Combining distance and motors, decision logic | Car stops and turns before hitting a wall | Problem Solving |
+| 7 | Obstacle-avoiding car | Servo sensor scan, choosing the clear side, states | Car finishes the obstacle course on its own | Technical Decision-Making |
+| 8 | Phone remote | Bluetooth, serial commands, manual and auto modes | Phone drives the car and switches it to auto | Product Thinking |
+| 9 | Debugging lab on the car | Multimeter, isolate → test → verify | Planted faults found and fixed | Debugging & Testing |
+| 10 | My Invention: problem and plan | Problem statement, one real user, sketch, parts list | Problem and plan approved | Product Thinking |
+| 11 | My Invention: build and test | S1 toolkit, testing with the user | Device works for its user; top fix made | Debugging & Testing |
+| 12 | Demo: car and invention | Presenting a build, explaining choices | Both demoed | Communication & Collaboration |
 
 ### S2 Become a Connected Builder
 
+Two projects. Weeks 1–9: **Scooter Guard**, an anti-theft system for a scooter or bike, one feature a week. Weeks 10–12: a team IoT system for a daily problem.
+
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | ESP32 on WiFi | ESP32, WiFi, reading sensors | Readings print over WiFi | Building |
-| 2 | Status screen | I2C OLED, libraries | Screen shows live readings | Building |
-| 3 | Switching real loads safely | Relay module, low-voltage loads, safety rules | Relay switches a 12 V pump or lamp safely | Technical Decision-Making |
-| 4 | Devices talk: MQTT | Publish / subscribe, topics, local broker | Two devices exchange messages | Problem Solving |
-| 5 | Node-RED flows | Nodes, logic, debugging flows | Flow reacts to sensor messages | Design |
-| 6 | Node-RED dashboard | Gauges, buttons, charts | Dashboard shows data and controls a device | Design |
-| 7 | Alerts | Telegram node, conditions, rate limits | Alert reaches the phone once per event | Product Thinking |
-| 8 | Phone app | App Inventor screens, buttons, HTTP to Node-RED | App controls the device and shows readings | Product Thinking |
-| 9 | Data history | Logging, daily summary, charts | A week of data charted | Building |
-| 10 | Guided system: water tank monitor | Water level sensing, pump relay, dashboard, app, alerts | Pump stops when full; app shows level | Debugging & Testing |
-| 11 | Team system sprint | Choosing a daily problem, system diagram | Diagram and parts list approved | Communication & Collaboration |
-| 12 | Capstone: IoT system | S2 toolkit | System solves a daily problem; demoed | Communication & Collaboration |
+| 1 | Guard feels movement | ESP32, MPU6050 motion sensor over I2C, threshold, filtering noise | A push is detected; a passing truck is not | Building |
+| 2 | Status screen and battery | I2C OLED, libraries, battery voltage reading | Screen shows armed state and battery | Building |
+| 3 | Loud siren, switched safely | Relay module, 12 V siren, low-voltage safety rules | Relay sounds the siren only when armed | Technical Decision-Making |
+| 4 | Guard on the network | WiFi, MQTT publish / subscribe, topics, local broker | Alarm arrives over MQTT; arm command obeyed | Problem Solving |
+| 5 | Alarm logic in Node-RED | Node-RED flows, armed state, debugging flows | Flow raises an alarm only when armed | Design |
+| 6 | Owner dashboard | Node-RED dashboard: gauges, buttons, event log | Dashboard shows state, battery, log; arms the guard | Design |
+| 7 | Phone alerts | Telegram node, conditions, rate limits | One alert per event, within 5 s | Product Thinking |
+| 8 | Phone app | App Inventor screens, HTTP to Node-RED: arm, disarm, find (beep) | Phone controls the guard and makes it beep | Product Thinking |
+| 9 | Ride and alert history | Logging, daily summary, charts | A week of rides and alerts charted | Building |
+| 10 | Team system: problem and design | Choosing a daily problem, system diagram, parts list | Diagram and parts list approved | Communication & Collaboration |
+| 11 | Team system: build | S2 toolkit at team scale | Device, dashboard and alert work end to end | Debugging & Testing |
+| 12 | Capstone demo | Presenting a system, live demo | System solves a daily problem; demoed | Communication & Collaboration |
 
 ### S3 Become an IoT Product Maker
 
