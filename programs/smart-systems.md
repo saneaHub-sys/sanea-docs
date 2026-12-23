@@ -9,7 +9,7 @@ From a first Arduino circuit to an IoT product that solves a daily problem and c
 | Item | Detail |
 | --- | --- |
 | Length | 3 semesters; each 12 sessions × 2 h, one a week |
-| Entry | S1 by Software Maker L1 Basic, the IoT Maker Camp, or a placement build; S2 and S3 after the previous semester or a placement build |
+| Entry | S1 by Software Maker M1, the IoT Maker Camp, or a placement build; S2 and S3 after the previous semester or a placement build |
 | Needs | Laptop with a circuit simulator (Wokwi, Tinkercad Circuits or similar) and Node-RED; Android phone with MIT AI2 Companion (S2). Simulator first: every session runs on the simulator, and students with a kit move the same code to hardware. A kit is optional in S1 and S2 and needed from S3 week 4 (power, case, real users) |
 | Kits | Bought by the student: a SANEA kit, or a recommended parts list from partner shops. S1: Arduino robot car parts; S2: ESP32, MPU6050, OLED, relay, 12 V siren, power bank. Not included in tuition; kit price: to set |
 | Safety | Low-voltage loads only (12 V max); no mains wiring |

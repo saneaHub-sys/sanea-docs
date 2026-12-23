@@ -71,7 +71,7 @@ One program Module = 12 sessions × 2 h sold as one unit; one camp = 6 sessions 
 | Program | Semester = | Module = | Lessons per module | Entry | Gate mode |
 | --- | --- | --- | --- | --- | --- |
 | SANEA Tech Explorer (10–13) | Stage: L1–2, L3–4, L5–6 | One level, 3 months | 12 | L1 open; later levels by placement task | Schedule |
-| Software Maker (14–19, C++) | One semester | Basic; Advanced (OOP, JSON, files, HTTP) | 12 | Basic by direct registration; Advanced after Basic or placement build | Mastery |
+| Software Maker (14–19, C++ or Python track) | None | M1 Fundamentals; M2 OOP and Data Structures; M3 Real-world software (JSON, HTTP, tests, AI API) | 12 | M1 by direct registration; M2, M3 after previous or placement build; track chosen at registration | Mastery |
 | SANEA IoT Maker (14–19) | Semester 1–3 | The whole 12-week semester | 12 | S1 by placement; S2, S3 after previous or placement build | Mastery |
 | SANEA Web Maker (14–19) | Semester 1–3 | The whole 12-week semester | 12 | S1 by placement; S2, S3 after previous or placement build | Mastery |
 | Camps: Mini Maker, IoT Maker Camp, Web Maker Camp | None | One camp | 6 | Open to the age group | Schedule |
@@ -149,6 +149,7 @@ v0.1 rules AUTH-01–06 and ENR-01–08 stand unless changed here.
 | PRG-01 | Gate mode per program: *schedule* (Tech Explorer and camps) or *mastery* (Software Maker, IoT Maker, Web Maker). See section 9. | MVP |
 | PRG-02 | Module complete = all evidence tasks approved with Function ≥ 2 + module assessment passed + attendance ≥ 75%. | MVP |
 | PRG-03 | The server returns every lock with its reason; the frontend never calculates locks. | MVP |
+| PRG-04 | A program can have tracks (Software Maker: C++ or Python). The student picks one at registration; a track has the same features and tasks with its own code templates and checks. | MVP |
 | CRT-01 | Module, semester, program certificates as Arabic/English PDF with unique code and QR to a public verification page. Camps issue no certificate. | MVP |
 | CRT-02 | The certificate lists the module's Maker Record domains reached. | MVP |
 | CRT-03 | Correction re-issues with a new version; the old code shows "replaced". | MVP |

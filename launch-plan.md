@@ -20,7 +20,7 @@ Theme: **البداية واحدة… والطرق كتير**. Main post at 7–
 | Day | Main post | Stories (same day) | Goal |
 | --- | --- | --- | --- |
 | Mon 14 Dec | Reel: the four alumni stories cut into 40 seconds, ending with "كلهم بدأوا من نفس النقطة. إنت هتبدأ منين؟" | Poll: "تحب تبني إيه؟" Website / Smart device / Game | Close the story series and open the question |
-| Tue 15 Dec | Reel + carousel: the SANEA map. Tech Explorer for 10–13; Software Maker (C++), IoT Maker and Web Maker for 14–19. Tech Explorer and IoT Maker start with a two-week camp; Software Maker by direct registration | Quiz: "أنهي مسار يناسبك؟" | Explain the offer in one picture |
+| Tue 15 Dec | Reel + carousel: the SANEA map. Tech Explorer for 10–13; Software Maker (C++ or Python), IoT Maker and Web Maker for 14–19. Tech Explorer and IoT Maker start with a two-week camp; Software Maker by direct registration | Quiz: "أنهي مسار يناسبك؟" | Explain the offer in one picture |
 | Wed 16 Dec | Reel: a 10–13 student showing a Scratch game, with the parent's reaction. Caption speaks to parents | Countdown sticker to 20 December | Tech Explorer for parents of 10–13 |
 | Thu 17 Dec | Reel: a teen's obstacle-avoiding robot, then Scooter Guard sending a phone alert when someone moves the scooter, problem first, build second | Behind the scenes: preparing kits and the lab | IoT Maker for 14–19 |
 | Fri 18 Dec | Facebook Live, 30 minutes, 8 pm: "اسأل صانع". Alaa answers parents and students on choosing a path | Reminders 2 hours and 15 minutes before | Answer objections live and collect leads |
@@ -49,7 +49,7 @@ Open registration on 20 December for the holiday camps first, with Round 1 of th
 | Mini Maker Camp | 10–13 | 23 Jan – 4 Feb | Tech Explorer L1 |
 | IoT Maker Camp | 15–19 | 23 Jan – 4 Feb, in person or hybrid | IoT Maker S1 |
 | Web Maker Camp | 14–19 | 23 Jan – 4 Feb | Web Maker S1 |
-| Round 1: Tech Explorer L1, Software Maker L1, IoT Maker S1, Web Maker S1 | 10–13 / 14–19 | From the week of 6 Feb | Next modules |
+| Round 1: Tech Explorer L1, Software Maker M1, IoT Maker S1, Web Maker S1 | 10–13 / 14–19 | From the week of 6 Feb | Next modules |
 
 **On the day:**
 
