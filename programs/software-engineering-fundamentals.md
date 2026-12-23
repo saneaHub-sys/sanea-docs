@@ -1,4 +1,4 @@
-# Software Engineering Fundamentals · ages 14–19
+# SANEA Software Maker · أول خطوة في هندسة البرمجيات · ages 14–19
 
 Dec 22, 2026 · @Sane3
 
@@ -13,7 +13,7 @@ Product for both levels: a booking system for a PlayStation café or a football 
 | Entry | Direct registration, no camp. L1 Basic: no experience needed; L2 Advanced: L1 or a placement build |
 | Needs | Laptop; free GitHub account; VS Code and g++ installed before L2 |
 | Provided by SANEA | Ready phone booking page (HTML) that calls the student's API in L2; students write all logic and the server |
-| Leads to | L1: SANEA Smart Systems S1 or SANEA Web S1; L2: required for Web S2 |
+| Leads to | L1: SANEA IoT Maker S1 or SANEA Web Maker S1; L2: required for Web Maker S2 |
 | Price | To set |
 
 | Level | Capstone | Adds |

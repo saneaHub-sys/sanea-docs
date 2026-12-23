@@ -155,7 +155,7 @@ Funding is open: amount, instrument (equity, SAFE or other) and use split come f
 - [ ] Funding amount and instrument, or self-funded
 - [ ] 2027 monthly budget and break-even month
 - [ ] Instructor pay model, rate and hiring plan by quarter
-- [ ] Prices: Fundamentals, Smart Systems, Web, camps, workshops
+- [ ] Prices: Software Maker, IoT Maker, Web Maker, camps, workshops
 - [ ] In-person locations in Greater Cairo and Monufia
 - [ ] Kit partner supplier
 - [ ] Legal entity and Ministry requirements for school programs

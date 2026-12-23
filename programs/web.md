@@ -1,4 +1,4 @@
-# SANEA Web · ages 14–19
+# SANEA Web Maker · أول خطوة في تطوير الويب Full-Stack · ages 14–19
 
 Dec 14, 2026 · @Sane3
 
@@ -19,7 +19,7 @@ Dec 14, 2026 · @Sane3
 | S2 Become a Front-End Engineer | Interactive React app with its own Express API and a written spec |
 | S3 Become a Full-Stack Product Developer | Deployed product with database, login and security, plus a pitch |
 
-## Camp: Maker: Web
+## Camp: Web Maker Camp
 
 Product: a live registration site for a school event that saves every sign-up.
 

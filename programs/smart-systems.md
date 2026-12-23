@@ -1,4 +1,4 @@
-# SANEA Smart Systems · ages 14–19
+# SANEA IoT Maker · أول خطوة في هندسة إنترنت الأشياء · ages 14–19
 
 Dec 22, 2026 · @Sane3
 
@@ -9,7 +9,7 @@ From a first Arduino circuit to an IoT product that solves a daily problem and c
 | Item | Detail |
 | --- | --- |
 | Length | 3 semesters; each 12 sessions × 2 h, one a week |
-| Entry | S1 by Fundamentals L1 Basic, the Maker: Smart Systems camp, or a placement build; S2 and S3 after the previous semester or a placement build |
+| Entry | S1 by Software Maker L1 Basic, the IoT Maker Camp camp, or a placement build; S2 and S3 after the previous semester or a placement build |
 | Needs | Own kit: Arduino (S1), ESP32, relay and sensors (S2); laptop with Node-RED; Android phone with MIT AI2 Companion (S2); online students start on the Wokwi simulator |
 | Safety | Low-voltage loads only (12 V max); no mains wiring |
 | Competitions | FLL, FTC, ISEF Egypt, Robotics for Good, IC-SIT |
@@ -20,7 +20,7 @@ From a first Arduino circuit to an IoT product that solves a daily problem and c
 | S2 Become a Connected Builder | IoT system for a daily problem, with Node-RED dashboard and phone app | 1,200 |
 | S3 Become an IoT Product Maker | Market-ready product with price, marketing kit and pitch | 1,300 |
 
-## Camp: Maker: Smart Systems
+## Camp: IoT Maker Camp
 
 Ages 15–19 · in person or hybrid · 6 sessions × 2 h. Crash course of S1 and S2: sessions 1–3 are S1 weeks 6–8, sessions 4–6 are S2 weeks 4–8. Product: an obstacle-avoiding robot on the network, run from a Node-RED dashboard and a phone app the student builds.
 
