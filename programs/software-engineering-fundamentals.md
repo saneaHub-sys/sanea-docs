@@ -12,15 +12,15 @@ Three modules at university scope, each with its own product for a real user. Tw
 | Needs | Laptop; free GitHub and Render accounts; a free AI API key in M3 (Gemini free tier) |
 | Provided by SANEA | Ready customer chat page and owner orders page (HTML) that call the student's API in M3; students write all logic and the server |
 | Safety | No real customer phone numbers or payment data; the AI answers only from the shop's own data; usage limit set on every key |
-| After hand-over | SANEA is the technical owner of each shop's assistant; the next M3 cohort updates and extends it; the owner signs off in the student's Maker Record; written terms with the owner |
+| Real shop | We try to find a real local shop for each student; using the product is up to the owner and not required. Without one, the student works on a realistic SANEA shop case. Owner sign-off in the Maker Record when a real shop uses it |
 | Leads to | M1: SANEA IoT Maker S1 or SANEA Web Maker S1; M1 also required for Web Maker S2 |
 | Price | To set |
 
 | Module | Product | Scope |
 | --- | --- | --- |
-| M1 Fundamentals | **Shop Cashier**: sales program for a real local shop, with receipt and daily report | University Programming 1: types, control flow, functions, recursion, memory, files, debugging |
+| M1 Fundamentals | **Shop Cashier**: sales program for a local shop (a real one when possible), with receipt and daily report | University Programming 1: types, control flow, functions, recursion, memory, files, debugging |
 | M2 OOP and Data Structures | **Delivery Dispatcher**: orders, drivers, a map of the neighbourhood and the fastest route | Full OOP; linked list, stack, queue, hash table, heap, BST and graph built from scratch; sorting; Big-O |
-| M3 Real-world software | **AI Shop Assistant**: answers customers from the shop's own data and takes orders; handed to a real shop | JSON, HTTP, own API, tests, build tools, API integration with an AI model, deploy |
+| M3 Real-world software | **AI Shop Assistant**: answers customers from the shop's own data and takes orders; offered to a real shop when possible | JSON, HTTP, own API, tests, build tools, API integration with an AI model, deploy |
 
 ## Week by week
 
@@ -41,7 +41,7 @@ Every week is one feature: Feature → Analyse → Learn → Build → Test → 
 | 9 | Catalogue grows while running | Memory: stack and heap | pointers, `new`/`delete` | references, copies, `id()` | Products added at run time without errors | Technical Decision-Making |
 | 10 | Save the day | File input and output, CSV | `fstream` | `csv` | Sales survive a restart | Product Thinking |
 | 11 | Bug hunt | Debugger, `assert`, test cases, edge cases | gdb | pdb | Planted bugs found and fixed | Debugging & Testing |
-| 12 | Daily report; hand over to the shop | Min, max, totals, sorting, first look at Big-O, Git and GitHub | `std::sort` | `sorted` | Report matches a hand count; shop owner sees a demo | Communication & Collaboration |
+| 12 | Daily report and demo | Min, max, totals, sorting, first look at Big-O, Git and GitHub | `std::sort` | `sorted` | Report matches a hand count; demo given (to the shop owner when possible) | Communication & Collaboration |
 
 ### M2 OOP and Data Structures: Delivery Dispatcher
 
@@ -62,11 +62,11 @@ Every week is one feature: Feature → Analyse → Learn → Build → Test → 
 
 ### M3 Real-world software: AI Shop Assistant
 
-Small shops get the same questions all day ("بكام؟", "فاتحين؟", "عندكم توصيل؟") and lose orders when nobody answers fast. The student builds an assistant that answers from the shop's own data, turns a message into an order, and hands it to a real shop.
+Small shops get the same questions all day ("بكام؟", "فاتحين؟", "عندكم توصيل؟") and lose orders when nobody answers fast. The student builds an assistant that answers from the shop's own data, turns a message into an order, and offers it to a real shop when one agrees.
 
 | Wk | Feature | Knowledge | C++ | Python | Done when | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Pick the shop; interview the owner | Top 10 customer questions saved as a brief; project set-up and build tool | CMake | venv, pip | Brief saved; project builds with one command | Product Thinking |
+| 1 | Pick a shop; interview the owner or use a SANEA shop case | Top 10 customer questions saved as a brief; project set-up and build tool | CMake | venv, pip | Brief saved; project builds with one command | Product Thinking |
 | 2 | Shop data in a file | JSON: menu, prices, hours, delivery; read and write | nlohmann/json | `json` | Shop data loads and saves without loss | Building |
 | 3 | Rule-based answers, no AI | Answering "open?" and "how much is X?" from the data; where rules stop working | | | Rule answers correct; failed questions listed | Problem Solving |
 | 4 | Data from the internet | HTTP: GET, status codes, reading JSON from a public API | cpp-httplib | `requests` | Public API read; errors handled | Building |
@@ -76,5 +76,5 @@ Small shops get the same questions all day ("بكام؟", "فاتحين؟", "ع�
 | 8 | AI answers from the shop's data only | Shop data in the prompt; "I'll ask the owner" when the answer is not there | | | 10 real questions answered correctly; no made-up prices | Technical Decision-Making |
 | 9 | AI turns a message into an order | "عايز 2 شاورما وبيبسي" → JSON order with prices; checked before saving | | | 10 test messages give correct orders | Problem Solving |
 | 10 | Chat page and orders page | SANEA's customer chat page and owner orders page call the student's API | | | Customer orders from a phone; owner sees it | Product Thinking |
-| 11 | Test with 5 real customers | User testing, top 3 fixes, usage limit for cost | | | Top 3 issues fixed; limit set | Debugging & Testing |
-| 12 | Hand over and Demo Day | Deploy on Render, hand the link to the owner, hand-over notes for SANEA, present | | | Live link used by the shop; owner signs off in the Maker Record | Communication & Collaboration |
+| 11 | Test with 5 users | User testing (classmates, family or the shop's customers), top 3 fixes, usage limit for cost | | | Top 3 issues fixed; limit set | Debugging & Testing |
+| 12 | Deploy and Demo Day | Deploy on Render, offer the link to the shop owner, present | | | Live link demoed; owner sign-off if a real shop uses it | Communication & Collaboration |

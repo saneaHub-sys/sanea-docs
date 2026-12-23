@@ -48,7 +48,7 @@ Dec 14, 2026 · @Sane3
 
 **Caption**
 
-> كاشير لمحل حقيقي من الصفر: فاتورة، باقي، وتقرير آخر اليوم. Software Maker لسن ١٤–١٩ · C++ أو Python · من غير خبرة سابقة 📩 ابعتلنا رسالة على الصفحة.
+> كاشير لمحل من الصفر: فاتورة، باقي، وتقرير آخر اليوم. Software Maker لسن ١٤–١٩ · C++ أو Python · من غير خبرة سابقة 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #تعليم\_البرمجة #هندسة\_البرمجيات #برمجة
 
@@ -61,12 +61,12 @@ Dec 14, 2026 · @Sane3
 | 6–10 s | Customer asks about an item not on the menu | ٢. اللي مش عارفه بيقول هسأل صاحب المحل |
 | 10–14 s | "عايز 2 شاورما وبيبسي" → order with the right total | ٣. الرسالة تبقى طلب |
 | 14–18 s | Owner's page shows the new order | ٤. صاحب المحل يشوف الطلب |
-| 18–21 s | Owner on camera: "بيرد أسرع مني" | ٥. شغّال في محل حقيقي |
+| 18–21 s | If a real shop tried it, the owner on camera with consent; else the student demoing it | ٥. جاهز لأي محل |
 | 21–24 s | End card | Software Maker M3 · AI + APIs |
 
 **Caption**
 
-> طالب عمل مساعد AI بيرد على زباين محل حقيقي وبياخد الطلبات: JSON وHTTP وAPI وربط بموديل AI. Software Maker M3 لسن ١٤–١٩ · بعد M2 أو اختبار تحديد مستوى 📩 ابعتلنا رسالة على الصفحة.
+> طالب عمل مساعد AI بيرد على زباين محل وبياخد الطلبات: JSON وHTTP وAPI وربط بموديل AI. Software Maker M3 لسن ١٤–١٩ · بعد M2 أو اختبار تحديد مستوى 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #ذكاء\_اصطناعي #برمجة
 

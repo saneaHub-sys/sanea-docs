@@ -46,9 +46,8 @@ SANEA's difference: one journey, one method, measured independence.
 
 | Barrier | What it is | Why it is hard to copy | Status |
 | --- | --- | --- | --- |
-| SANEA shop network | Each student brings a real shop or venue: a cashier (Software Maker M1), an AI shop assistant (M3), a business site (Web Maker S1), tournaments (Web Maker S2–S3) | The relationship lasts across modules; each shop is a local channel and live proof | Starts with M1, February 2027 |
-| SANEA keeps products running | After hand-over SANEA owns the shop's assistant and site technically; the next cohort updates and extends them as course work | The shop keeps needing SANEA; a competitor delivers a project and leaves | From the first M3 hand-over |
-| Owner sign-off in the Maker Record | The shop owner confirms the product works in their shop; shown on the student's public Maker Record page with video and QR code | Evidence from a real user cannot be faked; the record stays with SANEA | To build (platform) |
+| SANEA shop network | Students try to work with a real local shop or venue: a cashier (Software Maker M1), an AI shop assistant (M3), a business site (Web Maker S1), tournaments (Web Maker S2–S3). Use by the shop is optional | Each shop that agrees becomes a local contact and proof; a network takes time to build | We try from M1, February 2027; not required |
+| Owner sign-off in the Maker Record | When a real shop uses the product, the owner confirms it on the student's public Maker Record page with video and QR code | Evidence from a real user cannot be faked; the record stays with SANEA | When available; to build (platform) |
 | Brief bank | Every owner interview (M3 week 1, Web Maker S1 week 1) is saved as a real brief for future projects | Curriculum refreshed from the Egyptian market; competitors lack the briefs | Starts with M3 and Web Maker S1 |
 | Projects that build on each other | Camp robot → IoT S1 car → S2 Scooter Guard → S3 own product; L2 game → L3 AI controller → L5 site; M1 cashier → M3 AI assistant for the same shop | A competitor must copy the whole journey, not one course | In the programs |
 | Alumni ladder | Student → mentor for younger groups → co-instructor → instructor | Instructors trained in the SANEA method at lower cost; quality kept as SANEA grows | To start with the first graduates |
@@ -57,7 +56,7 @@ SANEA's difference: one journey, one method, measured independence.
 | Egyptian Arabic and weekly parent report | Content in Egyptian Arabic; a WhatsApp report every Thursday | Trust built week by week | In the platform plan |
 | Instructor system | Session guides, rubrics, instructor certificate | Quality stays the same as SANEA grows | To build |
 
-**Moat measures, tracked from 2027**: active partner shops; share of projects signed off by a real user; share of students who continue to the next module (target ≥ 70%); alumni mentors.
+**Moat measures, tracked from 2027**: active partner shops; share of projects used by a real user; share of students who continue to the next module (target ≥ 70%); alumni mentors.
 
 **Claims we do not make**: "the first", "the only", "the best", guaranteed university or job outcomes.
 
@@ -163,8 +162,7 @@ Open: each founder's experience and weekly time commitment; advisors.
 | School sales cycle and late payment | Pilot first; deposits and milestone payments |
 | Safeguarding or data incident | Policies in section 9 from day one |
 | Leads not tracked | One WhatsApp keyword per program; daily lead log |
-| AI shop assistant fails or misleads a customer | Answers only from the shop's data; no payments or sensitive customer data; "I'll ask the owner" fallback; usage limit per key; written terms with the owner |
-| Shop products left without upkeep | SANEA is the technical owner after hand-over; the next cohort updates them |
+| AI shop assistant misleads a customer when tried with a real shop | Answers only from the shop's data; no payments or sensitive customer data; "I'll ask the owner" fallback; usage limit per key; written terms with the owner |
 
 ## 13. Funding and open items
 
