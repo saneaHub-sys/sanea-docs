@@ -22,18 +22,20 @@ From a first Arduino circuit to an IoT product that solves a daily problem and c
 
 ## Camp: IoT Maker Camp
 
-Ages 15–19 · in person or hybrid · 6 sessions × 2 h. Crash course of S1 and S2: sessions 1–3 are S1 weeks 6–8, sessions 4–6 are S2 weeks 4–8. Product: an obstacle-avoiding robot on the network, run from a Node-RED dashboard and a phone app the student builds.
+Ages 15–19 · in person or hybrid · 6 sessions × 2 h. Crash course of S1 and S2: sessions 1–3 are S1 weeks 6–8, sessions 4–6 are S2 weeks 4–8. Two separate builds: an obstacle-avoiding robot (sessions 1–3), then Scooter Guard, an anti-theft system for a scooter or bike with a Node-RED dashboard, Telegram alerts and a phone app (sessions 4–6).
 
 | Session | From | Feature | Knowledge | Done when |
 | --- | --- | --- | --- | --- |
 | 1 | S1 | Robot drive base | ESP32, motor driver, PWM speed, turning | Robot drives straight and turns on command |
 | 2 | S1 | Robot senses obstacles | Ultrasonic ranging, thresholds, decision logic | Stops and turns before hitting a wall |
 | 3 | S1 | Obstacle-avoiding robot | Servo sensor scan, choosing the clear side, I2C OLED status, battery | Finishes the obstacle course on its own |
-| 4 | S2 | Robot on the network | ESP32 WiFi, MQTT publish / subscribe, local broker | Robot sends distance and battery and obeys commands over MQTT |
-| 5 | S2 | IoT system in Node-RED | Node-RED flows, dashboard, Telegram alert node | Dashboard shows live data, switches the robot's mode and sends an alert |
-| 6 | S2 | Phone app and demo | App Inventor screens, buttons, HTTP to Node-RED | Phone app drives the robot and shows its readings; system demoed |
+| 4 | S2 | Scooter Guard on the network | ESP32 WiFi, MPU6050 motion sensor (I2C), movement threshold, MQTT publish / subscribe, local broker | Moving the guard sends an MQTT alarm; the buzzer sounds when armed |
+| 5 | S2 | Alarm system in Node-RED | Node-RED flows, armed state, Telegram alert node, rate limit, event log, dashboard | Armed guard moved: one Telegram alert within 5 s; dashboard shows state, battery and log |
+| 6 | S2 | Phone app and demo | App Inventor screens, HTTP to Node-RED: arm, disarm, find (beep), last alerts | Phone arms and disarms the guard, receives the alert and makes it beep; system demoed |
 
 Before session 4: Node-RED installed on each laptop; phone and laptop on the same WiFi.
+
+Scooter Guard kit: ESP32, MPU6050, buzzer, OLED, power bank, small case with a strap. It runs on its own power bank and never connects to the scooter's battery or wiring. Students test it on the desk; a scooter or bike is used only for the demo.
 
 ## Week by week
 

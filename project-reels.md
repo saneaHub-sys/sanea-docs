@@ -70,21 +70,21 @@ Dec 14, 2026 · @Sane3
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #هندسة\_البرمجيات #برمجة #مبرمج
 
-## Reel 4: Robot + Node-RED + phone app · IoT Maker Camp · 15–19
+## Reel 4: Robot + Scooter Guard · IoT Maker Camp · 15–19
 
 | Time | Visual | On-screen text |
 | --- | --- | --- |
-| 0–2 s | Robot drives toward a wall and turns away just before it | روبوت بيشوف لوحده |
-| 2–6 s | Motors, ultrasonic sensor on a servo, OLED status | ١. روبوت بيتفادى العوائق |
-| 6–10 s | Laptop: MQTT messages arrive from the robot | ٢. الروبوت متوصّل بالشبكة |
-| 10–15 s | Node-RED dashboard: live distance and battery; button switches mode | ٣. نظام IoT على Node-RED |
-| 15–19 s | Telegram alert on a phone | ٤. تنبيه على موبايلك |
-| 19–23 s | App Inventor app drives the robot | ٥. أبلكيشن إنت عامله |
+| 0–2 s | Someone grabs a parked scooter; a phone lights up with an alert | حد لمس السكوتر بتاعك |
+| 2–6 s | Robot drives toward a wall and turns away just before it | ١. روبوت بيتفادى العوائق |
+| 6–10 s | Hands strap the small guard box to a scooter | ٢. جهاز حماية للسكوتر |
+| 10–14 s | Laptop: MQTT alarm arrives; Node-RED dashboard shows armed state and log | ٣. نظام IoT على Node-RED |
+| 14–18 s | Telegram alert on a phone: "السكوتر اتحرك 18:42" | ٤. تنبيه على موبايلك |
+| 18–23 s | App Inventor app: arm, disarm, find; the guard beeps | ٥. أبلكيشن إنت عامله |
 | 23–26 s | End card | الأنظمة الذكية / SANEA IoT Maker |
 
 **Caption**
 
-> روبوت بيتفادى العوائق، متوصّل بنظام IoT على Node-RED، وبتتحكم فيه من أبلكيشن إنت عامله. الأنظمة الذكية SANEA IoT Maker لسن ١٥–١٩ · حضوري أو هايبرد 📩 ابعتلنا رسالة على الصفحة.
+> 3 سيشنز روبوت بيتفادى العوائق، و3 سيشنز سيستم حماية للسكوتر: لو حد حرّكه يجيلك تنبيه على موبايلك، وتتحكم فيه من أبلكيشن إنت عامله. الأنظمة الذكية SANEA IoT Maker لسن ١٥–١٩ · حضوري أو هايبرد 📩 ابعتلنا رسالة على الصفحة.
 >
 > \#صانع #SANEA #نتعلم\_لنصنع #IoT #روبوتات #ESP32
 
