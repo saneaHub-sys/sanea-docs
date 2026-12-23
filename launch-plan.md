@@ -27,7 +27,7 @@ Theme: **البداية واحدة… والطرق كتير**. Main post at 7–
 | Sat 19 Dec | Carousel: everything a parent asks (ages, schedule, prices, place or online, kits, group of 10–12, what the child builds) | "بكرة" countdown + Q&A box | Remove friction before opening |
 | Sun 20 Dec | Registration opens: 45-second video + pinned post with one link per program, and the founding-cohort benefit | Every story links to registration | Convert |
 
-**Every post ends with one action:** send the program word (DISCOVER, FUNDAMENTALS, SMART, WEB) on WhatsApp or Messenger. Use a separate click-to-chat link per program with that word pre-filled, so each inquiry shows which post and program it came from.
+**Every post ends with one action:** send the program word (EXPLORER, SOFTWARE, IOT, WEB) on WhatsApp or Messenger. Use a separate click-to-chat link per program with that word pre-filled, so each inquiry shows which post and program it came from.
 
 ## Growing followers this week
 
