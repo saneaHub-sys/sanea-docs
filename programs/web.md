@@ -40,7 +40,7 @@ Two projects: **a website for a real local business** (a café, gym, PlayStation
 
 | Wk | Feature | Knowledge | Done when | Evidence |
 | --- | --- | --- | --- | --- |
-| 1 | Pick the business; interview the owner | Audience, goals, content list | Owner's goals and content list written | Product Thinking |
+| 1 | Pick the business; interview the owner | Audience, goals, content list; interview saved as a brief | Owner's goals and content list written; brief saved | Product Thinking |
 | 2 | Home page structure | HTML structure, semantic tags | Name, offer, location and contact on the page | Building |
 | 3 | The business's look | CSS selectors, box model, colours, fonts | Page matches the brand the owner picked | Design |
 | 4 | Phone and laptop layout | Flexbox, grid, media queries | Usable on a phone and a laptop | Building |
