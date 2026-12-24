@@ -17,5 +17,6 @@
 | [programs/web.md](programs/web.md) | SANEA Web Maker, Web Maker Camp |
 | [programs/workshops.md](programs/workshops.md) | Sanea Voice workshop |
 | [launch-plan.md](launch-plan.md) | Registration launch from 20 December |
+| [marketing/embedded-ai-workshop-plan.md](marketing/embedded-ai-workshop-plan.md) | Marketing plan for the Embedded AI and IoT workshop, 30 January 2027 |
 | [srs.md](srs.md) · [PDF with diagrams](srs.pdf) | Platform requirements v1.1: camps, placement, feature-cycle lessons, gamification, platform journey |
 | [project-reels.md](project-reels.md) | 5 project reels: shot lists, on-screen text, captions |
