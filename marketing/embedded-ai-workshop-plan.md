@@ -4,6 +4,8 @@ Dec 25, 2026 · @Sane3 · Draft
 
 Goal: the largest attendance we can teach well. Interest is measured first; the number of groups is set from it, 10–12 students each.
 
+**The workshop:** a 3-hour introduction to Embedded, IoT and Embedded AI through one simple prototype: a light the student controls by button, then phone, then voice. Session plan: [programs/workshops.md](../programs/workshops.md).
+
 **The path:** reel → comment «مهتم» → private message with the group link → WhatsApp group → registration → attendance → IoT Maker.
 
 ## What we know
@@ -22,12 +24,12 @@ Sources: [launch-plan.md](../launch-plan.md), [programs/workshops.md](../program
 
 | | Student | Parent |
 | --- | --- | --- |
-| Who | Under 20, likes technology, no experience assumed. Exact age range: to confirm (Sanea Voice is 15–19) | Pays, and asks about place, safety and value |
-| Message | «أليكسا بتسمعك وتنفّذ. تعالى اصنع حاجة زيها بإيدك.» | «3 ساعات، ويرجعلك بمشروع شغال يشرحهولك بنفسه.» |
-| Proof | The board answering a voice command, on video | The working build, the instructor, the place |
+| Who | Under 20, likes technology, no experience assumed. Exact age range: to confirm | Pays, and asks about place, safety and value |
+| Message | «في 3 ساعات هتفهم Embedded و IoT و Embedded AI، وتصنع نور بيسمع كلامك.» | «3 ساعات، يفهم المجال ويصنع نموذج شغال يشرحه بنفسه.» |
+| Proof | The light answering button, phone and voice, on video | The working build, the instructor, the place |
 | Where | Reel, WhatsApp group, friends | Private message, parent groups |
 
-"Three hours" and "a working build" assume the workshop runs the Sanea Voice session. Confirm before using them.
+Say "prototype" or «نموذج بسيط», never "a full voice assistant". Kits stay in the room, so nobody is promised a device to take home.
 
 ## How much interest we need
 
@@ -46,13 +48,13 @@ At 3% of viewers commenting (also an estimate), a reel that reaches 1,400 people
 | When | Public page | WhatsApp group | Goal |
 | --- | --- | --- | --- |
 | Sat 26 Dec, 3 pm | Reel; CTA «مهتم» | Open, admin-only messages | First interest |
-| 26–30 Dec | Reply to every comment; share the reel to story, Instagram, TikTok, and student and parent groups that allow it | Welcome; 20-second clip of the board hearing a command; "bring a friend" | 100 «مهتم» |
+| 26–30 Dec | Reply to every comment; share the reel to story, Instagram, TikTok, and student and parent groups that allow it | Welcome; 20-second clip of the light hearing «نوّر»; "bring a friend" | 100 «مهتم» |
 | Thu 31 Dec | — | Poll: attending? morning or afternoon? which area? | Decide the number of groups, place and fee |
 | Fri 1 Jan | — | Registration opens for the group first | First group full |
 | Sat 2 Jan | Story: registration is open | Seats left | Fill from the page |
-| 3–8 Jan | One story every two days | Question of the day; one answer from the instructor | Stay present |
+| 3–8 Jan | One story every two days | One idea every two days: Embedded, then IoT, then Embedded AI | Stay present |
 | 9–15 Jan | Nothing about the workshop | One «بالتوفيق» message | Respect exams |
-| Sat 16 Jan | Reel 2: the board turns the light on by voice | The reel, to forward | Restart |
+| Sat 16 Jan | Reel 2: one light, three ways: button, phone, voice | The reel, to forward | Restart |
 | 17–22 Jan | Story: what you leave with; Q&A box | Meet the instructor; place and map | Remove doubts |
 | 23–28 Jan | Reel 3: "last seats", only if true; Send Message ad if seats are open | Seats left; what to bring | Fill the last group |
 | Fri 29 Jan | Story: tomorrow | Reminder: time, map, laptop, contact | Attendance |
@@ -81,7 +83,9 @@ At 3% of viewers commenting (also an estimate), a reel that reaches 1,400 people
 **Private message**
 
 > أهلًا بيك في صانع 👋
-> ورشة Embedded AI و IoT يوم السبت 30 يناير، والتسجيل هيفتح في الجروب الأول:
+> ورشة Embedded AI و IoT يوم السبت 30 يناير، 3 ساعات، ومش محتاج خبرة.
+> هتفهم يعني إيه Embedded و IoT و Embedded AI، وتصنع نموذج بسيط: نور بيشتغل بزرار، وبعدين بموبايلك، وبعدين بصوتك.
+> التسجيل هيفتح في الجروب الأول:
 > [لينك الجروب]
 
 **Group: bring a friend**
@@ -100,6 +104,7 @@ At 3% of viewers commenting (also an estimate), a reel that reaches 1,400 people
 
 > أهلًا بحضرتك، معاك صانع.
 > ابنك أو بنتك مهتم بورشة Embedded AI و IoT يوم السبت 30 يناير، [الساعة]، في [المكان].
+> 3 ساعات بيتعرف فيهم على المجال، ويصنع نموذج شغال ويشرحه بنفسه.
 > المجموعة من 10 لـ 12 طالب، والرسوم [السعر].
 > تحب نبعتلك فورم التسجيل والموافقة؟
 
@@ -142,9 +147,9 @@ Add a second session on the same day only when the first has 18 registrations an
 
 ## To confirm before 1 January
 
-- [ ] Is this the Sanea Voice session (3 h, ESP32 that wakes on «صانع») or a new one? Its page has no IoT part, and the reel promises IoT
+- [ ] Pilot the 3-hour session on real kits, including the voice layer
 - [ ] Age range
 - [ ] Fee, and whether it is credited to IoT Maker
 - [ ] Place and time
-- [ ] Kits and instructors available, which cap the number of groups
+- [ ] Kits (6 per group, one per pair) and instructors available, which cap the number of groups
 - [ ] Ad budget, if any

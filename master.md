@@ -47,7 +47,7 @@ Dec 14, 2026 · @Sane3
 | Place | In person in Greater Cairo and Monufia | Online across Egypt; in person or hybrid in Greater Cairo and Monufia | Same as camp |
 | Parents | Consent at registration | Consent at registration; final demo | Consent at registration; weekly report; Demo Day each module |
 
-Current workshops: Sanea Voice (15–19) and Booking System in 3 Hours (14–19, the way into Software Maker), details in [programs/workshops.md](programs/workshops.md).
+Current workshops: Embedded AI and IoT (open introduction, 30 January 2027), Sanea Voice (15–19) and Booking System in 3 Hours (14–19, the way into Software Maker), details in [programs/workshops.md](programs/workshops.md).
 
 ## 4. Roles
 

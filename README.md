@@ -15,7 +15,7 @@
 | [programs/software-engineering-fundamentals.md](programs/software-engineering-fundamentals.md) | Software Maker M1 Fundamentals, M2 OOP and Data Structures, M3 Real-world software (C++ or Python track), direct registration |
 | [programs/smart-systems.md](programs/smart-systems.md) | SANEA IoT Maker (Arduino → IoT product), IoT Maker Camp camp |
 | [programs/web.md](programs/web.md) | SANEA Web Maker, Web Maker Camp |
-| [programs/workshops.md](programs/workshops.md) | Sanea Voice workshop |
+| [programs/workshops.md](programs/workshops.md) | Embedded AI and IoT, Sanea Voice, Booking System in 3 Hours |
 | [launch-plan.md](launch-plan.md) | Registration launch from 20 December |
 | [marketing/embedded-ai-workshop-plan.md](marketing/embedded-ai-workshop-plan.md) | Marketing plan for the Embedded AI and IoT workshop, 30 January 2027 |
 | [srs.md](srs.md) · [PDF with diagrams](srs.pdf) | Platform requirements v1.1: camps, placement, feature-cycle lessons, gamification, platform journey |

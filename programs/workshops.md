@@ -2,7 +2,54 @@
 
 Dec 22, 2026 · @Sane3
 
-One session, one working build. Free for students of the program each workshop belongs to, and run during that program's term. Guests from outside can register; guest fee: to set.
+One session, one working build. Program workshops are free for students of their program and run during its term; guests can register (guest fee: to set). The Embedded AI and IoT workshop is an open introduction.
+
+## Embedded AI and IoT: the light that hears you · ages: to confirm
+
+The introduction for anyone new to the field: what Embedded, IoT and Embedded AI are, learned by building one simple prototype. First run: Saturday 30 January 2027. It differs from Sanea Voice, which goes deep into recording, training and testing a voice model.
+
+| Item | Detail |
+| --- | --- |
+| Length | 1 session × 3 h, in person |
+| Need | Your hands are full or you are across the room, and you want the light on |
+| Product | One light controlled three ways: a button, a phone, then the student's voice («نوّر» / «اطفي») |
+| Needs | Laptop; SANEA kit per pair (ESP32, button, LED ring, I2S microphone), pre-wired and used in the room |
+| Entry | Open; no experience needed |
+| Leads to | IoT Maker (keyword IOT) |
+| Fee | To set |
+
+**One product, three layers.** Each idea is taught only when the light needs it.
+
+| Layer | The light can now | The idea in one line |
+| --- | --- | --- |
+| Embedded | Turn on from a button | A small computer inside a device: reads an input, decides, acts |
+| IoT | Turn on from a phone | The same device, connected to a network so it can be controlled and followed from elsewhere |
+| Embedded AI | Turn on from a word | A small trained model on the board recognises the word, with no internet |
+
+| Time | Step | What happens | Done when |
+| --- | --- | --- | --- |
+| 0:00–0:15 | Feature | Demo of the finished light; the need behind it | Students can say what it does and for whom |
+| 0:15–0:30 | Analyse | «عشان النور يسمعك، محتاج يعرف إيه؟» Students list: act, connect, understand | The three layers are on the board in their words |
+| 0:30–1:00 | Embedded | Learn 10 min: ESP32, input, decision, output. Build 20 min: button → light; change the colour | Button turns the light on and off |
+| 1:00–1:35 | IoT | Learn 10 min: WiFi, a device's address, a request. Build 25 min: control page on the phone | Phone turns the light on and off |
+| 1:35–1:45 | Break | | |
+| 1:45–2:30 | Embedded AI | Learn 10 min: examples → model → confidence. Record 10 min: each pair adds samples and sees them join the training data. Build 25 min: load the prepared model, connect word → light | «نوّر» turns the light on |
+| 2:30–2:45 | Test | The three cases below | Results written down, including failures |
+| 2:45–3:00 | Present | Each pair demos one layer and explains one choice; next step | Maker Record entry: Building |
+
+| Test | Expected |
+| --- | --- |
+| Say «نوّر» from one metre | Light turns on |
+| Say another word | Light does not change |
+| Turn WiFi off, say «نوّر» | Still works; the phone page does not. This is the difference between IoT and Embedded AI |
+
+**Instructor notes**
+
+- The model is trained before the day. Samples recorded in the room show how training works; they do not change that day's model.
+- Install the board package and libraries on every laptop beforehand, or bring boards already programmed; the first build is slow.
+- Use a dedicated router. Give each kit its own name and address, so a phone controls only its own light.
+- Pilot the full session on real kits before registration opens. If voice and WiFi don't run well together, load them as two separate programs.
+- USB power only; no mains wiring.
 
 ## Sanea Voice · ages 15–19
 
